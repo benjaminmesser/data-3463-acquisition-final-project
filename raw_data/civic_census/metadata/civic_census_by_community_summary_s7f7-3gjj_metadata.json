@@ -1,0 +1,1303 @@
+{
+  "id": "s7f7-3gjj",
+  "name": "Civic Census by Community",
+  "assetType": "filter",
+  "attribution": "The City of Calgary",
+  "averageRating": 0,
+  "category": "Demographics",
+  "createdAt": 1574966601,
+  "description": "Community-level tabulations of annual census counts of residents, dwellings, and dwelling occupancy. Community boundaries can change over time. These results are based on the community boundaries at the time of data collection in each year.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 907,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "licenseId": "SEE_TERMS_OF_USE",
+  "locked": false,
+  "modifyingViewUid": "set9-futw",
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 38253945,
+  "provenance": "official",
+  "publicationAppendEnabled": true,
+  "publicationDate": 1646754064,
+  "publicationGroup": 15387727,
+  "publicationStage": "published",
+  "queryString": "SELECT `census_year`, `code`, sum(`dwelling_cnt`) AS `dwelling_cnt`, sum(`resident_cnt`) AS `resident_cnt`, sum(`ocpd_dwelling_cnt`) AS `ocpd_dwelling_cnt`, sum(`vacant_dwelling_cnt`) AS `vacant_dwelling_cnt`, sum(`ocpd_ownership_cnt`) AS `ocpd_ownership_cnt`, sum(`renovation_dwelling_cnt`) AS `renovation_dwelling_cnt`, sum(`under_const_dwelling_cnt`) AS `under_const_dwelling_cnt`, sum(`inactive_cnt`) AS `inactive_cnt`, sum(`other_purpose_cnt`) AS `other_purpose_cnt` GROUP BY `census_year`,`code` ORDER BY `census_year` DESC NULL LAST,`code` ASC NULL LAST",
+  "rowClass": "",
+  "rowsUpdatedAt": 1567529186,
+  "tableId": 16484093,
+  "totalTimesRated": 0,
+  "viewCount": 5470,
+  "viewLastModified": 1775583780,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1574966693,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 4490762,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1574966693,
+      "targetAudience": "public",
+      "workflowId": 2143,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1574966693,
+        "failureCount": 0,
+        "startedAt": 1574966693,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "pwgx-sm7j",
+        "displayName": "Stark, Cameron"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 556978035,
+      "name": "CENSUS_YEAR",
+      "dataTypeName": "number",
+      "description": "Year the data was collected",
+      "fieldName": "census_year",
+      "position": 1,
+      "renderTypeName": "number",
+      "tableColumnId": 86914609,
+      "width": 130,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "2019",
+        "null": "0",
+        "top": [
+          {
+            "item": "2019",
+            "count": "272"
+          },
+          {
+            "item": "2018",
+            "count": "268"
+          },
+          {
+            "item": "2011",
+            "count": "254"
+          },
+          {
+            "item": "2009",
+            "count": "250"
+          },
+          {
+            "item": "2010",
+            "count": "248"
+          },
+          {
+            "item": "2016",
+            "count": "246"
+          },
+          {
+            "item": "2006",
+            "count": "245"
+          },
+          {
+            "item": "2017",
+            "count": "245"
+          },
+          {
+            "item": "2015",
+            "count": "240"
+          },
+          {
+            "item": "2014",
+            "count": "238"
+          },
+          {
+            "item": "2008",
+            "count": "237"
+          },
+          {
+            "item": "2012",
+            "count": "237"
+          },
+          {
+            "item": "2013",
+            "count": "237"
+          },
+          {
+            "item": "2007",
+            "count": "235"
+          },
+          {
+            "item": "2004",
+            "count": "231"
+          },
+          {
+            "item": "2003",
+            "count": "230"
+          },
+          {
+            "item": "2005",
+            "count": "230"
+          },
+          {
+            "item": "2002",
+            "count": "230"
+          },
+          {
+            "item": "2001",
+            "count": "225"
+          },
+          {
+            "item": "2000",
+            "count": "224"
+          }
+        ],
+        "smallest": "1998",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "view": "date_y",
+        "noCommas": "true",
+        "align": "left",
+        "drill_down": "true"
+      }
+    },
+    {
+      "id": 556978036,
+      "name": "COMM_CODE",
+      "dataTypeName": "text",
+      "description": "Abbreviation used to represent communities",
+      "fieldName": "code",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 67236689,
+      "width": 130,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "YKV",
+        "null": "0",
+        "top": [
+          {
+            "item": "FLN",
+            "count": "22"
+          },
+          {
+            "item": "APP",
+            "count": "22"
+          },
+          {
+            "item": "COV",
+            "count": "22"
+          },
+          {
+            "item": "WGT",
+            "count": "22"
+          },
+          {
+            "item": "RIC",
+            "count": "22"
+          },
+          {
+            "item": "OGD",
+            "count": "22"
+          },
+          {
+            "item": "MOP",
+            "count": "22"
+          },
+          {
+            "item": "BNF",
+            "count": "22"
+          },
+          {
+            "item": "MAN",
+            "count": "22"
+          },
+          {
+            "item": "S23",
+            "count": "22"
+          },
+          {
+            "item": "SAD",
+            "count": "22"
+          },
+          {
+            "item": "MAF",
+            "count": "22"
+          },
+          {
+            "item": "SPH",
+            "count": "22"
+          },
+          {
+            "item": "FAL",
+            "count": "22"
+          },
+          {
+            "item": "CAP",
+            "count": "22"
+          },
+          {
+            "item": "AYB",
+            "count": "22"
+          },
+          {
+            "item": "ROX",
+            "count": "22"
+          },
+          {
+            "item": "SFH",
+            "count": "22"
+          },
+          {
+            "item": "OAK",
+            "count": "22"
+          },
+          {
+            "item": "CHK",
+            "count": "22"
+          }
+        ],
+        "smallest": "ABB",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "align": "left",
+        "drill_down": "true"
+      }
+    },
+    {
+      "id": 556978037,
+      "name": "DWELLING_CNT",
+      "dataTypeName": "number",
+      "description": "Count of dwellings",
+      "fieldName": "dwelling_cnt",
+      "position": 3,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "18308",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "232"
+          },
+          {
+            "item": "1",
+            "count": "137"
+          },
+          {
+            "item": "2",
+            "count": "124"
+          },
+          {
+            "item": "3",
+            "count": "116"
+          },
+          {
+            "item": "4",
+            "count": "64"
+          },
+          {
+            "item": "5",
+            "count": "63"
+          },
+          {
+            "item": "6",
+            "count": "42"
+          },
+          {
+            "item": "7",
+            "count": "36"
+          },
+          {
+            "item": "9",
+            "count": "26"
+          },
+          {
+            "item": "846",
+            "count": "22"
+          },
+          {
+            "item": "188",
+            "count": "21"
+          },
+          {
+            "item": "110",
+            "count": "19"
+          },
+          {
+            "item": "271",
+            "count": "19"
+          },
+          {
+            "item": "249",
+            "count": "18"
+          },
+          {
+            "item": "903",
+            "count": "18"
+          },
+          {
+            "item": "159",
+            "count": "17"
+          },
+          {
+            "item": "62",
+            "count": "17"
+          },
+          {
+            "item": "246",
+            "count": "17"
+          },
+          {
+            "item": "728",
+            "count": "15"
+          },
+          {
+            "item": "165",
+            "count": "15"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978038,
+      "name": "RESIDENT_CNT",
+      "dataTypeName": "number",
+      "description": "Count of residents. A person who maintains residence in the city is considered a resident. Residents include newly arrived persons, persons absent for educational purposes, persons temporarily at remote work sites, etc.",
+      "fieldName": "resident_cnt",
+      "position": 4,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "25991",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "532"
+          },
+          {
+            "item": "2",
+            "count": "40"
+          },
+          {
+            "item": "4",
+            "count": "21"
+          },
+          {
+            "item": "1",
+            "count": "20"
+          },
+          {
+            "item": "5",
+            "count": "15"
+          },
+          {
+            "item": "6",
+            "count": "14"
+          },
+          {
+            "item": "8",
+            "count": "12"
+          },
+          {
+            "item": "15",
+            "count": "12"
+          },
+          {
+            "item": "9",
+            "count": "11"
+          },
+          {
+            "item": "13",
+            "count": "10"
+          },
+          {
+            "item": "22",
+            "count": "9"
+          },
+          {
+            "item": "32",
+            "count": "9"
+          },
+          {
+            "item": "18",
+            "count": "9"
+          },
+          {
+            "item": "16",
+            "count": "8"
+          },
+          {
+            "item": "20",
+            "count": "8"
+          },
+          {
+            "item": "21",
+            "count": "8"
+          },
+          {
+            "item": "26",
+            "count": "8"
+          },
+          {
+            "item": "25",
+            "count": "8"
+          },
+          {
+            "item": "11",
+            "count": "7"
+          },
+          {
+            "item": "17",
+            "count": "7"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978039,
+      "name": "OCPD_DWELLING_CNT",
+      "dataTypeName": "number",
+      "description": "Count of dwellings with confirmed residents",
+      "fieldName": "ocpd_dwelling_cnt",
+      "position": 5,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "16253",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "330"
+          },
+          {
+            "item": "1",
+            "count": "200"
+          },
+          {
+            "item": "2",
+            "count": "121"
+          },
+          {
+            "item": "3",
+            "count": "77"
+          },
+          {
+            "item": "4",
+            "count": "54"
+          },
+          {
+            "item": "5",
+            "count": "40"
+          },
+          {
+            "item": "7",
+            "count": "23"
+          },
+          {
+            "item": "6",
+            "count": "21"
+          },
+          {
+            "item": "9",
+            "count": "18"
+          },
+          {
+            "item": "8",
+            "count": "17"
+          },
+          {
+            "item": "12",
+            "count": "14"
+          },
+          {
+            "item": "13",
+            "count": "13"
+          },
+          {
+            "item": "11",
+            "count": "10"
+          },
+          {
+            "item": "25",
+            "count": "10"
+          },
+          {
+            "item": "156",
+            "count": "9"
+          },
+          {
+            "item": "242",
+            "count": "9"
+          },
+          {
+            "item": "155",
+            "count": "8"
+          },
+          {
+            "item": "719",
+            "count": "8"
+          },
+          {
+            "item": "24",
+            "count": "8"
+          },
+          {
+            "item": "10",
+            "count": "8"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978040,
+      "name": "VACANT_DWELLING_CNT",
+      "dataTypeName": "number",
+      "description": "Count of dwelling units uninhabited at the time of the census, but suitable and available for occupancy",
+      "fieldName": "vacant_dwelling_cnt",
+      "position": 6,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "2245",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "648"
+          },
+          {
+            "item": "1",
+            "count": "298"
+          },
+          {
+            "item": "2",
+            "count": "132"
+          },
+          {
+            "item": "3",
+            "count": "117"
+          },
+          {
+            "item": "4",
+            "count": "82"
+          },
+          {
+            "item": "5",
+            "count": "73"
+          },
+          {
+            "item": "19",
+            "count": "72"
+          },
+          {
+            "item": "17",
+            "count": "66"
+          },
+          {
+            "item": "20",
+            "count": "66"
+          },
+          {
+            "item": "9",
+            "count": "62"
+          },
+          {
+            "item": "21",
+            "count": "60"
+          },
+          {
+            "item": "23",
+            "count": "60"
+          },
+          {
+            "item": "27",
+            "count": "58"
+          },
+          {
+            "item": "7",
+            "count": "57"
+          },
+          {
+            "item": "12",
+            "count": "55"
+          },
+          {
+            "item": "16",
+            "count": "54"
+          },
+          {
+            "item": "6",
+            "count": "54"
+          },
+          {
+            "item": "18",
+            "count": "53"
+          },
+          {
+            "item": "35",
+            "count": "52"
+          },
+          {
+            "item": "28",
+            "count": "51"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978041,
+      "name": "OCPD_OWNERSHIP_CNT",
+      "dataTypeName": "number",
+      "description": "Count of dwellings occupied by home owners",
+      "fieldName": "ocpd_ownership_cnt",
+      "position": 7,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "7329",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "695"
+          },
+          {
+            "item": "1",
+            "count": "70"
+          },
+          {
+            "item": "2",
+            "count": "51"
+          },
+          {
+            "item": "3",
+            "count": "43"
+          },
+          {
+            "item": "4",
+            "count": "28"
+          },
+          {
+            "item": "6",
+            "count": "16"
+          },
+          {
+            "item": "5",
+            "count": "14"
+          },
+          {
+            "item": "30",
+            "count": "12"
+          },
+          {
+            "item": "13",
+            "count": "11"
+          },
+          {
+            "item": "417",
+            "count": "10"
+          },
+          {
+            "item": "438",
+            "count": "9"
+          },
+          {
+            "item": "10",
+            "count": "9"
+          },
+          {
+            "item": "27",
+            "count": "9"
+          },
+          {
+            "item": "147",
+            "count": "9"
+          },
+          {
+            "item": "735",
+            "count": "9"
+          },
+          {
+            "item": "142",
+            "count": "9"
+          },
+          {
+            "item": "232",
+            "count": "8"
+          },
+          {
+            "item": "419",
+            "count": "8"
+          },
+          {
+            "item": "11",
+            "count": "8"
+          },
+          {
+            "item": "493",
+            "count": "8"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978042,
+      "name": "RENOVATION_DWELLING_CNT",
+      "dataTypeName": "number",
+      "description": "Count of dwelling units vacant because of renovations",
+      "fieldName": "renovation_dwelling_cnt",
+      "position": 8,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "310",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "1991"
+          },
+          {
+            "item": "1",
+            "count": "528"
+          },
+          {
+            "item": "2",
+            "count": "369"
+          },
+          {
+            "item": "3",
+            "count": "298"
+          },
+          {
+            "item": "4",
+            "count": "245"
+          },
+          {
+            "item": "5",
+            "count": "211"
+          },
+          {
+            "item": "6",
+            "count": "193"
+          },
+          {
+            "item": "7",
+            "count": "165"
+          },
+          {
+            "item": "8",
+            "count": "136"
+          },
+          {
+            "item": "9",
+            "count": "110"
+          },
+          {
+            "item": "10",
+            "count": "102"
+          },
+          {
+            "item": "11",
+            "count": "92"
+          },
+          {
+            "item": "12",
+            "count": "88"
+          },
+          {
+            "item": "13",
+            "count": "65"
+          },
+          {
+            "item": "14",
+            "count": "57"
+          },
+          {
+            "item": "15",
+            "count": "55"
+          },
+          {
+            "item": "16",
+            "count": "49"
+          },
+          {
+            "item": "17",
+            "count": "47"
+          },
+          {
+            "item": "18",
+            "count": "39"
+          },
+          {
+            "item": "20",
+            "count": "32"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978043,
+      "name": "UNDER_CONST_DWELLING_CNT",
+      "dataTypeName": "number",
+      "description": "Count of dwelling units under construction. A dwelling unit is considered under construction as as soon as the foundation is poured, and until it is ready for occupancy.",
+      "fieldName": "under_const_dwelling_cnt",
+      "position": 9,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5265",
+        "largest": "2473",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "2669"
+          },
+          {
+            "item": "1",
+            "count": "404"
+          },
+          {
+            "item": "2",
+            "count": "236"
+          },
+          {
+            "item": "3",
+            "count": "143"
+          },
+          {
+            "item": "4",
+            "count": "95"
+          },
+          {
+            "item": "5",
+            "count": "87"
+          },
+          {
+            "item": "6",
+            "count": "66"
+          },
+          {
+            "item": "7",
+            "count": "57"
+          },
+          {
+            "item": "8",
+            "count": "49"
+          },
+          {
+            "item": "9",
+            "count": "40"
+          },
+          {
+            "item": "11",
+            "count": "38"
+          },
+          {
+            "item": "15",
+            "count": "34"
+          },
+          {
+            "item": "10",
+            "count": "34"
+          },
+          {
+            "item": "12",
+            "count": "33"
+          },
+          {
+            "item": "13",
+            "count": "30"
+          },
+          {
+            "item": "16",
+            "count": "27"
+          },
+          {
+            "item": "22",
+            "count": "26"
+          },
+          {
+            "item": "18",
+            "count": "24"
+          },
+          {
+            "item": "14",
+            "count": "23"
+          },
+          {
+            "item": "17",
+            "count": "21"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978044,
+      "name": "INACTIVE_CNT",
+      "dataTypeName": "number",
+      "description": "Count of inactive dwelling units. A dwelling unit that is part of a multi-dwelling unit structure and is being used as part of another dwelling unit in the same physical structure (e.g. both halves of a duplex used by one family); or a vacant pad in a mobile home park; or a converted structure unit like a basement suite, which is not occupied as a dwelling unit, has not been removed, is not being renovated but is not available for occupancy; or a dwelling unit that has been boarded-up, scheduled for demolition, fenced or taped off, condemned, or otherwise uninhabitable.",
+      "fieldName": "inactive_cnt",
+      "position": 10,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "5042",
+        "largest": "468",
+        "null": "223",
+        "top": [
+          {
+            "item": "0",
+            "count": "2382"
+          },
+          {
+            "item": "1",
+            "count": "561"
+          },
+          {
+            "item": "2",
+            "count": "308"
+          },
+          {
+            "item": "3",
+            "count": "185"
+          },
+          {
+            "item": "4",
+            "count": "158"
+          },
+          {
+            "item": "5",
+            "count": "150"
+          },
+          {
+            "item": "7",
+            "count": "95"
+          },
+          {
+            "item": "6",
+            "count": "95"
+          },
+          {
+            "item": "8",
+            "count": "76"
+          },
+          {
+            "item": "9",
+            "count": "59"
+          },
+          {
+            "item": "12",
+            "count": "56"
+          },
+          {
+            "item": "10",
+            "count": "53"
+          },
+          {
+            "item": "11",
+            "count": "52"
+          },
+          {
+            "item": "13",
+            "count": "44"
+          },
+          {
+            "item": "14",
+            "count": "38"
+          },
+          {
+            "item": "20",
+            "count": "35"
+          },
+          {
+            "item": "15",
+            "count": "32"
+          },
+          {
+            "item": "17",
+            "count": "28"
+          },
+          {
+            "item": "16",
+            "count": "27"
+          },
+          {
+            "item": "18",
+            "count": "26"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    },
+    {
+      "id": 556978045,
+      "name": "OTHER_PURPOSE_CNT",
+      "dataTypeName": "number",
+      "description": "Count of structures or units originally built as a dwelling and which could be used as a dwelling again, but which is presently used for a non-residential purpose (e.g. show home)",
+      "fieldName": "other_purpose_cnt",
+      "position": 11,
+      "renderTypeName": "number",
+      "width": 100,
+      "cachedContents": {
+        "non_null": "4598",
+        "largest": "375",
+        "null": "667",
+        "top": [
+          {
+            "item": "0",
+            "count": "1763"
+          },
+          {
+            "item": "1",
+            "count": "717"
+          },
+          {
+            "item": "2",
+            "count": "364"
+          },
+          {
+            "item": "3",
+            "count": "282"
+          },
+          {
+            "item": "4",
+            "count": "235"
+          },
+          {
+            "item": "5",
+            "count": "160"
+          },
+          {
+            "item": "6",
+            "count": "118"
+          },
+          {
+            "item": "7",
+            "count": "110"
+          },
+          {
+            "item": "8",
+            "count": "87"
+          },
+          {
+            "item": "9",
+            "count": "82"
+          },
+          {
+            "item": "10",
+            "count": "65"
+          },
+          {
+            "item": "11",
+            "count": "52"
+          },
+          {
+            "item": "13",
+            "count": "48"
+          },
+          {
+            "item": "14",
+            "count": "44"
+          },
+          {
+            "item": "12",
+            "count": "37"
+          },
+          {
+            "item": "18",
+            "count": "32"
+          },
+          {
+            "item": "17",
+            "count": "30"
+          },
+          {
+            "item": "20",
+            "count": "25"
+          },
+          {
+            "item": "16",
+            "count": "24"
+          },
+          {
+            "item": "21",
+            "count": "23"
+          }
+        ],
+        "smallest": "0",
+        "count": "5265",
+        "cardinality": "5265"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "align": "left",
+        "grouping_aggregate": "sum"
+      }
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "license": {
+    "name": "See Terms of Use"
+  },
+  "metadata": {
+    "rdfSubject": "0",
+    "rdfClass": "",
+    "custom_fields": {
+      "License/Attribution": {
+        "License URL": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier": {
+        "Organization": "The City of Calgary",
+        "Business Unit": "City and Regional Planning"
+      },
+      "Time/Date": {
+        "Update Frequency": "Annual",
+        "Time Period Covered": "1998-present"
+      }
+    },
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ],
+    "renderTypeConfig": {
+      "visible": {
+        "table": true
+      }
+    }
+  },
+  "owner": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "census",
+    "population"
+  ],
+  "flags": [
+    "calculatedView",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType",
+    "soqlBasedView"
+  ]
+}

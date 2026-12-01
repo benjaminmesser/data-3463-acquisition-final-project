@@ -1,0 +1,67 @@
+{
+  "engine": "PaddleOCR 3.3.1 (PP-OCRv6)",
+  "device": "gpu:0",
+  "total_elapsed_seconds": 253.4,
+  "files": [
+    {
+      "filename": "CS98-1951M-5-10.pdf",
+      "census_year": 1951,
+      "publication_year": 1953,
+      "pdf_total_pages": 20,
+      "ocr_pages_count": 6,
+      "scale": 3.5,
+      "device": "gpu:0",
+      "total_boxes": 3881,
+      "mean_confidence": 0.9967,
+      "elapsed_seconds": 13.18
+    },
+    {
+      "filename": "CS95-513-1956.pdf",
+      "census_year": 1956,
+      "publication_year": 1957,
+      "pdf_total_pages": 18,
+      "ocr_pages_count": 5,
+      "scale": 3.5,
+      "device": "gpu:0",
+      "total_boxes": 3057,
+      "mean_confidence": 0.9967,
+      "elapsed_seconds": 10.35
+    },
+    {
+      "filename": "CS95-625-1966.pdf",
+      "census_year": 1966,
+      "publication_year": 1968,
+      "pdf_total_pages": 10,
+      "ocr_pages_count": 4,
+      "scale": 3.5,
+      "device": "gpu:0",
+      "total_boxes": 4942,
+      "mean_confidence": 0.9834,
+      "elapsed_seconds": 14.1
+    },
+    {
+      "filename": "CS95-726-1971.pdf",
+      "census_year": 1971,
+      "publication_year": 1973,
+      "pdf_total_pages": 18,
+      "ocr_pages_count": 7,
+      "scale": 3.5,
+      "device": "gpu:0",
+      "total_boxes": 7316,
+      "mean_confidence": 0.9947,
+      "elapsed_seconds": 21.55
+    },
+    {
+      "filename": "CS95-209-1999.pdf",
+      "census_year": 1996,
+      "publication_year": 1999,
+      "pdf_total_pages": 300,
+      "ocr_pages_count": 131,
+      "scale": 2.5,
+      "device": "gpu:0",
+      "total_boxes": 59876,
+      "mean_confidence": 0.9979,
+      "elapsed_seconds": 193.89
+    }
+  ]
+}

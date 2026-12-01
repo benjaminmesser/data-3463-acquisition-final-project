@@ -1,0 +1,574 @@
+{
+  "id": "j3yz-fb4u",
+  "name": "Community Boundaries 2011",
+  "assetType": "dataset",
+  "attribution": "The City of Calgary",
+  "averageRating": 0,
+  "category": "Base Maps",
+  "createdAt": 1573687289,
+  "description": "A community district is a fixed boundary within Calgary, created by and for the Corporation. It represents a distinct geographical area of the city that is determined through the Land Development/Subdivision Process and approved by Council.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 516,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "indexUpdatedAt": 1573688355,
+  "licenseId": "SEE_TERMS_OF_USE",
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 32852617,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1573688283,
+  "publicationGroup": 16703347,
+  "publicationStage": "published",
+  "rowsUpdatedAt": 1573688283,
+  "tableId": 16703347,
+  "totalTimesRated": 0,
+  "viewCount": 4371,
+  "viewLastModified": 1775589766,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1573688354,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 1488522,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1573688354,
+      "targetAudience": "public",
+      "workflowId": 2143,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1573688354,
+        "failureCount": 0,
+        "startedAt": 1573688354,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "pwgx-sm7j",
+        "displayName": "Stark, Cameron"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 438278444,
+      "name": "CLASS",
+      "dataTypeName": "text",
+      "description": "Industrial, Major Park Area, Residential, Residual Sub Area",
+      "fieldName": "class",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 90708074,
+      "cachedContents": {
+        "largest": "Residual Sub Area",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "Residential",
+            "count": "195"
+          },
+          {
+            "item": "Residual Sub Area",
+            "count": "51"
+          },
+          {
+            "item": "Industrial",
+            "count": "42"
+          },
+          {
+            "item": "Major Park",
+            "count": "4"
+          }
+        ],
+        "smallest": "Industrial",
+        "count": "292",
+        "cardinality": "4"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278445,
+      "name": "CLASS_CODE",
+      "dataTypeName": "number",
+      "description": "1 = Residential, 2 = Industrial, 3 = Major Park, 4 = Residual Sub Area",
+      "fieldName": "class_code",
+      "position": 2,
+      "renderTypeName": "number",
+      "tableColumnId": 90708075,
+      "cachedContents": {
+        "largest": "4",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "1",
+            "count": "195"
+          },
+          {
+            "item": "4",
+            "count": "51"
+          },
+          {
+            "item": "2",
+            "count": "42"
+          },
+          {
+            "item": "3",
+            "count": "4"
+          }
+        ],
+        "smallest": "1",
+        "count": "292",
+        "cardinality": "4"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278443,
+      "name": "COMM_CODE",
+      "dataTypeName": "text",
+      "description": "A three character code assigned to the Community District",
+      "fieldName": "comm_code",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 90708073,
+      "cachedContents": {
+        "largest": "WSP",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "SAD",
+            "count": "1"
+          },
+          {
+            "item": "WGT",
+            "count": "1"
+          },
+          {
+            "item": "EFV",
+            "count": "1"
+          },
+          {
+            "item": "MOP",
+            "count": "1"
+          },
+          {
+            "item": "WAL",
+            "count": "1"
+          },
+          {
+            "item": "OGD",
+            "count": "1"
+          },
+          {
+            "item": "CAP",
+            "count": "1"
+          },
+          {
+            "item": "12A",
+            "count": "1"
+          },
+          {
+            "item": "BNF",
+            "count": "1"
+          },
+          {
+            "item": "MAN",
+            "count": "1"
+          },
+          {
+            "item": "MAF",
+            "count": "1"
+          },
+          {
+            "item": "SGH",
+            "count": "1"
+          },
+          {
+            "item": "S23",
+            "count": "1"
+          },
+          {
+            "item": "SPH",
+            "count": "1"
+          },
+          {
+            "item": "FAL",
+            "count": "1"
+          },
+          {
+            "item": "WSP",
+            "count": "1"
+          },
+          {
+            "item": "AYB",
+            "count": "1"
+          },
+          {
+            "item": "ROX",
+            "count": "1"
+          },
+          {
+            "item": "SFH",
+            "count": "1"
+          },
+          {
+            "item": "RIC",
+            "count": "1"
+          }
+        ],
+        "smallest": "01B",
+        "count": "292",
+        "cardinality": "292"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278446,
+      "name": "NAME",
+      "dataTypeName": "text",
+      "description": "Full name of the Community District as approved by City Council",
+      "fieldName": "name",
+      "position": 4,
+      "renderTypeName": "text",
+      "tableColumnId": 90708076,
+      "cachedContents": {
+        "largest": "WOODLANDS",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "BANFF TRAIL",
+            "count": "1"
+          },
+          {
+            "item": "HIGHWOOD",
+            "count": "1"
+          },
+          {
+            "item": "ROYAL OAK",
+            "count": "1"
+          },
+          {
+            "item": "BRENTWOOD",
+            "count": "1"
+          },
+          {
+            "item": "SUNALTA",
+            "count": "1"
+          },
+          {
+            "item": "WEST HILLHURST",
+            "count": "1"
+          },
+          {
+            "item": "MONTEREY PARK",
+            "count": "1"
+          },
+          {
+            "item": "MOUNT PLEASANT",
+            "count": "1"
+          },
+          {
+            "item": "AURORA BUSINESS PARK",
+            "count": "1"
+          },
+          {
+            "item": "12A",
+            "count": "1"
+          },
+          {
+            "item": "GLENDEER BUSINESS PARK",
+            "count": "1"
+          },
+          {
+            "item": "BRITANNIA",
+            "count": "1"
+          },
+          {
+            "item": "WESTGATE",
+            "count": "1"
+          },
+          {
+            "item": "BAYVIEW",
+            "count": "1"
+          },
+          {
+            "item": "03C",
+            "count": "1"
+          },
+          {
+            "item": "CFB - CURRIE",
+            "count": "1"
+          },
+          {
+            "item": "STONEGATE LANDING",
+            "count": "1"
+          },
+          {
+            "item": "12J",
+            "count": "1"
+          },
+          {
+            "item": "TEMPLE",
+            "count": "1"
+          },
+          {
+            "item": "NOSE HILL PARK",
+            "count": "1"
+          }
+        ],
+        "smallest": "01B",
+        "count": "292",
+        "cardinality": "292"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278448,
+      "name": "SECTOR",
+      "dataTypeName": "text",
+      "description": "Planning Sector Polygon the Community is Located in: Centre, East, West, North, Northeast, Northwest, South, Southeast, Southwest",
+      "fieldName": "sector",
+      "position": 5,
+      "renderTypeName": "text",
+      "tableColumnId": 90708078,
+      "cachedContents": {
+        "largest": "WEST",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "CENTRE",
+            "count": "58"
+          },
+          {
+            "item": "SOUTH",
+            "count": "53"
+          },
+          {
+            "item": "NORTHEAST",
+            "count": "42"
+          },
+          {
+            "item": "WEST",
+            "count": "34"
+          },
+          {
+            "item": "NORTH",
+            "count": "30"
+          },
+          {
+            "item": "NORTHWEST",
+            "count": "29"
+          },
+          {
+            "item": "EAST",
+            "count": "23"
+          },
+          {
+            "item": "SOUTHEAST",
+            "count": "23"
+          }
+        ],
+        "smallest": "CENTRE",
+        "count": "292",
+        "cardinality": "8"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278442,
+      "name": "SRG",
+      "dataTypeName": "text",
+      "description": "Reflects the yearly development capacity or housing supply as outlined in the Suburban Residential Growth document, the valid values are: BUILT-OUT, DEVELOPING, NON RESIDENTIAL, and N/A",
+      "fieldName": "srg",
+      "position": 6,
+      "renderTypeName": "text",
+      "tableColumnId": 90708072,
+      "cachedContents": {
+        "largest": "N/A",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "BUILT-OUT",
+            "count": "169"
+          },
+          {
+            "item": "N/A",
+            "count": "96"
+          },
+          {
+            "item": "DEVELOPING",
+            "count": "27"
+          }
+        ],
+        "smallest": "BUILT-OUT",
+        "count": "292",
+        "cardinality": "3"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278447,
+      "name": "COMM_STRUCTURE",
+      "dataTypeName": "text",
+      "description": "Used to identify life-cycle patterns and to develop the demographic model of Calgary. Where a decade is listed at least 51% of a community's peak population must be in place by the end of the decade it is assigned to. Valid values are: 19502, 1960s/1970s, 1970s/1980s, 1980s/1990s, 1990s/2000s, 2000s, Building Out, Centre City, Employment, Inner City, Other, Undeveloped",
+      "fieldName": "comm_structure",
+      "position": 7,
+      "renderTypeName": "text",
+      "tableColumnId": 90708077,
+      "cachedContents": {
+        "largest": "UNDEVELOPED",
+        "non_null": "292",
+        "null": "0",
+        "top": [
+          {
+            "item": "1960s/1970s",
+            "count": "45"
+          },
+          {
+            "item": "1950s",
+            "count": "44"
+          },
+          {
+            "item": "EMPLOYMENT",
+            "count": "42"
+          },
+          {
+            "item": "UNDEVELOPED",
+            "count": "36"
+          },
+          {
+            "item": "1980s/1990s",
+            "count": "32"
+          },
+          {
+            "item": "INNER CITY",
+            "count": "24"
+          },
+          {
+            "item": "BUILDING OUT",
+            "count": "24"
+          },
+          {
+            "item": "2000s",
+            "count": "19"
+          },
+          {
+            "item": "OTHER",
+            "count": "17"
+          },
+          {
+            "item": "CENTRE CITY",
+            "count": "6"
+          },
+          {
+            "item": "PARKS",
+            "count": "3"
+          }
+        ],
+        "smallest": "1950s",
+        "count": "292",
+        "cardinality": "11"
+      },
+      "format": {}
+    },
+    {
+      "id": 438278449,
+      "name": "polygon",
+      "dataTypeName": "polygon",
+      "description": "",
+      "fieldName": "polygon",
+      "position": 8,
+      "renderTypeName": "polygon",
+      "tableColumnId": 90708079,
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "license": {
+    "name": "See Terms of Use"
+  },
+  "metadata": {
+    "custom_fields": {
+      "License/Attribution": {
+        "License URL": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier": {
+        "Organization": "The City of Calgary",
+        "Business Unit": "City and Regional Planning"
+      },
+      "Time/Date": {
+        "Update Frequency": "None",
+        "Time Period Covered": "2011"
+      },
+      "Geospatial Information": {
+        "Map Projection": "EPSG:4326 WGS84",
+        "Dataset contains geospatial information": "Yes"
+      }
+    },
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

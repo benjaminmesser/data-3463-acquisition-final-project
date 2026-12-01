@@ -1,0 +1,1866 @@
+{
+  "retrieved_at_utc": "2026-11-30T03:24:44.238945+00:00",
+  "index_url": "https://www.calgary.ca/communities/profiles.html",
+  "total_community_pages": 206,
+  "total_pdfs_available": 206,
+  "missing_or_unavailable": [],
+  "total_size_bytes": 261951483,
+  "total_size_mb": 261.95,
+  "elapsed_seconds": 43.2,
+  "profiles": [
+    {
+      "slug": "abbeydale",
+      "community_label": "Abbeydale",
+      "page_url": "https://www.calgary.ca/communities/profiles/abbeydale.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/abbeydale.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\abbeydale.pdf",
+      "size_bytes": 1188343,
+      "status": "downloaded"
+    },
+    {
+      "slug": "acadia",
+      "community_label": "Acadia",
+      "page_url": "https://www.calgary.ca/communities/profiles/acadia.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/acadia.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\acadia.pdf",
+      "size_bytes": 1384054,
+      "status": "downloaded"
+    },
+    {
+      "slug": "albert-park-radisson-heights",
+      "community_label": "Albert Park/Radisson Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/albert-park-radisson-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/albert-park-radisson-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\albert-park-radisson-heights.pdf",
+      "size_bytes": 1401232,
+      "status": "downloaded"
+    },
+    {
+      "slug": "altadore",
+      "community_label": "Altadore",
+      "page_url": "https://www.calgary.ca/communities/profiles/altadore.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/altadore.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\altadore.pdf",
+      "size_bytes": 1264811,
+      "status": "downloaded"
+    },
+    {
+      "slug": "applewood-park",
+      "community_label": "Applewood Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/applewood-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/applewood-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\applewood-park.pdf",
+      "size_bytes": 1235432,
+      "status": "downloaded"
+    },
+    {
+      "slug": "arbour-lake",
+      "community_label": "Arbour Lake",
+      "page_url": "https://www.calgary.ca/communities/profiles/arbour-lake.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/arbour-lake.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\arbour-lake.pdf",
+      "size_bytes": 1468009,
+      "status": "downloaded"
+    },
+    {
+      "slug": "aspen-woods",
+      "community_label": "Aspen Woods",
+      "page_url": "https://www.calgary.ca/communities/profiles/aspen-woods.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/aspen-woods.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\aspen-woods.pdf",
+      "size_bytes": 1258903,
+      "status": "downloaded"
+    },
+    {
+      "slug": "auburn-bay",
+      "community_label": "Auburn Bay",
+      "page_url": "https://www.calgary.ca/communities/profiles/auburn-bay.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/auburn-bay.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\auburn-bay.pdf",
+      "size_bytes": 1483547,
+      "status": "downloaded"
+    },
+    {
+      "slug": "banff-trail",
+      "community_label": "Banff Trail",
+      "page_url": "https://www.calgary.ca/communities/profiles/banff-trail.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/banff-trail.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\banff-trail.pdf",
+      "size_bytes": 1318377,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bankview",
+      "community_label": "Bankview",
+      "page_url": "https://www.calgary.ca/communities/profiles/bankview.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bankview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bankview.pdf",
+      "size_bytes": 1207291,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bayview",
+      "community_label": "Bayview",
+      "page_url": "https://www.calgary.ca/communities/profiles/bayview.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bayview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bayview.pdf",
+      "size_bytes": 1241772,
+      "status": "downloaded"
+    },
+    {
+      "slug": "beddington-heights",
+      "community_label": "Beddington Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/beddington-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/beddington-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\beddington-heights.pdf",
+      "size_bytes": 1381698,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bel-aire",
+      "community_label": "Bel-Aire",
+      "page_url": "https://www.calgary.ca/communities/profiles/bel-aire.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bel-aire.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bel-aire.pdf",
+      "size_bytes": 1141208,
+      "status": "downloaded"
+    },
+    {
+      "slug": "belmont",
+      "community_label": "Belmont",
+      "page_url": "https://www.calgary.ca/communities/profiles/belmont.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/belmont.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\belmont.pdf",
+      "size_bytes": 1352313,
+      "status": "downloaded"
+    },
+    {
+      "slug": "beltline",
+      "community_label": "Beltline",
+      "page_url": "https://www.calgary.ca/communities/profiles/beltline.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/beltline.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\beltline.pdf",
+      "size_bytes": 925431,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bonavista-downs",
+      "community_label": "Bonavista Downs",
+      "page_url": "https://www.calgary.ca/communities/profiles/bonavista-downs.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bonavista-downs.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bonavista-downs.pdf",
+      "size_bytes": 1213792,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bowness",
+      "community_label": "Bowness",
+      "page_url": "https://www.calgary.ca/communities/profiles/bowness.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bowness.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bowness.pdf",
+      "size_bytes": 1348343,
+      "status": "downloaded"
+    },
+    {
+      "slug": "braeside",
+      "community_label": "Braeside",
+      "page_url": "https://www.calgary.ca/communities/profiles/braeside.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/braeside.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\braeside.pdf",
+      "size_bytes": 1262324,
+      "status": "downloaded"
+    },
+    {
+      "slug": "brentwood",
+      "community_label": "Brentwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/brentwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/brentwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\brentwood.pdf",
+      "size_bytes": 1369085,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bridgeland-riverside",
+      "community_label": "Bridgeland/Riverside",
+      "page_url": "https://www.calgary.ca/communities/profiles/bridgeland-riverside.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bridgeland-riverside.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bridgeland-riverside.pdf",
+      "size_bytes": 1323579,
+      "status": "downloaded"
+    },
+    {
+      "slug": "bridlewood",
+      "community_label": "Bridlewood",
+      "page_url": "https://www.calgary.ca/communities/profiles/bridlewood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/bridlewood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\bridlewood.pdf",
+      "size_bytes": 1266492,
+      "status": "downloaded"
+    },
+    {
+      "slug": "britannia",
+      "community_label": "Britannia",
+      "page_url": "https://www.calgary.ca/communities/profiles/britannia.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/britannia.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\britannia.pdf",
+      "size_bytes": 1205565,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cambrian-heights",
+      "community_label": "Cambrian Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/cambrian-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cambrian-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cambrian-heights.pdf",
+      "size_bytes": 1266624,
+      "status": "downloaded"
+    },
+    {
+      "slug": "canyon-meadows",
+      "community_label": "Canyon Meadows",
+      "page_url": "https://www.calgary.ca/communities/profiles/canyon-meadows.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/canyon-meadows.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\canyon-meadows.pdf",
+      "size_bytes": 1370996,
+      "status": "downloaded"
+    },
+    {
+      "slug": "capitol-hill",
+      "community_label": "Capitol Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/capitol-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/capitol-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\capitol-hill.pdf",
+      "size_bytes": 1249307,
+      "status": "downloaded"
+    },
+    {
+      "slug": "carrington",
+      "community_label": "Carrington",
+      "page_url": "https://www.calgary.ca/communities/profiles/carrington.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/carrington.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\carrington.pdf",
+      "size_bytes": 1216798,
+      "status": "downloaded"
+    },
+    {
+      "slug": "castleridge",
+      "community_label": "Castleridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/castleridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/castleridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\castleridge.pdf",
+      "size_bytes": 1267956,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cedarbrae",
+      "community_label": "Cedarbrae",
+      "page_url": "https://www.calgary.ca/communities/profiles/cedarbrae.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cedarbrae.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cedarbrae.pdf",
+      "size_bytes": 1295715,
+      "status": "downloaded"
+    },
+    {
+      "slug": "chaparral",
+      "community_label": "Chaparral",
+      "page_url": "https://www.calgary.ca/communities/profiles/chaparral.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/chaparral.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\chaparral.pdf",
+      "size_bytes": 1293529,
+      "status": "downloaded"
+    },
+    {
+      "slug": "charleswood",
+      "community_label": "Charleswood",
+      "page_url": "https://www.calgary.ca/communities/profiles/charleswood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/charleswood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\charleswood.pdf",
+      "size_bytes": 1277816,
+      "status": "downloaded"
+    },
+    {
+      "slug": "chinatown",
+      "community_label": "Chinatown",
+      "page_url": "https://www.calgary.ca/communities/profiles/chinatown.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/chinatown.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\chinatown.pdf",
+      "size_bytes": 1187857,
+      "status": "downloaded"
+    },
+    {
+      "slug": "chinook-park",
+      "community_label": "Chinook Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/chinook-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/chinook-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\chinook-park.pdf",
+      "size_bytes": 1175706,
+      "status": "downloaded"
+    },
+    {
+      "slug": "christie-park",
+      "community_label": "Christie Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/christie-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/christie-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\christie-park.pdf",
+      "size_bytes": 1234368,
+      "status": "downloaded"
+    },
+    {
+      "slug": "citadel",
+      "community_label": "Citadel",
+      "page_url": "https://www.calgary.ca/communities/profiles/citadel.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/citadel.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\citadel.pdf",
+      "size_bytes": 1309392,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cityscape",
+      "community_label": "Cityscape",
+      "page_url": "https://www.calgary.ca/communities/profiles/cityscape.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cityscape.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cityscape.pdf",
+      "size_bytes": 1225466,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cliff-bungalow",
+      "community_label": "Cliff Bungalow",
+      "page_url": "https://www.calgary.ca/communities/profiles/cliff-bungalow.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cliff-bungalow.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cliff-bungalow.pdf",
+      "size_bytes": 1143984,
+      "status": "downloaded"
+    },
+    {
+      "slug": "coach-hill",
+      "community_label": "Coach Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/coach-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/coach-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\coach-hill.pdf",
+      "size_bytes": 1236261,
+      "status": "downloaded"
+    },
+    {
+      "slug": "collingwood",
+      "community_label": "Collingwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/collingwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/collingwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\collingwood.pdf",
+      "size_bytes": 1238153,
+      "status": "downloaded"
+    },
+    {
+      "slug": "copperfield",
+      "community_label": "Copperfield",
+      "page_url": "https://www.calgary.ca/communities/profiles/copperfield.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/copperfield.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\copperfield.pdf",
+      "size_bytes": 1326670,
+      "status": "downloaded"
+    },
+    {
+      "slug": "coral-springs",
+      "community_label": "Coral Springs",
+      "page_url": "https://www.calgary.ca/communities/profiles/coral-springs.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/coral-springs.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\coral-springs.pdf",
+      "size_bytes": 1270625,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cornerstone",
+      "community_label": "Cornerstone",
+      "page_url": "https://www.calgary.ca/communities/profiles/cornerstone.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cornerstone.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cornerstone.pdf",
+      "size_bytes": 1175546,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cougar-ridge",
+      "community_label": "Cougar Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/cougar-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cougar-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cougar-ridge.pdf",
+      "size_bytes": 1226978,
+      "status": "downloaded"
+    },
+    {
+      "slug": "country-hills",
+      "community_label": "Country Hills",
+      "page_url": "https://www.calgary.ca/communities/profiles/country-hills.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/country-hills.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\country-hills.pdf",
+      "size_bytes": 1343793,
+      "status": "downloaded"
+    },
+    {
+      "slug": "country-hills-village",
+      "community_label": "Country Hills Village",
+      "page_url": "https://www.calgary.ca/communities/profiles/country-hills-village.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/country-hills-village.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\country-hills-village.pdf",
+      "size_bytes": 1290434,
+      "status": "downloaded"
+    },
+    {
+      "slug": "coventry-hills",
+      "community_label": "Coventry Hills",
+      "page_url": "https://www.calgary.ca/communities/profiles/coventry-hills.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/coventry-hills.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\coventry-hills.pdf",
+      "size_bytes": 1461088,
+      "status": "downloaded"
+    },
+    {
+      "slug": "cranston",
+      "community_label": "Cranst\u200bon",
+      "page_url": "https://www.calgary.ca/communities/profiles/cranston.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/cranston.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\cranston.pdf",
+      "size_bytes": 1405462,
+      "status": "downloaded"
+    },
+    {
+      "slug": "crescent-heights",
+      "community_label": "Crescent He\u200bights",
+      "page_url": "https://www.calgary.ca/communities/profiles/crescent-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/crescent-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\crescent-heights.pdf",
+      "size_bytes": 1296509,
+      "status": "downloaded"
+    },
+    {
+      "slug": "crestmont",
+      "community_label": "Crestmont",
+      "page_url": "https://www.calgary.ca/communities/profiles/crestmont.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/crestmont.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\crestmont.pdf",
+      "size_bytes": 1172667,
+      "status": "downloaded"
+    },
+    {
+      "slug": "currie-barracks",
+      "community_label": "Currie Ba\u200brracks\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/currie-barracks.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/currie-barracks.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\currie-barracks.pdf",
+      "size_bytes": 1313425,
+      "status": "downloaded"
+    },
+    {
+      "slug": "dalhousie",
+      "community_label": "Dalhousie",
+      "page_url": "https://www.calgary.ca/communities/profiles/dalhousie.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/dalhousie.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\dalhousie.pdf",
+      "size_bytes": 1248650,
+      "status": "downloaded"
+    },
+    {
+      "slug": "deer-ridge",
+      "community_label": "Deer Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/deer-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/deer-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\deer-ridge.pdf",
+      "size_bytes": 1355597,
+      "status": "downloaded"
+    },
+    {
+      "slug": "deer-run",
+      "community_label": "Deer Run",
+      "page_url": "https://www.calgary.ca/communities/profiles/deer-run.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/deer-run.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\deer-run.pdf",
+      "size_bytes": 1354367,
+      "status": "downloaded"
+    },
+    {
+      "slug": "diamond-cove",
+      "community_label": "Diamond Cove",
+      "page_url": "https://www.calgary.ca/communities/profiles/diamond-cove.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/diamond-cove.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\diamond-cove.pdf",
+      "size_bytes": 1342349,
+      "status": "downloaded"
+    },
+    {
+      "slug": "discovery-ridge",
+      "community_label": "Discovery Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/discovery-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/discovery-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\discovery-ridge.pdf",
+      "size_bytes": 1212343,
+      "status": "downloaded"
+    },
+    {
+      "slug": "douglasdale-glen",
+      "community_label": "Douglasdale/Glen",
+      "page_url": "https://www.calgary.ca/communities/profiles/douglasdale-glen.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/douglasdale-glen.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\douglasdale-glen.pdf",
+      "size_bytes": 1351483,
+      "status": "downloaded"
+    },
+    {
+      "slug": "dover",
+      "community_label": "Dover",
+      "page_url": "https://www.calgary.ca/communities/profiles/dover.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/dover.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\dover.pdf",
+      "size_bytes": 1341965,
+      "status": "downloaded"
+    },
+    {
+      "slug": "downtown-commercial-core",
+      "community_label": "Downtown Commercial Core",
+      "page_url": "https://www.calgary.ca/communities/profiles/downtown-commercial-core.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/downtown-commercial-core.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\downtown-commercial-core.pdf",
+      "size_bytes": 1251074,
+      "status": "downloaded"
+    },
+    {
+      "slug": "downtown-east-village",
+      "community_label": "Downtown East Village",
+      "page_url": "https://www.calgary.ca/communities/profiles/downtown-east-village.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/downtown-east-village.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\downtown-east-village.pdf",
+      "size_bytes": 1230795,
+      "status": "downloaded"
+    },
+    {
+      "slug": "downtown-west-end",
+      "community_label": "Downtown West End",
+      "page_url": "https://www.calgary.ca/communities/profiles/downtown-west-end.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/downtown-west-end.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\downtown-west-end.pdf",
+      "size_bytes": 1237474,
+      "status": "downloaded"
+    },
+    {
+      "slug": "eagle-ridge",
+      "community_label": "Eagle Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/eagle-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/eagle-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\eagle-ridge.pdf",
+      "size_bytes": 1250824,
+      "status": "downloaded"
+    },
+    {
+      "slug": "eau-claire",
+      "community_label": "Eau Claire",
+      "page_url": "https://www.calgary.ca/communities/profiles/eau-claire.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/eau-claire.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\eau-claire.pdf",
+      "size_bytes": 1213942,
+      "status": "skipped_existing"
+    },
+    {
+      "slug": "edgemont",
+      "community_label": "Edgemont",
+      "page_url": "https://www.calgary.ca/communities/profiles/edgemont.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/edgemont.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\edgemont.pdf",
+      "size_bytes": 1498680,
+      "status": "downloaded"
+    },
+    {
+      "slug": "elbow-park",
+      "community_label": "Elbow Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/elbow-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/elbow-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\elbow-park.pdf",
+      "size_bytes": 1284947,
+      "status": "downloaded"
+    },
+    {
+      "slug": "elboya",
+      "community_label": "Elboya",
+      "page_url": "https://www.calgary.ca/communities/profiles/elboya.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/elboya.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\elboya.pdf",
+      "size_bytes": 1264219,
+      "status": "downloaded"
+    },
+    {
+      "slug": "erin-woods",
+      "community_label": "Erin Woods",
+      "page_url": "https://www.calgary.ca/communities/profiles/erin-woods.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/erin-woods.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\erin-woods.pdf",
+      "size_bytes": 1329881,
+      "status": "downloaded"
+    },
+    {
+      "slug": "erlton",
+      "community_label": "Erlton",
+      "page_url": "https://www.calgary.ca/communities/profiles/erlton.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/erlton.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\erlton.pdf",
+      "size_bytes": 1166371,
+      "status": "downloaded"
+    },
+    {
+      "slug": "evanston",
+      "community_label": "Evanston",
+      "page_url": "https://www.calgary.ca/communities/profiles/evanston.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/evanston.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\evanston.pdf",
+      "size_bytes": 1222913,
+      "status": "downloaded"
+    },
+    {
+      "slug": "evergreen",
+      "community_label": "Evergreen",
+      "page_url": "https://www.calgary.ca/communities/profiles/evergreen.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/evergreen.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\evergreen.pdf",
+      "size_bytes": 1380795,
+      "status": "downloaded"
+    },
+    {
+      "slug": "fairview",
+      "community_label": "Fairview",
+      "page_url": "https://www.calgary.ca/communities/profiles/fairview.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/fairview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\fairview.pdf",
+      "size_bytes": 1324827,
+      "status": "downloaded"
+    },
+    {
+      "slug": "falconridge",
+      "community_label": "Falconridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/falconridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/falconridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\falconridge.pdf",
+      "size_bytes": 1422307,
+      "status": "downloaded"
+    },
+    {
+      "slug": "fish-creek-park",
+      "community_label": "Fish Creek Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/fish-creek-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/fish-creek-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\fish-creek-park.pdf",
+      "size_bytes": 1195616,
+      "status": "downloaded"
+    },
+    {
+      "slug": "forest-heights",
+      "community_label": "Forest Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/forest-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/forest-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\forest-heights.pdf",
+      "size_bytes": 1234201,
+      "status": "downloaded"
+    },
+    {
+      "slug": "forest-lawn",
+      "community_label": "Forest Lawn",
+      "page_url": "https://www.calgary.ca/communities/profiles/forest-lawn.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/forest-lawn.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\forest-lawn.pdf",
+      "size_bytes": 1274757,
+      "status": "downloaded"
+    },
+    {
+      "slug": "garrison-green",
+      "community_label": "Garrison Green",
+      "page_url": "https://www.calgary.ca/communities/profiles/garrison-green.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/garrison-green.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\garrison-green.pdf",
+      "size_bytes": 1214815,
+      "status": "downloaded"
+    },
+    {
+      "slug": "garrison-woods",
+      "community_label": "Garrison Woods",
+      "page_url": "https://www.calgary.ca/communities/profiles/garrison-woods.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/garrison-woods.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\garrison-woods.pdf",
+      "size_bytes": 1177830,
+      "status": "downloaded"
+    },
+    {
+      "slug": "glamorgan",
+      "community_label": "Glamorgan",
+      "page_url": "https://www.calgary.ca/communities/profiles/glamorgan.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/glamorgan.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\glamorgan.pdf",
+      "size_bytes": 1321735,
+      "status": "downloaded"
+    },
+    {
+      "slug": "glenbrook",
+      "community_label": "Glenbrook",
+      "page_url": "https://www.calgary.ca/communities/profiles/glenbrook.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/glenbrook.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\glenbrook.pdf",
+      "size_bytes": 1300122,
+      "status": "downloaded"
+    },
+    {
+      "slug": "glendale",
+      "community_label": "Glendale",
+      "page_url": "https://www.calgary.ca/communities/profiles/glendale.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/glendale.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\glendale.pdf",
+      "size_bytes": 1239113,
+      "status": "downloaded"
+    },
+    {
+      "slug": "greenview",
+      "community_label": "Greenview",
+      "page_url": "https://www.calgary.ca/communities/profiles/greenview.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/greenview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\greenview.pdf",
+      "size_bytes": 1200557,
+      "status": "downloaded"
+    },
+    {
+      "slug": "greenwood-greenbriar",
+      "community_label": "Greenwood/Greenbriar",
+      "page_url": "https://www.calgary.ca/communities/profiles/greenwood-greenbriar.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/greenwood-greenbriar.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\greenwood-greenbriar.pdf",
+      "size_bytes": 1365612,
+      "status": "downloaded"
+    },
+    {
+      "slug": "hamptons",
+      "community_label": "Hamptons",
+      "page_url": "https://www.calgary.ca/communities/profiles/hamptons.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/hamptons.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\hamptons.pdf",
+      "size_bytes": 1371119,
+      "status": "downloaded"
+    },
+    {
+      "slug": "harvest-hills",
+      "community_label": "Harvest Hills",
+      "page_url": "https://www.calgary.ca/communities/profiles/harvest-hills.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/harvest-hills.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\harvest-hills.pdf",
+      "size_bytes": 1351516,
+      "status": "downloaded"
+    },
+    {
+      "slug": "hawkwood",
+      "community_label": "Hawkwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/hawkwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/hawkwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\hawkwood.pdf",
+      "size_bytes": 1444443,
+      "status": "downloaded"
+    },
+    {
+      "slug": "haysboro",
+      "community_label": "Haysboro",
+      "page_url": "https://www.calgary.ca/communities/profiles/haysboro.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/haysboro.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\haysboro.pdf",
+      "size_bytes": 1370015,
+      "status": "downloaded"
+    },
+    {
+      "slug": "hidden-valley",
+      "community_label": "Hidden Valley",
+      "page_url": "https://www.calgary.ca/communities/profiles/hidden-valley.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/hidden-valley.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\hidden-valley.pdf",
+      "size_bytes": 1356857,
+      "status": "downloaded"
+    },
+    {
+      "slug": "highland-park",
+      "community_label": "Highland Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/highland-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/highland-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\highland-park.pdf",
+      "size_bytes": 1250487,
+      "status": "downloaded"
+    },
+    {
+      "slug": "highwood",
+      "community_label": "Highwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/highwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/highwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\highwood.pdf",
+      "size_bytes": 1275334,
+      "status": "downloaded"
+    },
+    {
+      "slug": "hillhurst",
+      "community_label": "Hillhurst",
+      "page_url": "https://www.calgary.ca/communities/profiles/hillhurst.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/hillhurst.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\hillhurst.pdf",
+      "size_bytes": 1282077,
+      "status": "downloaded"
+    },
+    {
+      "slug": "hounsfield-heights-briar-hill",
+      "community_label": "Hounsfield Heights/Briar Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/hounsfield-heights-briar-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/hounsfield-heights-briar-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\hounsfield-heights-briar-hill.pdf",
+      "size_bytes": 1240025,
+      "status": "downloaded"
+    },
+    {
+      "slug": "huntington-hills",
+      "community_label": "Huntington Hills",
+      "page_url": "https://www.calgary.ca/communities/profiles/huntington-hills.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/huntington-hills.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\huntington-hills.pdf",
+      "size_bytes": 1403648,
+      "status": "downloaded"
+    },
+    {
+      "slug": "inglewood",
+      "community_label": "Inglewood",
+      "page_url": "https://www.calgary.ca/communities/profiles/inglewood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/inglewood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\inglewood.pdf",
+      "size_bytes": 1332410,
+      "status": "downloaded"
+    },
+    {
+      "slug": "kelvin-grove",
+      "community_label": "Kelvin Grove",
+      "page_url": "https://www.calgary.ca/communities/profiles/kelvin-grove.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/kelvin-grove.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\kelvin-grove.pdf",
+      "size_bytes": 1211454,
+      "status": "downloaded"
+    },
+    {
+      "slug": "killarney-glengarry",
+      "community_label": "Killarney/Glengarry",
+      "page_url": "https://www.calgary.ca/communities/profiles/killarney-glengarry.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/killarney-glengarry.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\killarney-glengarry.pdf",
+      "size_bytes": 1218083,
+      "status": "downloaded"
+    },
+    {
+      "slug": "kincora",
+      "community_label": "Kincora",
+      "page_url": "https://www.calgary.ca/communities/profiles/kincora.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/kincora.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\kincora.pdf",
+      "size_bytes": 1221549,
+      "status": "downloaded"
+    },
+    {
+      "slug": "kingsland",
+      "community_label": "Kingsland",
+      "page_url": "https://www.calgary.ca/communities/profiles/kingsland.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/kingsland.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\kingsland.pdf",
+      "size_bytes": 1245091,
+      "status": "downloaded"
+    },
+    {
+      "slug": "lake-bonavista",
+      "community_label": "Lake Bonavista",
+      "page_url": "https://www.calgary.ca/communities/profiles/lake-bonavista.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/lake-bonavista.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\lake-bonavista.pdf",
+      "size_bytes": 1477875,
+      "status": "downloaded"
+    },
+    {
+      "slug": "lakeview",
+      "community_label": "Lakeview",
+      "page_url": "https://www.calgary.ca/communities/profiles/lakeview.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/lakeview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\lakeview.pdf",
+      "size_bytes": 1365878,
+      "status": "downloaded"
+    },
+    {
+      "slug": "legacy",
+      "community_label": "Legacy",
+      "page_url": "https://www.calgary.ca/communities/profiles/legacy.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/legacy.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\legacy.pdf",
+      "size_bytes": 1291418,
+      "status": "downloaded"
+    },
+    {
+      "slug": "lincoln-park",
+      "community_label": "Lincoln Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/lincoln-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/lincoln-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\lincoln-park.pdf",
+      "size_bytes": 1398561,
+      "status": "downloaded"
+    },
+    {
+      "slug": "livingston",
+      "community_label": "Livingston",
+      "page_url": "https://www.calgary.ca/communities/profiles/livingston.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/livingston.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\livingston.pdf",
+      "size_bytes": 1246106,
+      "status": "downloaded"
+    },
+    {
+      "slug": "lower-mount-royal",
+      "community_label": "Lower Mount Royal",
+      "page_url": "https://www.calgary.ca/communities/profiles/lower-mount-royal.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/lower-mount-royal.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\lower-mount-royal.pdf",
+      "size_bytes": 1156513,
+      "status": "downloaded"
+    },
+    {
+      "slug": "macewan-glen",
+      "community_label": "MacEwan Glen",
+      "page_url": "https://www.calgary.ca/communities/profiles/macewan-glen.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/macewan-glen.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\macewan-glen.pdf",
+      "size_bytes": 1358119,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mahogany",
+      "community_label": "Mahogany",
+      "page_url": "https://www.calgary.ca/communities/profiles/mahogany.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mahogany.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mahogany.pdf",
+      "size_bytes": 1338656,
+      "status": "downloaded"
+    },
+    {
+      "slug": "manchester",
+      "community_label": "Manchester",
+      "page_url": "https://www.calgary.ca/communities/profiles/manchester.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/manchester.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\manchester.pdf",
+      "size_bytes": 1185806,
+      "status": "downloaded"
+    },
+    {
+      "slug": "maple-ridge",
+      "community_label": "Maple Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/maple-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/maple-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\maple-ridge.pdf",
+      "size_bytes": 1275250,
+      "status": "downloaded"
+    },
+    {
+      "slug": "marlborough",
+      "community_label": "Marlborough",
+      "page_url": "https://www.calgary.ca/communities/profiles/marlborough.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/marlborough.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\marlborough.pdf",
+      "size_bytes": 1331976,
+      "status": "downloaded"
+    },
+    {
+      "slug": "marlborough-park",
+      "community_label": "Marlborough Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/marlborough-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/marlborough-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\marlborough-park.pdf",
+      "size_bytes": 1274991,
+      "status": "downloaded"
+    },
+    {
+      "slug": "martindale",
+      "community_label": "Martindale",
+      "page_url": "https://www.calgary.ca/communities/profiles/martindale.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/martindale.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\martindale.pdf",
+      "size_bytes": 1272259,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mayfair",
+      "community_label": "Mayfair",
+      "page_url": "https://www.calgary.ca/communities/profiles/mayfair.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mayfair.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mayfair.pdf",
+      "size_bytes": 1073801,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mayland-heights",
+      "community_label": "Mayland Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/mayland-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mayland-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mayland-heights.pdf",
+      "size_bytes": 1318077,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mckenzie-lake",
+      "community_label": "McKenzie Lake",
+      "page_url": "https://www.calgary.ca/communities/profiles/mckenzie-lake.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mckenzie-lake.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mckenzie-lake.pdf",
+      "size_bytes": 1334188,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mckenzie-towne",
+      "community_label": "McKenzie Towne",
+      "page_url": "https://www.calgary.ca/communities/profiles/mckenzie-towne.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mckenzie-towne.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mckenzie-towne.pdf",
+      "size_bytes": 1335580,
+      "status": "downloaded"
+    },
+    {
+      "slug": "meadowlark-park",
+      "community_label": "Meadowlark Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/meadowlark-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/meadowlark-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\meadowlark-park.pdf",
+      "size_bytes": 1191128,
+      "status": "downloaded"
+    },
+    {
+      "slug": "midnapore",
+      "community_label": "Midnapore",
+      "page_url": "https://www.calgary.ca/communities/profiles/midnapore.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/midnapore.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\midnapore.pdf",
+      "size_bytes": 1218730,
+      "status": "downloaded"
+    },
+    {
+      "slug": "millrise",
+      "community_label": "Millrise",
+      "page_url": "https://www.calgary.ca/communities/profiles/millrise.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/millrise.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\millrise.pdf",
+      "size_bytes": 1245582,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mission",
+      "community_label": "Mission",
+      "page_url": "https://www.calgary.ca/communities/profiles/mission.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mission.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mission.pdf",
+      "size_bytes": 1157680,
+      "status": "downloaded"
+    },
+    {
+      "slug": "monterey-park",
+      "community_label": "Monterey Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/monterey-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/monterey-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\monterey-park.pdf",
+      "size_bytes": 1168288,
+      "status": "downloaded"
+    },
+    {
+      "slug": "montgomery",
+      "community_label": "Montgomery",
+      "page_url": "https://www.calgary.ca/communities/profiles/montgomery.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/montgomery.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\montgomery.pdf",
+      "size_bytes": 1333002,
+      "status": "downloaded"
+    },
+    {
+      "slug": "mount-pleasant",
+      "community_label": "Mount Pleasant",
+      "page_url": "https://www.calgary.ca/communities/profiles/mount-pleasant.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/mount-pleasant.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\mount-pleasant.pdf",
+      "size_bytes": 1253904,
+      "status": "downloaded"
+    },
+    {
+      "slug": "new-brighton",
+      "community_label": "New Brighton",
+      "page_url": "https://www.calgary.ca/communities/profiles/new-brighton.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/new-brighton.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\new-brighton.pdf",
+      "size_bytes": 1302368,
+      "status": "downloaded"
+    },
+    {
+      "slug": "nolan-hill",
+      "community_label": "Nolan\u00a0Hill\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/nolan-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/nolan-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\nolan-hill.pdf",
+      "size_bytes": 1346878,
+      "status": "downloaded"
+    },
+    {
+      "slug": "north-glenmore-park",
+      "community_label": "North Glenmore Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/north-glenmore-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/north-glenmore-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\north-glenmore-park.pdf",
+      "size_bytes": 1254478,
+      "status": "downloaded"
+    },
+    {
+      "slug": "north-haven",
+      "community_label": "North Haven",
+      "page_url": "https://www.calgary.ca/communities/profiles/north-haven.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/north-haven.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\north-haven.pdf",
+      "size_bytes": 1227271,
+      "status": "downloaded"
+    },
+    {
+      "slug": "north-haven-upper",
+      "community_label": "North Haven Upper",
+      "page_url": "https://www.calgary.ca/communities/profiles/north-haven-upper.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/north-haven-upper.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\north-haven-upper.pdf",
+      "size_bytes": 1237913,
+      "status": "downloaded"
+    },
+    {
+      "slug": "oakridge",
+      "community_label": "Oakridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/oakridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/oakridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\oakridge.pdf",
+      "size_bytes": 1277023,
+      "status": "downloaded"
+    },
+    {
+      "slug": "ogden",
+      "community_label": "Ogden",
+      "page_url": "https://www.calgary.ca/communities/profiles/ogden.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/ogden.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\ogden.pdf",
+      "size_bytes": 1144463,
+      "status": "downloaded"
+    },
+    {
+      "slug": "palliser",
+      "community_label": "Palliser",
+      "page_url": "https://www.calgary.ca/communities/profiles/palliser.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/palliser.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\palliser.pdf",
+      "size_bytes": 1178983,
+      "status": "downloaded"
+    },
+    {
+      "slug": "panorama-hills",
+      "community_label": "Panorama Hills",
+      "page_url": "https://www.calgary.ca/communities/profiles/panorama-hills.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/panorama-hills.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\panorama-hills.pdf",
+      "size_bytes": 1520059,
+      "status": "downloaded"
+    },
+    {
+      "slug": "parkdale",
+      "community_label": "Parkdale",
+      "page_url": "https://www.calgary.ca/communities/profiles/parkdale.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/parkdale.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\parkdale.pdf",
+      "size_bytes": 1253661,
+      "status": "downloaded"
+    },
+    {
+      "slug": "parkhill",
+      "community_label": "Parkhill",
+      "page_url": "https://www.calgary.ca/communities/profiles/parkhill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/parkhill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\parkhill.pdf",
+      "size_bytes": 1206755,
+      "status": "downloaded"
+    },
+    {
+      "slug": "parkland",
+      "community_label": "Parkland",
+      "page_url": "https://www.calgary.ca/communities/profiles/parkland.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/parkland.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\parkland.pdf",
+      "size_bytes": 1247049,
+      "status": "downloaded"
+    },
+    {
+      "slug": "patterson",
+      "community_label": "Patterson",
+      "page_url": "https://www.calgary.ca/communities/profiles/patterson.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/patterson.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\patterson.pdf",
+      "size_bytes": 1269095,
+      "status": "downloaded"
+    },
+    {
+      "slug": "penbrooke-meadows",
+      "community_label": "Penbrooke Meadows",
+      "page_url": "https://www.calgary.ca/communities/profiles/penbrooke-meadows.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/penbrooke-meadows.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\penbrooke-meadows.pdf",
+      "size_bytes": 1315428,
+      "status": "downloaded"
+    },
+    {
+      "slug": "pine-creek",
+      "community_label": "Pine Creek",
+      "page_url": "https://www.calgary.ca/communities/profiles/pine-creek.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/pine-creek.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\pine-creek.pdf",
+      "size_bytes": 1153669,
+      "status": "downloaded"
+    },
+    {
+      "slug": "pineridge",
+      "community_label": "Pineridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/pineridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/pineridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\pineridge.pdf",
+      "size_bytes": 1315189,
+      "status": "downloaded"
+    },
+    {
+      "slug": "point-mckay",
+      "community_label": "Point Mckay\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/point-mckay.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/point-mckay.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\point-mckay.pdf",
+      "size_bytes": 1215782,
+      "status": "downloaded"
+    },
+    {
+      "slug": "pump-hill",
+      "community_label": "Pump Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/pump-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/pump-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\pump-hill.pdf",
+      "size_bytes": 1109979,
+      "status": "downloaded"
+    },
+    {
+      "slug": "queens-park-village",
+      "community_label": "Queens Park Village",
+      "page_url": "https://www.calgary.ca/communities/profiles/queens-park-village.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/queens-park-village.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\queens-park-village.pdf",
+      "size_bytes": 1217712,
+      "status": "downloaded"
+    },
+    {
+      "slug": "queensland",
+      "community_label": "Queensland",
+      "page_url": "https://www.calgary.ca/communities/profiles/queensland.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/queensland.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\queensland.pdf",
+      "size_bytes": 1329341,
+      "status": "downloaded"
+    },
+    {
+      "slug": "ramsay",
+      "community_label": "Ramsay",
+      "page_url": "https://www.calgary.ca/communities/profiles/ramsay.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/ramsay.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\ramsay.pdf",
+      "size_bytes": 1233620,
+      "status": "downloaded"
+    },
+    {
+      "slug": "ranchlands",
+      "community_label": "Ranchlands",
+      "page_url": "https://www.calgary.ca/communities/profiles/ranchlands.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/ranchlands.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\ranchlands.pdf",
+      "size_bytes": 1192573,
+      "status": "downloaded"
+    },
+    {
+      "slug": "red-carpet",
+      "community_label": "Red Carpet",
+      "page_url": "https://www.calgary.ca/communities/profiles/red-carpet.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/red-carpet.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\red-carpet.pdf",
+      "size_bytes": 1090407,
+      "status": "downloaded"
+    },
+    {
+      "slug": "redstone",
+      "community_label": "Redstone",
+      "page_url": "https://www.calgary.ca/communities/profiles/redstone.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/redstone.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\redstone.pdf",
+      "size_bytes": 1207484,
+      "status": "downloaded"
+    },
+    {
+      "slug": "renfrew",
+      "community_label": "Renfrew",
+      "page_url": "https://www.calgary.ca/communities/profiles/renfrew.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/renfrew.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\renfrew.pdf",
+      "size_bytes": 1330638,
+      "status": "downloaded"
+    },
+    {
+      "slug": "richmond",
+      "community_label": "Richmond",
+      "page_url": "https://www.calgary.ca/communities/profiles/richmond.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/richmond.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\richmond.pdf",
+      "size_bytes": 1196304,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rideau-park",
+      "community_label": "Rideau Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/rideau-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rideau-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rideau-park.pdf",
+      "size_bytes": 1173105,
+      "status": "downloaded"
+    },
+    {
+      "slug": "riverbend",
+      "community_label": "Riverbend\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/riverbend.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/riverbend.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\riverbend.pdf",
+      "size_bytes": 1348619,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rocky-ridge",
+      "community_label": "Rocky Ridge\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/rocky-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rocky-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rocky-ridge.pdf",
+      "size_bytes": 1305724,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rosedale",
+      "community_label": "Rosedale",
+      "page_url": "https://www.calgary.ca/communities/profiles/rosedale.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rosedale.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rosedale.pdf",
+      "size_bytes": 1154665,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rosemont",
+      "community_label": "Rosemont",
+      "page_url": "https://www.calgary.ca/communities/profiles/rosemont.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rosemont.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rosemont.pdf",
+      "size_bytes": 1180309,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rosscarrock",
+      "community_label": "Rosscarrock",
+      "page_url": "https://www.calgary.ca/communities/profiles/rosscarrock.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rosscarrock.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rosscarrock.pdf",
+      "size_bytes": 1220774,
+      "status": "downloaded"
+    },
+    {
+      "slug": "roxboro",
+      "community_label": "Roxboro",
+      "page_url": "https://www.calgary.ca/communities/profiles/roxboro.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/roxboro.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\roxboro.pdf",
+      "size_bytes": 1169798,
+      "status": "downloaded"
+    },
+    {
+      "slug": "royal-oak",
+      "community_label": "Royal Oak",
+      "page_url": "https://www.calgary.ca/communities/profiles/royal-oak.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/royal-oak.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\royal-oak.pdf",
+      "size_bytes": 1315232,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rundle",
+      "community_label": "Rundle",
+      "page_url": "https://www.calgary.ca/communities/profiles/rundle.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rundle.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rundle.pdf",
+      "size_bytes": 1357967,
+      "status": "downloaded"
+    },
+    {
+      "slug": "rutland-park",
+      "community_label": "Rutland Park\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/rutland-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/rutland-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\rutland-park.pdf",
+      "size_bytes": 1201586,
+      "status": "downloaded"
+    },
+    {
+      "slug": "saddle-ridge",
+      "community_label": "Saddle Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/saddle-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/saddle-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\saddle-ridge.pdf",
+      "size_bytes": 1293778,
+      "status": "downloaded"
+    },
+    {
+      "slug": "sage-hill",
+      "community_label": "Sage Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/sage-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/sage-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\sage-hill.pdf",
+      "size_bytes": 1329442,
+      "status": "downloaded"
+    },
+    {
+      "slug": "sandstone-valley",
+      "community_label": "Sandstone Valley",
+      "page_url": "https://www.calgary.ca/communities/profiles/sandstone-valley.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/sandstone-valley.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\sandstone-valley.pdf",
+      "size_bytes": 1344017,
+      "status": "downloaded"
+    },
+    {
+      "slug": "scarboro",
+      "community_label": "Scarboro",
+      "page_url": "https://www.calgary.ca/communities/profiles/scarboro.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/scarboro.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\scarboro.pdf",
+      "size_bytes": 1219339,
+      "status": "downloaded"
+    },
+    {
+      "slug": "scarboro-sunalta-west",
+      "community_label": "Scarboro/Sunalta West",
+      "page_url": "https://www.calgary.ca/communities/profiles/scarboro-sunalta-west.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/scarboro-sunalta-west.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\scarboro-sunalta-west.pdf",
+      "size_bytes": 1277492,
+      "status": "downloaded"
+    },
+    {
+      "slug": "scenic-acres",
+      "community_label": "Scenic Acres",
+      "page_url": "https://www.calgary.ca/communities/profiles/scenic-acres.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/scenic-acres.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\scenic-acres.pdf",
+      "size_bytes": 1377089,
+      "status": "downloaded"
+    },
+    {
+      "slug": "seton",
+      "community_label": "Seton",
+      "page_url": "https://www.calgary.ca/communities/profiles/seton.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/seton.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\seton.pdf",
+      "size_bytes": 1336995,
+      "status": "downloaded"
+    },
+    {
+      "slug": "shaganappi",
+      "community_label": "Shaganappi",
+      "page_url": "https://www.calgary.ca/communities/profiles/shaganappi.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/shaganappi.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\shaganappi.pdf",
+      "size_bytes": 1206898,
+      "status": "downloaded"
+    },
+    {
+      "slug": "shawnee-slopes",
+      "community_label": "Shawnee Slopes",
+      "page_url": "https://www.calgary.ca/communities/profiles/shawnee-slopes.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/shawnee-slopes.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\shawnee-slopes.pdf",
+      "size_bytes": 1257805,
+      "status": "downloaded"
+    },
+    {
+      "slug": "shawnessy",
+      "community_label": "Shawnessy",
+      "page_url": "https://www.calgary.ca/communities/profiles/shawnessy.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/shawnessy.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\shawnessy.pdf",
+      "size_bytes": 1358904,
+      "status": "downloaded"
+    },
+    {
+      "slug": "shepard-industrial",
+      "community_label": "Shepard Industrial",
+      "page_url": "https://www.calgary.ca/communities/profiles/shepard-industrial.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/shepard-industrial.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\shepard-industrial.pdf",
+      "size_bytes": 1052184,
+      "status": "downloaded"
+    },
+    {
+      "slug": "sherwood",
+      "community_label": "Sherwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/sherwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/sherwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\sherwood.pdf",
+      "size_bytes": 1298107,
+      "status": "downloaded"
+    },
+    {
+      "slug": "signal-hill",
+      "community_label": "Signal Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/signal-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/signal-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\signal-hill.pdf",
+      "size_bytes": 1314306,
+      "status": "downloaded"
+    },
+    {
+      "slug": "silver-springs",
+      "community_label": "Silver Springs",
+      "page_url": "https://www.calgary.ca/communities/profiles/silver-springs.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/silver-springs.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\silver-springs.pdf",
+      "size_bytes": 1343197,
+      "status": "downloaded"
+    },
+    {
+      "slug": "silverado",
+      "community_label": "Silverado",
+      "page_url": "https://www.calgary.ca/communities/profiles/silverado.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/silverado.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\silverado.pdf",
+      "size_bytes": 1265988,
+      "status": "downloaded"
+    },
+    {
+      "slug": "skyview-ranch",
+      "community_label": "Skyview Ranch",
+      "page_url": "https://www.calgary.ca/communities/profiles/skyview-ranch.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/skyview-ranch.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\skyview-ranch.pdf",
+      "size_bytes": 1209363,
+      "status": "downloaded"
+    },
+    {
+      "slug": "somerset",
+      "community_label": "Somerset",
+      "page_url": "https://www.calgary.ca/communities/profiles/somerset.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/somerset.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\somerset.pdf",
+      "size_bytes": 1284714,
+      "status": "downloaded"
+    },
+    {
+      "slug": "south-calgary",
+      "community_label": "South Calgary",
+      "page_url": "https://www.calgary.ca/communities/profiles/south-calgary.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/south-calgary.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\south-calgary.pdf",
+      "size_bytes": 1113253,
+      "status": "downloaded"
+    },
+    {
+      "slug": "southview",
+      "community_label": "Southview",
+      "page_url": "https://www.calgary.ca/communities/profiles/southview.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/southview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\southview.pdf",
+      "size_bytes": 1307368,
+      "status": "downloaded"
+    },
+    {
+      "slug": "southwood",
+      "community_label": "Southwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/southwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/southwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\southwood.pdf",
+      "size_bytes": 1398425,
+      "status": "downloaded"
+    },
+    {
+      "slug": "springbank-hill",
+      "community_label": "Springbank Hill",
+      "page_url": "https://www.calgary.ca/communities/profiles/springbank-hill.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/springbank-hill.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\springbank-hill.pdf",
+      "size_bytes": 1319629,
+      "status": "downloaded"
+    },
+    {
+      "slug": "spruce-cliff",
+      "community_label": "Spruce Cliff\u200b\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/spruce-cliff.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/spruce-cliff.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\spruce-cliff.pdf",
+      "size_bytes": 1191545,
+      "status": "downloaded"
+    },
+    {
+      "slug": "st-andrews-heights",
+      "community_label": "St. Andrews Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/st-andrews-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/st-andrews-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\st-andrews-heights.pdf",
+      "size_bytes": 1292250,
+      "status": "downloaded"
+    },
+    {
+      "slug": "strathcona-park",
+      "community_label": "Strathcona Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/strathcona-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/strathcona-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\strathcona-park.pdf",
+      "size_bytes": 1266050,
+      "status": "downloaded"
+    },
+    {
+      "slug": "sunalta",
+      "community_label": "Sunalta",
+      "page_url": "https://www.calgary.ca/communities/profiles/sunalta.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/sunalta.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\sunalta.pdf",
+      "size_bytes": 1251531,
+      "status": "downloaded"
+    },
+    {
+      "slug": "sundance",
+      "community_label": "Sundance",
+      "page_url": "https://www.calgary.ca/communities/profiles/sundance.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/sundance.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\sundance.pdf",
+      "size_bytes": 1335297,
+      "status": "downloaded"
+    },
+    {
+      "slug": "sunnyside",
+      "community_label": "Sunnyside\u200b",
+      "page_url": "https://www.calgary.ca/communities/profiles/sunnyside.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/sunnyside.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\sunnyside.pdf",
+      "size_bytes": 1298741,
+      "status": "downloaded"
+    },
+    {
+      "slug": "taradale",
+      "community_label": "Taradale",
+      "page_url": "https://www.calgary.ca/communities/profiles/taradale.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/taradale.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\taradale.pdf",
+      "size_bytes": 1249100,
+      "status": "downloaded"
+    },
+    {
+      "slug": "temple",
+      "community_label": "Temple",
+      "page_url": "https://www.calgary.ca/communities/profiles/temple.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/temple.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\temple.pdf",
+      "size_bytes": 1329831,
+      "status": "downloaded"
+    },
+    {
+      "slug": "thorncliffe",
+      "community_label": "Thorncliffe",
+      "page_url": "https://www.calgary.ca/communities/profiles/thorncliffe.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/thorncliffe.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\thorncliffe.pdf",
+      "size_bytes": 1325161,
+      "status": "downloaded"
+    },
+    {
+      "slug": "tuscany",
+      "community_label": "Tuscany",
+      "page_url": "https://www.calgary.ca/communities/profiles/tuscany.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/tuscany.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\tuscany.pdf",
+      "size_bytes": 1372802,
+      "status": "downloaded"
+    },
+    {
+      "slug": "tuxedo-park",
+      "community_label": "Tuxedo Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/tuxedo-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/tuxedo-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\tuxedo-park.pdf",
+      "size_bytes": 1220511,
+      "status": "downloaded"
+    },
+    {
+      "slug": "university-district",
+      "community_label": "University District",
+      "page_url": "https://www.calgary.ca/communities/profiles/university-district.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/university-district.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\university-district.pdf",
+      "size_bytes": 1208989,
+      "status": "downloaded"
+    },
+    {
+      "slug": "university-heights",
+      "community_label": "University Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/university-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/university-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\university-heights.pdf",
+      "size_bytes": 1247772,
+      "status": "downloaded"
+    },
+    {
+      "slug": "upper-mount-royal",
+      "community_label": "Upper Mount Royal",
+      "page_url": "https://www.calgary.ca/communities/profiles/upper-mount-royal.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/upper-mount-royal.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\upper-mount-royal.pdf",
+      "size_bytes": 1225712,
+      "status": "downloaded"
+    },
+    {
+      "slug": "valley-ridge",
+      "community_label": "Valley Ridge",
+      "page_url": "https://www.calgary.ca/communities/profiles/valley-ridge.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/valley-ridge.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\valley-ridge.pdf",
+      "size_bytes": 1220831,
+      "status": "downloaded"
+    },
+    {
+      "slug": "varsity",
+      "community_label": "Varsity",
+      "page_url": "https://www.calgary.ca/communities/profiles/varsity.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/varsity.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\varsity.pdf",
+      "size_bytes": 1294187,
+      "status": "downloaded"
+    },
+    {
+      "slug": "vista-heights",
+      "community_label": "Vista Heights",
+      "page_url": "https://www.calgary.ca/communities/profiles/vista-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/vista-heights.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\vista-heights.pdf",
+      "size_bytes": 1204270,
+      "status": "downloaded"
+    },
+    {
+      "slug": "walden",
+      "community_label": "Walden",
+      "page_url": "https://www.calgary.ca/communities/profiles/walden.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/walden.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\walden.pdf",
+      "size_bytes": 1319291,
+      "status": "downloaded"
+    },
+    {
+      "slug": "west-hillhurst",
+      "community_label": "West Hillhurst",
+      "page_url": "https://www.calgary.ca/communities/profiles/west-hillhurst.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/west-hillhurst.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\west-hillhurst.pdf",
+      "size_bytes": 1173082,
+      "status": "downloaded"
+    },
+    {
+      "slug": "west-springs",
+      "community_label": "West Springs",
+      "page_url": "https://www.calgary.ca/communities/profiles/west-springs.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/west-springs.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\west-springs.pdf",
+      "size_bytes": 1205573,
+      "status": "downloaded"
+    },
+    {
+      "slug": "westgate",
+      "community_label": "Westgate",
+      "page_url": "https://www.calgary.ca/communities/profiles/westgate.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/westgate.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\westgate.pdf",
+      "size_bytes": 1254641,
+      "status": "downloaded"
+    },
+    {
+      "slug": "whitehorn",
+      "community_label": "Whitehorn",
+      "page_url": "https://www.calgary.ca/communities/profiles/whitehorn.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/whitehorn.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\whitehorn.pdf",
+      "size_bytes": 1353240,
+      "status": "downloaded"
+    },
+    {
+      "slug": "wildwood",
+      "community_label": "Wildwood",
+      "page_url": "https://www.calgary.ca/communities/profiles/wildwood.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/wildwood.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\wildwood.pdf",
+      "size_bytes": 1301840,
+      "status": "downloaded"
+    },
+    {
+      "slug": "willow-park",
+      "community_label": "Willow Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/willow-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/willow-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\willow-park.pdf",
+      "size_bytes": 1289765,
+      "status": "downloaded"
+    },
+    {
+      "slug": "windsor-park",
+      "community_label": "Windsor Park",
+      "page_url": "https://www.calgary.ca/communities/profiles/windsor-park.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/windsor-park.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\windsor-park.pdf",
+      "size_bytes": 1141069,
+      "status": "downloaded"
+    },
+    {
+      "slug": "winston-heights",
+      "community_label": "Winston Heights/Mountview",
+      "page_url": "https://www.calgary.ca/communities/profiles/winston-heights.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/winston-heights-mountview.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\winston-heights.pdf",
+      "size_bytes": 1211937,
+      "status": "downloaded"
+    },
+    {
+      "slug": "wolf-willow",
+      "community_label": "Wolf Willow",
+      "page_url": "https://www.calgary.ca/communities/profiles/wolf-willow.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/wolf-willow.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\wolf-willow.pdf",
+      "size_bytes": 1173760,
+      "status": "downloaded"
+    },
+    {
+      "slug": "woodbine",
+      "community_label": "Woodbine",
+      "page_url": "https://www.calgary.ca/communities/profiles/woodbine.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/woodbine.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\woodbine.pdf",
+      "size_bytes": 1283384,
+      "status": "downloaded"
+    },
+    {
+      "slug": "woodlands",
+      "community_label": "Woodlands",
+      "page_url": "https://www.calgary.ca/communities/profiles/woodlands.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/woodlands.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\woodlands.pdf",
+      "size_bytes": 1238839,
+      "status": "downloaded"
+    },
+    {
+      "slug": "yorkville",
+      "community_label": "Yorkville",
+      "page_url": "https://www.calgary.ca/communities/profiles/yorkville.html",
+      "pdf_url": "https://www.calgary.ca/content/dam/www/programs-services/property-housing-and-neighbourhoods/neighbourhood-and-community-relationships/profiles/yorkville.pdf",
+      "pdf_file": "raw_data\\pdfs\\community_profiles\\yorkville.pdf",
+      "size_bytes": 1257925,
+      "status": "downloaded"
+    }
+  ]
+}

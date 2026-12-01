@@ -1,0 +1,94 @@
+page,topic_section,source_element,indicator,rank,geography,value_2021,comparison_period,comparison_value,unit,statcan_reference
+1,Population and Dwellings,Prose Highlight,Total population,,Calgary,1306780.0,2016,1239220.0,persons,98-10-0002-01
+1,Population and Dwellings,Prose Highlight,Total private dwellings,,Calgary,531062.0,2016,489650.0,dwellings,98-10-0002-01
+1,Population and Dwellings,Prose Highlight,Occupied private dwellings,,Calgary,502301.0,,,dwellings,98-10-0002-01
+1,Gender,Prose Highlight,Transgender and non-binary population (15+),,Calgary CMA,4640.0,,,persons,98-10-0037-01
+1,Age,Prose Highlight,Population aged 65 years and over,,Calgary,177405.0,2016,138405.0,persons,98-10-0022-01
+1,Age,Prose Highlight,Population aged 15 to 29 years,,Calgary,240245.0,2016,248510.0,persons,98-10-0022-01
+2,Age,Prose Highlight,Median age,,Calgary,38.0,,,years,98-10-0022-01
+2,Dwellings,Prose Highlight,Single-detached share of occupied dwellings,,Calgary,55.0,,,percent,98-10-0041-01
+2,Dwellings,Prose Highlight,Apartment share of occupied dwellings,,Calgary,24.0,,,percent,98-10-0041-01
+2,Dwellings,Prose Highlight,Average household size,,Calgary,2.6,,,persons,98-10-0041-01
+3,Families,Prose Highlight,Census families in private households,,Calgary,356225.0,,,families,98-316-X2021001
+3,Households,Prose Highlight,Multigenerational households,,Calgary,17040.0,,,households,98-316-X2021001
+3,Households,Prose Highlight,One-person households,,Calgary,132690.0,,,households,98-316-X2021001
+3,Households,Prose Highlight,Adults 15+ living alone,,Calgary,12.6,2016,11.5,percent,2021 Census
+3,Income,Prose Highlight,Median before-tax individual income (2020),,Calgary,44440.0,2019,43600.0,CAD,98-316-X2021001
+3,Income,Prose Highlight,Median before-tax household income (2020),,Calgary,98000.0,,,CAD,98-316-X2021001
+4,Income Inequality,Prose Highlight,"Population in low income (LIM-AT, 2020)",,Calgary,115560.0,2015,112505.0,persons,98-10-0103-01
+4,Income Inequality,Prose Highlight,Gini index (2020),,Calgary,0.376,2015,0.442,index,98-316-X2021001
+5,Official Languages,Prose Highlight,Population with knowledge of English,,Calgary,97.4,,,percent,98-316-X2021001
+5,Official Languages,Prose Highlight,Population with no knowledge of English,,Calgary,33345.0,,,persons,98-316-X2021001
+6,Housing Tenure,Prose Highlight,Owner households,,Calgary,345690.0,,,households,98-316-X2021001
+6,Housing Tenure,Prose Highlight,Renter households,,Calgary,156615.0,,,households,98-316-X2021001
+6,Housing Need,Prose Highlight,Households requiring major repairs,,Calgary,22780.0,,,households,98-316-X2021001
+6,Housing Need,Prose Highlight,Households in unaffordable housing,,Calgary,114470.0,,,households,98-316-X2021001
+6,Housing Need,Prose Highlight,Households in unsuitable (crowded) housing,,Calgary,25515.0,,,households,98-316-X2021001
+7,Housing Need,Prose Highlight,Households in core housing need,,Calgary,49860.0,,,households,98-316-X2021001
+7,Indigenous Population,Prose Highlight,Indigenous identity population,,Calgary,41350.0,2016,35195.0,persons,98-316-X2021001
+8,Immigrants,Prose Highlight,Immigrant share of population,,Calgary,33.3,2016,31.0,percent,98-316-X2021001
+8,Recent Immigrants,Prose Highlight,Recent immigrants (2016-2021),,Calgary,81315.0,,,persons,98-316-X2021001
+9,Visible Minority,Prose Highlight,Visible minority share of population,,Calgary,41.0,,,percent,98-316-X2021001
+10,Labour Force,Prose Highlight,Labour force size (15+),,Calgary,730055.0,,,persons,98-316-X2021001
+10,Labour Force,Prose Highlight,Labour force participation rate,,Calgary,69.0,2016,73.0,percent,98-316-X2021001
+10,Labour Force,Prose Highlight,Unemployment rate,,Calgary,12.5,2016,31.0,percent,98-316-X2021001
+11,Education,Prose Highlight,"Postsecondary certificate, diploma or degree share",,Calgary,61.0,,,percent,98-316-X2021001
+11,Education,Prose Highlight,Bachelor's degree or higher share (15+),,Calgary,36.0,2011,30.0,percent,98-316-X2021001
+11,Commute to Work,Prose Highlight,Employed labour force working at home,,Calgary,29.0,2016,7.0,percent,98-316-X2021001
+11,Commute to Work,Prose Highlight,"Commuting by car, truck or van",,Calgary,83.0,2016,76.0,percent,98-316-X2021001
+11,Commute to Work,Prose Highlight,Commuting by public transit,,Calgary,9.0,2016,16.0,percent,98-316-X2021001
+12,Commute to Work,Prose Highlight,Commuting by sustainable transportation,,Calgary CMA,13.0,2016,21.0,percent,98-10-0463-01
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Punjabi; 2016: Punjabi),1.0,Calgary,Punjabi,2016,Punjabi,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Tagalog; 2016: Tagalog),2.0,Calgary,Tagalog,2016,Tagalog,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Mandarin; 2016: Cantonese),3.0,Calgary,Mandarin,2016,Cantonese,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Cantonese; 2016: Mandarin),4.0,Calgary,Cantonese,2016,Mandarin,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Spanish; 2016: Spanish),5.0,Calgary,Spanish,2016,Spanish,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Arabic; 2016: Arabic),6.0,Calgary,Arabic,2016,Arabic,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Urdu; 2016: Urdu),7.0,Calgary,Urdu,2016,Urdu,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Vietnamese; 2016: Vietnamese),8.0,Calgary,Vietnamese,2016,Vietnamese,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Korean; 2016: Persian),9.0,Calgary,Korean,2016,Persian,language_name,98-316-X2021001
+5,Language Spoken Most Often at Home,Table 1,Top non-official home language (2021: Russian; 2016: Korean),10.0,Calgary,Russian,2016,Korean,language_name,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in Philippines,1.0,Calgary,15485,2021 share (%),19.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in India,2.0,Calgary,14070,2021 share (%),17.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in Nigeria,3.0,Calgary,5885,2021 share (%),7.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in China,4.0,Calgary,5520,2021 share (%),7.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in Syria,5.0,Calgary,3070,2021 share (%),4.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in Eritrea,6.0,Calgary,2525,2021 share (%),3.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in Pakistan,7.0,Calgary,2315,2021 share (%),3.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in United States of America,8.0,Calgary,2130,2021 share (%),3.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in Ethiopia,9.0,Calgary,1845,2021 share (%),2.0,persons,98-316-X2021001
+9,Recent Immigrants — Place of Birth,Table 2,Recent immigrants born in South Korea,10.0,Calgary,1740,2021 share (%),2.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Christian,1.0,Calgary,575250,2021 share (%),45.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: No religion and secular perspectives,2.0,Calgary,499375,2021 share (%),39.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Muslim,3.0,Calgary,95925,2021 share (%),7.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Sikh,4.0,Calgary,49465,2021 share (%),4.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Hindu,5.0,Calgary,33450,2021 share (%),3.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Buddhist,6.0,Calgary,20855,2021 share (%),2.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Other religions and spiritual traditions,7.0,Calgary,9695,2021 share (%),1.0,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Jewish,8.0,Calgary,6390,2021 share (%),0.5,persons,98-316-X2021001
+10,Religion,Table 3,Religion: Traditional (North American Indigenous) spirituality,9.0,Calgary,1370,2021 share (%),0.1,persons,98-316-X2021001
+10,Ethnic or Cultural Origin,Table 4,Ethnic/cultural origin: English,1.0,Calgary,205980,2021 share (%),16.0,persons,98-316-X2021001
+10,Ethnic or Cultural Origin,Table 4,Ethnic/cultural origin: Scottish,2.0,Calgary,177490,2021 share (%),14.0,persons,98-316-X2021001
+10,Ethnic or Cultural Origin,Table 4,Ethnic/cultural origin: Irish,3.0,Calgary,153865,2021 share (%),12.0,persons,98-316-X2021001
+10,Ethnic or Cultural Origin,Table 4,Ethnic/cultural origin: German,4.0,Calgary,146970,2021 share (%),11.0,persons,98-316-X2021001
+10,Ethnic or Cultural Origin,Table 4,Ethnic/cultural origin: Canadian,5.0,Calgary,125490,2021 share (%),10.0,persons,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: Health care and social assistance,1.0,Calgary,13.0,2016,11.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,"Industry share: Professional, scientific and technical services",2.0,Calgary,12.0,2016,11.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: Retail trade,3.0,Calgary,11.0,2016,11.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: Construction,4.0,Calgary,8.0,2016,9.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: Transportation and,5.0,Calgary,7.0,2016,6.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: warehousing Educational services,6.0,Calgary,7.0,2016,6.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: Accommodation and food services,7.0,Calgary,6.0,2016,7.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,Industry share: Manufacturing,8.0,Calgary,5.0,2016,5.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,"Industry share: Mining, and oil and gas extraction",9.0,Calgary,5.0,2016,6.0,percent,98-316-X2021001
+11,Labour Force — Top 10 Industries,Table 5,"Industry share: Administrative and support, waste management",10.0,Calgary,4.0,2016,4.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,Labour force share: Sales and service,1.0,Calgary vs. Canada,25.0,2021 (Canada benchmark),25.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,"Labour force share: Business, finance and administration",2.0,Calgary vs. Canada,19.0,2021 (Canada benchmark),18.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,"Labour force share: Trades, transport and equipment operators",3.0,Calgary vs. Canada,16.0,2021 (Canada benchmark),17.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,"Labour force share: Education, community and government services",4.0,Calgary vs. Canada,11.0,2021 (Canada benchmark),12.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,Labour force share: Natural and applied sciences,5.0,Calgary vs. Canada,12.0,2021 (Canada benchmark),8.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,Labour force share: Health,6.0,Calgary vs. Canada,8.0,2021 (Canada benchmark),8.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,Labour force share: Manufacturing and utilities,7.0,Calgary vs. Canada,3.0,2021 (Canada benchmark),5.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,"Labour force share: Art, culture, recreation and sport",8.0,Calgary vs. Canada,3.0,2021 (Canada benchmark),3.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,"Labour force share: Natural resources, agriculture production",9.0,Calgary vs. Canada,1.0,2021 (Canada benchmark),3.0,percent,98-316-X2021001
+12,Labour Force — Occupation Share,Chart 1,Labour force share: Legislative and senior management,10.0,Calgary vs. Canada,1.0,2021 (Canada benchmark),1.0,percent,98-316-X2021001

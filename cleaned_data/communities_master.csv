@@ -1,0 +1,314 @@
+comm_code,community_name,community_class,class_code,sector,srg,comm_structure,area_km2_current,centroid_lat,centroid_lon,name_2011,class_2011,area_km2_2011,existed_in_2011,area_change_km2_since_2011,ca_slug,community_association_name,city_quadrant,established_year
+01B,01B,Residual Sub Area,4,NORTHWEST,,UNDEVELOPED,1.976861,51.102851,-114.242618,01B,Residual Sub Area,1.982904,True,-0.006043,,,,
+01C,01C,Residual Sub Area,4,WEST,FUTURE,OTHER,0.642752,51.084957,-114.232217,01C,Residual Sub Area,1.991173,True,-1.348421,,,,
+01F,01F,Residual Sub Area,4,NORTHWEST,FUTURE,UNDEVELOPED,0.88401,51.117316,-114.261201,01F,Residual Sub Area,0.884005,True,5e-06,,,,
+01H,01H,Residual Sub Area,4,WEST,FUTURE,OTHER,1.616202,51.094641,-114.283192,01H,Residual Sub Area,2.900001,True,-1.283799,,,,
+01K,01K,Residual Sub Area,4,NORTHWEST,,UNDEVELOPED,5.305285,51.169112,-114.2227,,,,False,,,,,
+02B,02B,Residual Sub Area,4,NORTH,FUTURE,UNDEVELOPED,2.629429,51.179565,-114.199346,02B,Residual Sub Area,2.664756,True,-0.035327,,,,
+02C,02C,Residual Sub Area,4,NORTH,FUTURE,UNDEVELOPED,1.477958,51.179547,-114.181885,02C,Residual Sub Area,1.505644,True,-0.027686,,,,
+02E,02E,Residual Sub Area,4,NORTHWEST,FUTURE,OTHER,2.630314,51.16251,-114.199351,02E,Residual Sub Area,2.635302,True,-0.004988,,,,
+02F,02F,Residual Sub Area,4,NORTHWEST,,OTHER,3.276218,51.159697,-114.175061,02F,Residual Sub Area,3.279266,True,-0.003048,,,,
+02K,02K,Residual Sub Area,4,NORTH,FUTURE,UNDEVELOPED,2.655595,51.188726,-114.199463,02K,Residual Sub Area,6.806212,True,-4.150617,,,,
+02L,02L,Residual Sub Area,4,NORTH,FUTURE,OTHER,3.93332,51.208605,-114.112069,02L,Residual Sub Area,10.110622,True,-6.177302,,,,
+03W,03W,Residual Sub Area,4,NORTH,FUTURE,OTHER,12.955361,51.197906,-114.015579,03W,Residual Sub Area,20.085703,True,-7.130342,,,,
+05D,05D,Residual Sub Area,4,NORTHEAST,,UNDEVELOPED,1.451685,51.179551,-113.958668,,,,False,,,,,
+05E,05E,Residual Sub Area,4,NORTHEAST,FUTURE,UNDEVELOPED,3.133715,51.169137,-113.913591,,,,False,,,,,
+05F,05F,Residual Sub Area,4,NORTHEAST,FUTURE,UNDEVELOPED,1.080767,51.150597,-113.916507,,,,False,,,,,
+05G,05G,Residual Sub Area,4,NORTHEAST,,UNDEVELOPED,0.529649,51.136082,-113.916508,,,,False,,,,,
+06A,06A,Residual Sub Area,4,WEST,FUTURE,OTHER,2.306523,51.046908,-114.231221,06A,Residual Sub Area,2.834895,True,-0.528372,,,,
+06B,06B,Residual Sub Area,4,WEST,FUTURE,UNDEVELOPED,0.432911,51.078488,-114.230524,06B,Residual Sub Area,0.641214,True,-0.208303,,,,
+06C,06C,Residual Sub Area,4,WEST,FUTURE,UNDEVELOPED,0.522517,51.080533,-114.225139,,,,False,,,,,
+09D,09D,Residual Sub Area,4,CENTRE,,UNDEVELOPED,0.404081,51.011972,-114.010992,09D,Residual Sub Area,0.404272,True,-0.000191,,,,
+09H,09H,Residual Sub Area,4,EAST,,UNDEVELOPED,0.561397,51.006385,-114.015392,09H,Residual Sub Area,0.569746,True,-0.008349,,,,
+09O,09O,Residual Sub Area,4,EAST,FUTURE,UNDEVELOPED,1.975512,51.055357,-113.877107,,,,False,,,,,
+09P,09P,Residual Sub Area,4,EAST,FUTURE,UNDEVELOPED,6.544627,51.026916,-113.888779,,,,False,,,,,
+09Q,09Q,Residual Sub Area,4,EAST,,OTHER,6.773872,51.026366,-113.933975,,,,False,,,,,
+10D,10D,Residual Sub Area,4,NORTHEAST,FUTURE,UNDEVELOPED,0.807971,51.10369,-113.915321,,,,False,,,,,
+10E,10E,Residual Sub Area,4,NORTHEAST,FUTURE,UNDEVELOPED,1.89762,51.081853,-113.916162,,,,False,,,,,
+11B,11B,Residual Sub Area,4,SOUTH,,UNDEVELOPED,3.752577,50.981219,-114.162028,,,,False,,,,,
+12A,12A,Residual Sub Area,4,SOUTHEAST,FUTURE,UNDEVELOPED,11.644982,50.964835,-113.893227,12A,Residual Sub Area,11.566007,True,0.078975,,,,
+12B,12B,Residual Sub Area,4,SOUTHEAST,FUTURE,UNDEVELOPED,8.051461,50.939629,-113.898705,12B,Residual Sub Area,8.061012,True,-0.009551,,,,
+12C,12C,Residual Sub Area,4,SOUTHEAST,FUTURE,UNDEVELOPED,1.655135,50.924577,-113.903293,12C,Residual Sub Area,7.470829,True,-5.815694,,,,
+12J,12J,Residual Sub Area,4,SOUTHEAST,FUTURE,UNDEVELOPED,17.335586,50.881375,-113.882908,12J,Residual Sub Area,17.257558,True,0.078028,,,,
+12K,12K,Residual Sub Area,4,SOUTHEAST,,UNDEVELOPED,0.780144,50.976397,-113.912626,,,,False,,,,,
+12L,12L,Residual Sub Area,4,SOUTHEAST,FUTURE,UNDEVELOPED,2.577518,50.91592,-113.871538,,,,False,,,,,
+13A,13A,Residual Sub Area,4,SOUTH,FUTURE,UNDEVELOPED,2.657603,50.914258,-114.198195,13A,Residual Sub Area,2.654019,True,0.003584,,,,
+13C,13C,Residual Sub Area,4,SOUTH,FUTURE,UNDEVELOPED,2.656537,50.912277,-114.174997,13C,Residual Sub Area,2.660841,True,-0.004304,,,,
+13E,13E,Residual Sub Area,4,SOUTH,FUTURE,UNDEVELOPED,2.699052,50.898925,-114.198198,13E,Residual Sub Area,2.688678,True,0.010374,,,,
+13F,13F,Residual Sub Area,4,SOUTH,FUTURE,UNDEVELOPED,2.67148,50.903093,-114.175005,13F,Residual Sub Area,2.679099,True,-0.007619,,,,
+13G,13G,Residual Sub Area,4,SOUTH,FUTURE,UNDEVELOPED,5.106298,50.896068,-114.143569,13G,Residual Sub Area,5.310757,True,-0.204459,,,,
+13H,13H,Residual Sub Area,4,SOUTH,,UNDEVELOPED,0.332826,50.890365,-114.116718,13H,Residual Sub Area,0.202234,True,0.130592,,,,
+13I,13I,Residual Sub Area,4,SOUTH,,UNDEVELOPED,0.258292,50.891292,-114.094506,13I,Residual Sub Area,0.078725,True,0.179567,,,,
+13J,13J,Residual Sub Area,4,SOUTH,FUTURE,OTHER,0.658345,50.872268,-114.088138,,,,False,,,,,
+13M,13M,Residual Sub Area,4,SOUTH,FUTURE,UNDEVELOPED,2.844931,50.856244,-114.042772,,,,False,,,,,
+13N,13N,Residual Sub Area,4,SOUTH,,OTHER,0.568022,50.937129,-114.142432,,,,False,,,,,
+ABB,ABBEYDALE,Residential,1,NORTHEAST,ESTABLISHED,2000s,1.703227,51.05813,-113.927811,ABBEYDALE,Residential,1.694898,True,0.008329,abbeydale-community-association,Abbeydale Community Association,NE,1976
+ABP,AURORA BUSINESS PARK,Residential,1,NORTH,DEVELOPING,BUILDING OUT,2.396479,51.136143,-114.058519,AURORA BUSINESS PARK,Industrial,2.436001,True,-0.039522,,,,
+ABR,AMBLERIDGE,Residential,1,NORTH,DEVELOPING,2000s,3.054777,51.190497,-114.130425,,,,False,,,,,
+ACA,ACADIA,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,3.900251,50.972428,-114.053715,ACADIA,Residential,3.906037,True,-0.005786,acadia-community-association,Acadia Community Association,SE,1960
+ALB,ALBERT PARK/RADISSON HEIGHTS,Residential,1,EAST,ESTABLISHED,1950s,2.507525,51.044436,-113.996799,ALBERT PARK/RADISSON HEIGHTS,Residential,2.5062,True,0.001325,albert-park-radisson-heights-community-association,Albert Park / Radisson Heights Community Association,SE,1910
+ALP,ALPINE PARK,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,3.919378,50.917171,-114.147044,,,,False,,,,,
+ALT,ALTADORE,Residential,1,CENTRE,ESTABLISHED,INNER CITY,2.130748,51.015953,-114.100803,ALTADORE,Residential,2.91182,True,-0.781072,marda-loop-community-association,Marda Loop Community Association,SW,1945
+APP,APPLEWOOD PARK,Residential,1,EAST,ESTABLISHED,2000s,1.554257,51.047172,-113.928146,APPLEWOOD PARK,Residential,1.562997,True,-0.00874,applewood-park-community-association,Applewood Park Community Association,SE,1982
+ARB,ARBOUR LAKE,Residential,1,NORTHWEST,ESTABLISHED,2000s,4.392978,51.133039,-114.207135,ARBOUR LAKE,Residential,4.378159,True,0.014819,arbour-lake-community-association,Arbour Lake Community Association,NW,1992
+ASP,ASPEN WOODS,Residential,1,WEST,DEVELOPING,BUILDING OUT,3.993207,51.045491,-114.20831,ASPEN WOODS,Residential,3.792572,True,0.200635,strathcona-christie-aspen-community-association,Strathcona Christie Aspen Community Association,SW,2001
+AUB,AUBURN BAY,Residential,1,SOUTHEAST,COMPLETE,2000s,4.523885,50.892554,-113.957761,AUBURN BAY,Residential,4.523299,True,0.000586,auburn-bay-community-association,Auburn Bay Community Association,,
+AYB,ALYTH/BONNYBROOK,Industrial,2,CENTRE,,EMPLOYMENT,3.795868,51.022867,-114.022496,ALYTH/BONNYBROOK,Industrial,3.814054,True,-0.018186,,,,
+BDO,BONAVISTA DOWNS,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,0.570836,50.944392,-114.030822,BONAVISTA DOWNS,Residential,0.537816,True,0.03302,bonavista-downs-community-association,Bonavista Downs Community Association,SE,1973
+BED,BEDDINGTON HEIGHTS,Residential,1,NORTH,ESTABLISHED,1960s/1970s,3.199568,51.13184,-114.084378,BEDDINGTON HEIGHTS,Residential,3.203987,True,-0.004419,beddington-heights-community-association,Beddington Heights Community Association,NW,1979
+BEL,BEL-AIRE,Residential,1,CENTRE,ESTABLISHED,1960s/1970s,0.337043,50.998783,-114.088952,BEL-AIRE,Residential,0.336947,True,9.6e-05,mayfair-bel-aire-community-association,Mayfair Bel-Aire Community Association,SW,1960
+BLM,BELMONT,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,2.844737,50.868685,-114.055262,,,,False,,,,,
+BLN,BELTLINE,Residential,1,CENTRE,ESTABLISHED,CENTRE CITY,2.942251,51.037457,-114.055198,BELTLINE,Residential,2.94459,True,-0.002339,beltline-neighbourhoods-association,Beltline Neighbourhoods Association,SW,1905
+BNF,BANFF TRAIL,Residential,1,CENTRE,ESTABLISHED,1950s,1.454751,51.07521,-114.112646,BANFF TRAIL,Residential,1.451656,True,0.003095,banff-trail-community-association,Banff Trail Community Association,NW,1952
+BNK,BANKVIEW,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.686478,51.034156,-114.100498,BANKVIEW,Residential,0.686657,True,-0.000179,bankview-community-association,Bankview Community Association,SW,1908
+BOW,BOWNESS,Residential,1,NORTHWEST,ESTABLISHED,1950s,5.628098,51.083364,-114.188427,BOWNESS,Residential,5.609293,True,0.018805,bowness-community-association,Bowness Community Association,NW,1911
+BRA,BRAESIDE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,1.961066,50.955946,-114.10638,BRAESIDE,Residential,1.960857,True,0.000209,braeside-community-association,Braeside Community Association,SW,1965
+BRD,BRIDGELAND/RIVERSIDE,Residential,1,CENTRE,ESTABLISHED,INNER CITY,3.049315,51.050572,-114.035093,BRIDGELAND/RIVERSIDE,Residential,3.051305,True,-0.00199,bridgeland-riverside-community-association,Bridgeland/Riverside Community Association,NE,1914
+BRE,BRENTWOOD,Residential,1,NORTHWEST,ESTABLISHED,1960s/1970s,2.892227,51.096233,-114.136047,BRENTWOOD,Residential,2.890588,True,0.001639,brentwood-community-association,Brentwood Community Association,NW,1960
+BRI,BRIDLEWOOD,Residential,1,SOUTH,ESTABLISHED,2000s,3.140953,50.899176,-114.110187,BRIDLEWOOD,Residential,3.236846,True,-0.095893,somerset-bridlewood-community-association,Somerset / Bridlewood Community Association,SW,1998
+BRT,BRITANNIA,Residential,1,CENTRE,ESTABLISHED,1950s,0.501644,51.012632,-114.086319,BRITANNIA,Residential,0.503168,True,-0.001524,elboya-heights-britannia-community-association,Elboya Heights – Britannia Community Association,SW,
+BUR,BURNS INDUSTRIAL,Industrial,2,CENTRE,,EMPLOYMENT,2.885237,50.998713,-114.039683,BURNS INDUSTRIAL,Industrial,2.898941,True,-0.013704,,,,
+BVD,BELVEDERE,Residential,1,EAST,DEVELOPING,BUILDING OUT,3.666374,51.040656,-113.904988,,,,False,,,,,
+BYV,BAYVIEW,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,0.423832,50.974673,-114.114027,BAYVIEW,Residential,0.423973,True,-0.000141,palliser-bayview-pumphill-community-association,Palliser – Bayview – Pumphill Community Association,SW,1967
+CAM,CAMBRIAN HEIGHTS,Residential,1,CENTRE,ESTABLISHED,1950s,0.863844,51.084044,-114.089466,CAMBRIAN HEIGHTS,Residential,0.864001,True,-0.000157,cambrian-heights-community-association,Cambrian Heights Community Association,NW,1957
+CAN,CANYON MEADOWS,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,3.079434,50.94095,-114.08202,CANYON MEADOWS,Residential,3.056442,True,0.022992,canyon-meadows-community-association,Canyon Meadows Community Association,SW,1963
+CAP,CAPITOL HILL,Residential,1,CENTRE,ESTABLISHED,1950s,1.41422,51.072824,-114.094628,CAPITOL HILL,Residential,1.418524,True,-0.004304,capitol-hill-community-association,Capitol Hill Community Association,NW,1948
+CAR,CARRINGTON,Residential,1,NORTH,DEVELOPING,BUILDING OUT,2.97971,51.186763,-114.088777,,,,False,,,,,
+CAS,CASTLERIDGE,Residential,1,NORTHEAST,ESTABLISHED,1980s/1990s,1.212143,51.105445,-113.960881,CASTLERIDGE,Residential,1.212142,True,1e-06,falconridge-castleridge-community-association,Falconridge / Castleridge Community Association,NE,1980
+CED,CEDARBRAE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,2.029707,50.95883,-114.129635,CEDARBRAE,Residential,2.069561,True,-0.039854,cedarbrae-community-association,Cedarbrae Community Association,SW,1973
+CGR,COUGAR RIDGE,Residential,1,WEST,ESTABLISHED,2000s,2.262395,51.072139,-114.209424,COUGAR RIDGE,Residential,2.219138,True,0.043257,west-springs-cougar-ridge-community-association,West Springs/Cougar Ridge Community Association,SW,2001
+CHA,CHAPARRAL,Residential,1,SOUTH,ESTABLISHED,2010s,5.446554,50.88239,-114.024978,CHAPARRAL,Residential,5.374578,True,0.071976,chaparral-community-association,Chaparral Community Association,SE,1995
+CHK,CHINOOK PARK,Residential,1,SOUTH,ESTABLISHED,1950s,0.581801,50.983137,-114.089008,CHINOOK PARK,Residential,0.58263,True,-0.000829,chinook-park-kelvin-grove-eagle-ridge-community-association,Chinook Park / Kelvin Grove / Eagle Ridge Community Association,SW,1959
+CHN,CHINATOWN,Residential,1,CENTRE,ESTABLISHED,CENTRE CITY,0.246671,51.052829,-114.065534,CHINATOWN,Residential,0.247558,True,-0.000887,calgary-chinatown-community-association,Calgary Chinatown Community Association,,
+CHR,CHRISTIE PARK,Residential,1,WEST,ESTABLISHED,1980s/1990s,0.81917,51.040799,-114.176032,CHRISTIE PARK,Residential,0.813862,True,0.005308,strathcona-christie-aspen-community-association,Strathcona Christie Aspen Community Association,SW,1990
+CHV,COUNTRY HILLS VILLAGE,Residential,1,NORTH,ESTABLISHED,2000s,0.952021,51.158301,-114.061429,COUNTRY HILLS VILLAGE,Residential,0.952024,True,-3e-06,,,,
+CHW,CHARLESWOOD,Residential,1,NORTHWEST,ESTABLISHED,1950s,1.830996,51.09005,-114.11226,CHARLESWOOD,Residential,1.830353,True,0.000643,triwood-community-association,Triwood Community Association,NW,1959
+CIA,CALGARY INTERNATIONAL AIRPORT,Industrial,2,NORTHEAST,,OTHER,20.578748,51.123684,-114.011789,CALGARY INTERNATIONAL AIRPORT,Industrial,20.575629,True,0.003119,,,,
+CIT,CITADEL,Residential,1,NORTHWEST,ESTABLISHED,1980s/1990s,2.733863,51.144375,-114.183699,CITADEL,Residential,2.735628,True,-0.001765,citadel-community-association,Citadel Community Association,NW,1993
+CLI,CLIFF BUNGALOW,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.362794,51.033145,-114.074239,CLIFF BUNGALOW,Residential,0.362754,True,4e-05,cliff-bungalow-mission-community-association,Cliff Bungalow – Mission Community Association,SW,1907
+CNS,CORNERSTONE,Residential,1,NORTHEAST,DEVELOPING,2000s,7.642072,51.155952,-113.933992,,,,False,,cornerstone-united-community-association,Cornerstone United Community Association,NE,2025
+COA,COACH HILL,Residential,1,WEST,ESTABLISHED,1980s/1990s,1.07291,51.058204,-114.182803,COACH HILL,Residential,1.076092,True,-0.003182,coach-hill-patterson-heights-community-association,Coach Hill / Patterson Heights Community Association,SW,1979
+COL,COLLINGWOOD,Residential,1,NORTHWEST,ESTABLISHED,1950s,1.561884,51.083318,-114.102339,COLLINGWOOD,Residential,1.558979,True,0.002905,triwood-community-association,Triwood Community Association,NW,1959
+COP,CANADA OLYMPIC PARK,Major Park,3,WEST,,OTHER,0.873077,51.081241,-114.216714,CANADA OLYMPIC PARK,Major Park,0.881854,True,-0.008777,,,,
+COR,CORAL SPRINGS,Residential,1,NORTHEAST,ESTABLISHED,2000s,1.783307,51.103466,-113.926971,CORAL SPRINGS,Residential,1.817228,True,-0.033921,coral-springs-community-association,Coral Springs Community Association,NE,1991
+COU,COUNTRY HILLS,Residential,1,NORTH,ESTABLISHED,1980s/1990s,1.888366,51.143651,-114.079928,COUNTRY HILLS,Residential,1.8884,True,-3.4e-05,northern-hills-community-association,Northern Hills Community Association,NW/NE,1990
+COV,COVENTRY HILLS,Residential,1,NORTH,ESTABLISHED,2000s,4.095488,51.164811,-114.053201,COVENTRY HILLS,Residential,4.137149,True,-0.041661,northern-hills-community-association,Northern Hills Community Association,NW/NE,1991
+CPF,COPPERFIELD,Residential,1,SOUTHEAST,ESTABLISHED,2020s,4.608137,50.916416,-113.922829,COPPERFIELD,Residential,4.414775,True,0.193362,copperfield-mahogany-community-association,Marquis de Lorne Community Association,SE,
+CRA,CRANSTON,Residential,1,SOUTHEAST,COMPLETE,BUILDING OUT,8.256354,50.876987,-113.979075,CRANSTON,Residential,8.261225,True,-0.004871,cranston-community-association,Cranston Community Association,,
+CRE,CRESCENT HEIGHTS,Residential,1,CENTRE,ESTABLISHED,INNER CITY,1.618403,51.058284,-114.059973,CRESCENT HEIGHTS,Residential,1.6252,True,-0.006797,crescent-heights-community-association,Crescent Heights Community Association,NW/NE,1914
+CRM,CRESTMONT,Residential,1,WEST,DEVELOPING,2000s,2.696871,51.083624,-114.269097,CRESTMONT,Residential,0.636697,True,2.060174,,,,
+CSC,CITYSCAPE,Residential,1,NORTHEAST,DEVELOPING,BUILDING OUT,2.308556,51.150589,-113.961271,,,,False,,cityscape-community-association,Cityscape Community Association,NE,
+CUR,CURRIE BARRACKS,Residential,1,WEST,ESTABLISHED,BUILDING OUT,0.984992,51.015724,-114.124835,,,,False,,,,,
+DAL,DALHOUSIE,Residential,1,NORTHWEST,ESTABLISHED,1960s/1970s,3.343588,51.109868,-114.15925,DALHOUSIE,Residential,3.335932,True,0.007656,dalhousie-community-association,Dalhousie Community Association,NW,1967
+DBC,DEERFOOT BUSINESS CENTRE,Industrial,2,NORTHEAST,,EMPLOYMENT,1.96675,51.117575,-114.041588,DEERFOOT BUSINESS CENTRE,Industrial,1.952598,True,0.014152,,,,
+DDG,DOUGLASDALE/GLEN,Residential,1,SOUTHEAST,ESTABLISHED,1980s/1990s,6.439832,50.948446,-114.011909,DOUGLASDALE/GLEN,Residential,6.449301,True,-0.009469,douglasquarry-community-association,DouglasQuarry Community Association,SE,1986
+DIA,DIAMOND COVE,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,0.535287,50.946225,-114.022674,DIAMOND COVE,Residential,0.488866,True,0.046421,,,,
+DIS,DISCOVERY RIDGE,Residential,1,WEST,ESTABLISHED,2000s,3.580493,51.015139,-114.216361,DISCOVERY RIDGE,Residential,3.598431,True,-0.017938,discovery-ridge-community-association,Discovery Ridge Community Association,SW,
+DNC,DOWNTOWN COMMERCIAL CORE,Residential,1,CENTRE,ESTABLISHED,CENTRE CITY,1.328502,51.047361,-114.069618,DOWNTOWN COMMERCIAL CORE,Residential,1.328172,True,0.00033,,,,
+DNE,DOWNTOWN EAST VILLAGE,Residential,1,CENTRE,ESTABLISHED,CENTRE CITY,0.522051,51.047092,-114.050855,DOWNTOWN EAST VILLAGE,Residential,0.521309,True,0.000742,east-village-neighbourhood-association,East Village Neighbourhood Association,SE,1875
+DNW,DOWNTOWN WEST END,Residential,1,CENTRE,ESTABLISHED,CENTRE CITY,0.364483,51.047977,-114.087793,DOWNTOWN WEST END,Residential,0.364535,True,-5.2e-05,downtown-west-community-association,Downtown West Community Association,SW,1884
+DOV,DOVER,Residential,1,EAST,ESTABLISHED,1960s/1970s,4.151157,51.022583,-113.993061,DOVER,Residential,4.152109,True,-0.000952,dover-community-association,Dover Community Association,SE,1971
+DRG,DEER RIDGE,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,1.416727,50.926543,-114.020224,DEER RIDGE,Residential,1.417418,True,-0.000691,deer-ridge-community-association,Deer Ridge Community Association,SE,1978
+DRN,DEER RUN,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,1.919048,50.922514,-114.006776,DEER RUN,Residential,1.868535,True,0.050513,deer-run-community-association,Deer Run Community Association,SE,1978
+EAG,EAGLE RIDGE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,0.376293,50.988686,-114.09681,EAGLE RIDGE,Residential,0.371978,True,0.004315,chinook-park-kelvin-grove-eagle-ridge-community-association,Chinook Park / Kelvin Grove / Eagle Ridge Community Association,SW,1960
+EAU,EAU CLAIRE,Residential,1,CENTRE,ESTABLISHED,CENTRE CITY,0.516041,51.053639,-114.072806,EAU CLAIRE,Residential,0.516056,True,-1.5e-05,eau-claire-community-association,Eau Claire Community Association,SW,1885
+EDG,EDGEMONT,Residential,1,NORTHWEST,ESTABLISHED,1980s/1990s,6.619604,51.125873,-114.147657,EDGEMONT,Residential,6.619606,True,-2e-06,edgemont-community-association,Edgemont Community Association,NW,1978
+EFI,EASTFIELD,Industrial,2,EAST,,EMPLOYMENT,1.115994,51.011658,-113.970063,EASTFIELD,Industrial,1.126949,True,-0.010955,,,,
+EFV,EAST FAIRVIEW INDUSTRIAL,Industrial,2,SOUTH,,EMPLOYMENT,2.314396,50.98404,-114.038653,EAST FAIRVIEW INDUSTRIAL,Industrial,2.310347,True,0.004049,,,,
+EPK,ELBOW PARK,Residential,1,CENTRE,ESTABLISHED,INNER CITY,1.790191,51.021334,-114.083787,ELBOW PARK,Residential,1.786489,True,0.003702,elbow-park-residents-association,Elbow Park Residents Association,SW,1910
+ERI,ERIN WOODS,Residential,1,EAST,ESTABLISHED,1980s/1990s,1.597614,51.021217,-113.967498,ERIN WOODS,Residential,1.588421,True,0.009193,erin-woods-community-association,Erin Woods Community Association,SE,1981
+ERL,ERLTON,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.506433,51.029319,-114.061467,ERLTON,Residential,0.50647,True,-3.7e-05,erlton-community-association,Erlton Community Association,SW,1906
+ESH,EAST SHEPARD INDUSTRIAL,Industrial,2,SOUTHEAST,,EMPLOYMENT,17.33745,50.951522,-113.950987,EAST SHEPARD INDUSTRIAL,Industrial,17.367775,True,-0.030325,,,,
+EVE,EVERGREEN,Residential,1,SOUTH,ESTABLISHED,2000s,4.90544,50.918745,-114.115715,EVERGREEN,Residential,4.644266,True,0.261174,calgary-evergreen-community-association,Calgary Evergreen Community Association,SW,1990
+EVN,EVANSTON,Residential,1,NORTH,COMPLETE,2010s,4.889917,51.170196,-114.112969,EVANSTON,Residential,4.904643,True,-0.014726,evanston-creekside-community-association,Evanston – Creekside Community Association,NW,2007
+EYA,ELBOYA,Residential,1,CENTRE,ESTABLISHED,1950s,0.72169,51.013412,-114.075594,ELBOYA,Residential,0.721243,True,0.000447,elboya-heights-britannia-community-association,Elboya Heights – Britannia Community Association,SW,
+FAI,FAIRVIEW,Residential,1,SOUTH,ESTABLISHED,1950s,1.320318,50.985524,-114.060356,FAIRVIEW,Residential,1.320718,True,-0.0004,fairview-community-association,Fairview Community Association,SE,1959
+FAL,FALCONRIDGE,Residential,1,NORTHEAST,ESTABLISHED,1980s/1990s,2.142331,51.10323,-113.945458,FALCONRIDGE,Residential,2.156336,True,-0.014005,falconridge-castleridge-community-association,Falconridge / Castleridge Community Association,NE,1979
+FHI,FOOTHILLS,Industrial,2,EAST,,EMPLOYMENT,7.716552,50.995024,-113.972815,FOOTHILLS,Industrial,7.644882,True,0.07167,,,,
+FHT,FOREST HEIGHTS,Residential,1,EAST,ESTABLISHED,1960s/1970s,1.505202,51.049179,-113.968792,FOREST HEIGHTS,Residential,1.502427,True,0.002775,forest-heights-community-association,Forest Heights Community Association,SE,1959
+FLI,FOREST LAWN INDUSTRIAL,Industrial,2,EAST,,EMPLOYMENT,1.533,51.026366,-113.959812,FOREST LAWN INDUSTRIAL,Industrial,1.5389,True,-0.0059,,,,
+FLN,FOREST LAWN,Residential,1,EAST,ESTABLISHED,1950s,2.312624,51.038602,-113.970016,FOREST LAWN,Residential,2.316963,True,-0.004339,forest-lawn-community-association,Forest Lawn Community Association,SE,1910
+FPK,FISH CREEK PARK,Major Park,3,,,PARKS,15.28161,50.909612,-114.026391,FISH CREEK PARK,Major Park,15.598168,True,-0.316558,,,,
+FRA,FRANKLIN,Industrial,2,NORTHEAST,,EMPLOYMENT,1.459893,51.057798,-113.98751,FRANKLIN,Industrial,1.464544,True,-0.004651,,,,
+FVI,FAIRVIEW INDUSTRIAL,Industrial,2,SOUTH,,EMPLOYMENT,1.278673,50.98714,-114.068719,FAIRVIEW INDUSTRIAL,Industrial,1.279221,True,-0.000548,,,,
+GAG,GARRISON GREEN,Residential,1,WEST,ESTABLISHED,BUILDING OUT,0.36047,51.003029,-114.124523,,,,False,,north-glenmore-park-community-association,North Glenmore Park Community Association,SW,1959
+GAW,GARRISON WOODS,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.777144,51.017291,-114.113572,,,,False,,marda-loop-community-association,Marda Loop Community Association,SW,1998
+GBK,GLENBROOK,Residential,1,WEST,ESTABLISHED,1950s,1.960682,51.024098,-114.152709,GLENBROOK,Residential,1.947131,True,0.013551,glenbrook-community-association,Glenbrook Community Association,SW,1958
+GBP,GLENDEER BUSINESS PARK,Industrial,2,SOUTH,,EMPLOYMENT,0.269693,50.989664,-114.031706,GLENDEER BUSINESS PARK,Industrial,0.263721,True,0.005972,,,,
+GDL,GLENDALE,Residential,1,WEST,ESTABLISHED,1950s,1.369206,51.033392,-114.152733,GLENDALE,Residential,1.363686,True,0.00552,glendale-glendale-meadows-community-association,Glendale / Glendale Meadows Community Association,SW,1955
+GLA,GLAMORGAN,Residential,1,WEST,ESTABLISHED,1950s,2.032397,51.015326,-114.153242,GLAMORGAN,Residential,1.955756,True,0.076641,glamorgan-community-association,Glamorgan Community Association,SW,1958
+GLR,GLACIER RIDGE,Residential,1,NORTH,DEVELOPING,2000s,4.604155,51.190427,-114.168206,,,,False,,,,,
+GPE,GREAT PLAINS EAST,Industrial,2,EAST,,EMPLOYMENT,1.079558,50.986454,-113.916569,,,,False,,,,,
+GPI,GREAT PLAINS,Industrial,2,EAST,,EMPLOYMENT,4.269883,50.986456,-113.939925,GREAT PLAINS,Industrial,4.347898,True,-0.078015,,,,
+GPK,GLENMORE PARK,Major Park,3,SOUTH,,PARKS,10.15965,50.990391,-114.131537,GLENMORE PARK,Major Park,10.160144,True,-0.000494,,,,
+GRE,GREENWOOD/GREENBRIAR,Residential,1,NORTHWEST,DEVELOPING,1960s/1970s,1.190474,51.089929,-114.223052,GREENWOOD/GREENBRIAR,Residential,1.204938,True,-0.014464,,,,
+GRI,GREENVIEW INDUSTRIAL PARK,Industrial,2,CENTRE,,EMPLOYMENT,2.139157,51.086246,-114.049004,GREENVIEW INDUSTRIAL PARK,Industrial,2.138742,True,0.000415,,,,
+GRV,GREENVIEW,Residential,1,CENTRE,ESTABLISHED,1960s/1970s,0.454096,51.09713,-114.055987,GREENVIEW,Residential,0.453727,True,0.000369,thorncliffe-greenview-community-association,Thorncliffe Greenview Community Association,NE,1991
+GTI,GOLDEN TRIANGLE,Industrial,2,EAST,,EMPLOYMENT,0.50746,51.013204,-113.985476,GOLDEN TRIANGLE,Industrial,0.510544,True,-0.003084,,,,
+HAM,HAMPTONS,Residential,1,NORTHWEST,ESTABLISHED,2000s,3.50197,51.145118,-114.146727,HAMPTONS,Residential,3.501741,True,0.000229,hamptons-community-association,Hamptons Community Association,NW,1990
+HAR,HARVEST HILLS,Residential,1,NORTH,ESTABLISHED,1980s/1990s,2.182158,51.147626,-114.052811,HARVEST HILLS,Residential,2.209338,True,-0.02718,northern-hills-community-association,Northern Hills Community Association,NW/NE,1990
+HAW,HAWKWOOD,Residential,1,NORTHWEST,ESTABLISHED,1980s/1990s,3.207831,51.131027,-114.17561,HAWKWOOD,Residential,3.206005,True,0.001826,hawkwood-community-association,Hawkwood Community Association,NW,1981
+HAY,HAYSBORO,Residential,1,SOUTH,ESTABLISHED,1950s,2.669917,50.970816,-114.083371,HAYSBORO,Residential,2.667757,True,0.00216,haysboro-community-association,Haysboro Community Association,SW,1958
+HID,HIDDEN VALLEY,Residential,1,NORTH,ESTABLISHED,1980s/1990s,4.307856,51.151947,-114.119622,HIDDEN VALLEY,Residential,4.300989,True,0.006867,hidden-valley-community-association,Hidden Valley Community Association,NW,1990
+HIF,HIGHFIELD,Industrial,2,CENTRE,,EMPLOYMENT,2.759614,51.017939,-114.039795,HIGHFIELD,Industrial,2.736442,True,0.023172,,,,
+HIL,HILLHURST,Residential,1,CENTRE,ESTABLISHED,INNER CITY,2.067814,51.057374,-114.094234,HILLHURST,Residential,2.068839,True,-0.001025,hillhurst-sunnyside-community-association,Hillhurst / Sunnyside Community Association,NW,1914
+HIW,HIGHWOOD,Residential,1,CENTRE,ESTABLISHED,1950s,0.949719,51.092306,-114.079942,HIGHWOOD,Residential,0.948737,True,0.000982,highwood-community-association,Highwood Community Association,NW,1954
+HKS,HOTCHKISS,Residential,1,SOUTHEAST,DEVELOPING,BUILDING OUT,3.108693,50.914318,-113.896311,,,,False,,,,,
+HOR,HORIZON,Industrial,2,NORTHEAST,,EMPLOYMENT,2.314298,51.089679,-113.991712,HORIZON,Industrial,2.314774,True,-0.000476,,,,
+HOU,HOUNSFIELD HEIGHTS/BRIAR HILL,Residential,1,CENTRE,ESTABLISHED,1950s,1.179489,51.063179,-114.105746,HOUNSFIELD HEIGHTS/BRIAR HILL,Residential,1.178022,True,0.001467,hounsfield-heights-briar-hill-community-association,Hounsfield Heights – Briar Hill Community Association,NW,1953
+HPK,HIGHLAND PARK,Residential,1,CENTRE,ESTABLISHED,1950s,1.36807,51.089247,-114.065755,HIGHLAND PARK,Residential,1.369134,True,-0.001064,highland-park-community-association,Highland Park Community Association,NW,1910
+HSD,HOMESTEAD,Residential,1,NORTHEAST,DEVELOPING,BUILDING OUT,1.611737,51.122503,-113.916514,,,,False,,homestead-community-association,Calgary Homestead Community Association,NE,
+HSN,HASKAYNE,Residential,1,NORTHWEST,DEVELOPING,BUILDING OUT,5.825493,51.119903,-114.285541,,,,False,,rockland-park-community-association,Rockland Park Community Association,NW,2021
+HUN,HUNTINGTON HILLS,Residential,1,NORTH,ESTABLISHED,1960s/1970s,4.768999,51.117585,-114.066721,HUNTINGTON HILLS,Residential,4.76622,True,0.002779,huntington-hills-community-association,Huntington Hills Community Association,NW,1967
+HUX,HUXLEY,Residential,1,EAST,DEVELOPING,2000s,4.180513,51.054865,-113.904565,,,,False,,,,,
+ING,INGLEWOOD,Residential,1,CENTRE,ESTABLISHED,INNER CITY,2.501074,51.034155,-114.019142,INGLEWOOD,Residential,2.4975,True,0.003574,inglewood-community-association,Inglewood Community Association,SE,1929
+KCA,KINCORA,Residential,1,NORTH,DEVELOPING,2000s,2.260511,51.160349,-114.132861,KINCORA,Residential,2.256227,True,0.004284,kincora-community-association,Kincora Community Association,NW,2002
+KEL,KELVIN GROVE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,0.77012,50.989797,-114.089038,KELVIN GROVE,Residential,0.756672,True,0.013448,chinook-park-kelvin-grove-eagle-ridge-community-association,Chinook Park / Kelvin Grove / Eagle Ridge Community Association,SW,1960
+KIL,KILLARNEY/GLENGARRY,Residential,1,CENTRE,ESTABLISHED,1950s,1.844216,51.03084,-114.131747,KILLARNEY/GLENGARRY,Residential,1.843507,True,0.000709,killarney-glengarry-community-association,Killarney – Glengarry Community Association,SW,1945
+KIN,KINGSLAND,Residential,1,SOUTH,ESTABLISHED,1950s,1.337781,50.986707,-114.077365,KINGSLAND,Residential,1.327746,True,0.010035,kingsland-community-association,Kingsland Community Association,SW,1957
+KSH,KEYSTONE HILLS,Residential,1,NORTH,DEVELOPING,BUILDING OUT,1.186468,51.179576,-114.026407,,,,False,,,,,
+LEB,LEWISBURG,Residential,1,NORTH,DEVELOPING,BUILDING OUT,2.606402,51.187138,-114.04041,,,,False,,,,,
+LEG,LEGACY,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,6.083784,50.857616,-114.00601,LEGACY,Residential,6.119158,True,-0.035374,calgary-legacy-community-association,Calgary Legacy Community Association,,
+LIV,LIVINGSTON,Residential,1,NORTH,DEVELOPING,BUILDING OUT,5.66261,51.190701,-114.065525,,,,False,,livingston-community-association,Livingston Community Association,NE,2021
+LKB,LAKE BONAVISTA,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,5.261435,50.939589,-114.051306,LAKE BONAVISTA,Residential,5.205643,True,0.055792,lake-bonavista-community-association,Lake Bonavista Community Association,SE,1967
+LKV,LAKEVIEW,Residential,1,WEST,ESTABLISHED,1960s/1970s,2.24024,50.999523,-114.129634,LAKEVIEW,Residential,2.221434,True,0.018806,lakeview-community-association,Lakeview Community Association,SW,1962
+LMR,LOWER MOUNT ROYAL,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.284262,51.036254,-114.086511,LOWER MOUNT ROYAL,Residential,0.282657,True,0.001605,,,,
+LPK,LINCOLN PARK,Residential,1,WEST,ESTABLISHED,1950s,1.485163,51.010336,-114.13006,LINCOLN PARK,Residential,1.488092,True,-0.002929,,,,
+MAC,MACEWAN GLEN,Residential,1,NORTH,ESTABLISHED,1980s/1990s,1.418088,51.137628,-114.114652,MACEWAN GLEN,Residential,1.418086,True,2e-06,sandstone-macewan-community-association,Sandstone MacEwan Community Association,NW,1982
+MAF,MAYFAIR,Residential,1,CENTRE,ESTABLISHED,1950s,0.289436,50.996296,-114.088967,MAYFAIR,Residential,0.305022,True,-0.015586,mayfair-bel-aire-community-association,Mayfair Bel-Aire Community Association,SW,1957
+MAH,MAHOGANY,Residential,1,SOUTHEAST,DEVELOPING,2000s,6.299255,50.896109,-113.924672,MAHOGANY,Residential,6.384491,True,-0.085236,mahogany-community-association,Mahogany Community Association,SE,
+MAL,MAYLAND HEIGHTS,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.022634,51.061435,-114.01354,MAYLAND HEIGHTS,Residential,2.021814,True,0.00082,crossroads-community-association,Crossroads Community Association,NE,1962
+MAN,MANCHESTER,Residential,1,CENTRE,ESTABLISHED,EMPLOYMENT,0.473514,51.00863,-114.065933,MANCHESTER,Residential,0.474122,True,-0.000608,,,,
+MCI,MCCALL,Industrial,2,NORTHEAST,,EMPLOYMENT,2.388167,51.088666,-114.027055,MCCALL,Industrial,2.389001,True,-0.000834,,,,
+MCK,MCKENZIE LAKE,Residential,1,SOUTHEAST,ESTABLISHED,1980s/1990s,5.066158,50.914371,-113.984732,MCKENZIE LAKE,Residential,5.065065,True,0.001093,mckenzie-lake-community-association,McKenzie Lake Community Association,SE,1982
+MCT,MCKENZIE TOWNE,Residential,1,SOUTHEAST,ESTABLISHED,2010s,4.823933,50.916041,-113.966344,MCKENZIE TOWNE,Residential,4.824444,True,-0.000511,mckenzie-towne-community-association,McKenzie Towne Community Association,SE,
+MDH,MEDICINE HILL,Residential,1,WEST,COMPLETE,2000s,1.197306,51.079165,-114.200162,,,,False,,,,,
+MEA,MEADOWLARK PARK,Residential,1,CENTRE,ESTABLISHED,1950s,0.63306,50.998354,-114.077366,MEADOWLARK PARK,Residential,0.644956,True,-0.011896,meadowlark-park-community-association,Meadowlark Park Community Association,SW,1955
+MER,MERIDIAN,Industrial,2,NORTHEAST,,EMPLOYMENT,1.38786,51.055994,-113.997499,MERIDIAN,Industrial,1.382365,True,0.005495,,,,
+MID,MIDNAPORE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,2.95412,50.916014,-114.057602,MIDNAPORE,Residential,2.890843,True,0.063277,mid-sun-community-association,Mid-Sun Community Association,SE,1982
+MIS,MISSION,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.535189,51.033163,-114.068095,MISSION,Residential,0.534971,True,0.000218,cliff-bungalow-mission-community-association,Cliff Bungalow – Mission Community Association,SW,1900
+MLI,MAYLAND,Industrial,2,NORTHEAST,,EMPLOYMENT,1.226756,51.052376,-114.010305,MAYLAND,Industrial,1.227207,True,-0.000451,,,,
+MLR,MILLRISE,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,1.782204,50.916805,-114.084843,MILLRISE,Residential,1.78215,True,5.4e-05,millrise-community-association,Millrise Community Association,SW,1982
+MNI,MANCHESTER INDUSTRIAL,Industrial,2,CENTRE,,EMPLOYMENT,4.571236,51.01404,-114.055937,MANCHESTER INDUSTRIAL,Industrial,4.575022,True,-0.003786,,,,
+MON,MONTGOMERY,Residential,1,NORTHWEST,ESTABLISHED,1950s,2.952932,51.071084,-114.162264,MONTGOMERY,Residential,2.951501,True,0.001431,montgomery-community-association,Montgomery Community Association,NW,1911
+MOP,MOUNT PLEASANT,Residential,1,CENTRE,ESTABLISHED,INNER CITY,1.873768,51.074709,-114.076046,MOUNT PLEASANT,Residential,1.86483,True,0.008938,mount-pleasant-community-association,Mount Pleasant Community Association,NW,1912
+MOR,MONTEREY PARK,Residential,1,NORTHEAST,ESTABLISHED,2000s,3.483762,51.081896,-113.927854,MONTEREY PARK,Residential,3.445033,True,0.038729,monterey-park-community-association,Monterey Park Community Association,NE,1985
+MPK,MARLBOROUGH PARK,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.487717,51.059841,-113.946731,MARLBOROUGH PARK,Residential,2.487254,True,0.000463,marlborough-park-community-association,Marlborough Park Community Association,NE,1972
+MPL,MAPLE RIDGE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,2.694745,50.959022,-114.033777,MAPLE RIDGE,Residential,2.772712,True,-0.077967,willow-ridge-community-association,Willow Ridge Community Association,SE,1965
+MRL,MARLBOROUGH,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.655751,51.059783,-113.970012,MARLBOROUGH,Residential,2.654748,True,0.001003,calgary-marlborough-community-association,Calgary Marlborough Community Association,NE,1967
+MRN,MORAINE,Residential,1,NORTH,DEVELOPING,BUILDING OUT,2.645493,51.190227,-114.106253,,,,False,,association-of-moraine-communities,Association of Moraine Communities,NW,
+MRT,MARTINDALE,Residential,1,NORTHEAST,ESTABLISHED,1980s/1990s,2.688042,51.118127,-113.958383,MARTINDALE,Residential,2.716744,True,-0.028702,martindale-community-association,Martindale Community Association,NE,1983
+NAW,NORTH AIRWAYS,Industrial,2,NORTHEAST,,EMPLOYMENT,1.208647,51.087181,-114.00755,NORTH AIRWAYS,Industrial,1.209898,True,-0.001251,,,,
+NEB,NEW BRIGHTON,Residential,1,SOUTHEAST,ESTABLISHED,2010s,2.846404,50.922029,-113.945248,NEW BRIGHTON,Residential,2.864276,True,-0.017872,new-brighton-community-association,New Brighton Community Association,SE,2002
+NGM,NORTH GLENMORE PARK,Residential,1,WEST,ESTABLISHED,1950s,1.155992,51.001391,-114.112952,NORTH GLENMORE PARK,Residential,1.155905,True,8.7e-05,north-glenmore-park-community-association,North Glenmore Park Community Association,SW,1959
+NHU,NORTH HAVEN UPPER,Residential,1,NORTH,ESTABLISHED,1960s/1970s,0.269102,51.10441,-114.085368,NORTH HAVEN UPPER,Residential,0.269104,True,-2e-06,,,,
+NHV,NORTH HAVEN,Residential,1,NORTH,ESTABLISHED,1960s/1970s,0.845599,51.095859,-114.089467,NORTH HAVEN,Residential,0.845599,True,0.0,north-haven-community-association,North Haven Community Association,NW,1963
+NOL,NOLAN HILL,Residential,1,NORTH,COMPLETE,2020s,2.05415,51.175491,-114.16652,NOLAN HILL,Residential,2.056832,True,-0.002682,nolan-hill-community-association,Nolan Hill Community Association,,
+NPK,NOSE HILL PARK,Major Park,3,NORTHWEST,,PARKS,11.605487,51.111405,-114.110635,NOSE HILL PARK,Major Park,11.605487,True,0.0,,,,
+OAK,OAKRIDGE,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,2.410604,50.970843,-114.129626,OAKRIDGE,Residential,2.419705,True,-0.009101,oakridge-community-association,Oakridge Community Association,SW,1968
+OGD,OGDEN,Residential,1,SOUTHEAST,ESTABLISHED,1950s,4.13824,50.991874,-114.012448,OGDEN,Residential,4.096375,True,0.041865,millican-ogden-community-association,Millican Ogden Community Association,SE,1912
+OPH,OSPREY HILL,Residential,1,WEST,DEVELOPING,2000s,0.211773,51.082746,-114.238054,,,,False,,,,,
+OSH,OGDEN SHOPS,Industrial,2,EAST,,EMPLOYMENT,2.222791,50.991068,-113.993166,OGDEN SHOPS,Industrial,2.21973,True,0.003061,,,,
+PAL,PALLISER,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,0.987548,50.967056,-114.112171,PALLISER,Residential,0.987415,True,0.000133,palliser-bayview-pumphill-community-association,Palliser – Bayview – Pumphill Community Association,SW,1967
+PAN,PANORAMA HILLS,Residential,1,NORTH,ESTABLISHED,2010s,6.329459,51.158378,-114.08247,PANORAMA HILLS,Residential,6.300194,True,0.029265,northern-hills-community-association,Northern Hills Community Association,NW/NE,1997
+PAT,PATTERSON,Residential,1,WEST,ESTABLISHED,1980s/1990s,2.045579,51.063669,-114.176794,PATTERSON,Residential,2.047413,True,-0.001834,coach-hill-patterson-heights-community-association,Coach Hill / Patterson Heights Community Association,SW,1983
+PCK,PINE CREEK,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,2.498077,50.856316,-114.067883,,,,False,,,,,
+PEG,PEGASUS,Industrial,2,NORTHEAST,,EMPLOYMENT,0.262218,51.094443,-114.006601,PEGASUS,Industrial,0.255287,True,0.006931,,,,
+PEN,PENBROOKE MEADOWS,Residential,1,EAST,ESTABLISHED,1960s/1970s,2.037273,51.04639,-113.947126,PENBROOKE MEADOWS,Residential,2.045666,True,-0.008393,penbrooke-meadows-community-association,Penbrooke Meadows Community Association,SE,1969
+PIN,PINERIDGE,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.639173,51.075059,-113.946774,PINERIDGE,Residential,2.640566,True,-0.001393,pineridge-community-association,Pineridge Community Association,NE,1974
+PKD,PARKDALE,Residential,1,CENTRE,ESTABLISHED,1950s,1.051383,51.05984,-114.135348,PARKDALE,Residential,1.050301,True,0.001082,parkdale-community-association,Parkdale Community Association,NW,1948
+PKH,PARKHILL,Residential,1,CENTRE,ESTABLISHED,1950s,0.65746,51.018325,-114.066186,PARKHILL,Residential,0.655806,True,0.001654,parkhill-community-association,Parkhill Community Association,SW,1910
+PKL,PARKLAND,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,1.888142,50.920677,-114.028025,PARKLAND,Residential,1.800348,True,0.087794,calgary-parkland-community-association,Calgary Parkland Community Association,SE,1974
+POI,POINT MCKAY,Residential,1,CENTRE,ESTABLISHED,1960s/1970s,0.383187,51.059547,-114.146162,POINT MCKAY,Residential,0.38387,True,-0.000683,,,,
+PUM,PUMP HILL,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,0.942507,50.967836,-114.100785,PUMP HILL,Residential,0.942291,True,0.000216,palliser-bayview-pumphill-community-association,Palliser – Bayview – Pumphill Community Association,SW,1967
+QLD,QUEENSLAND,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,1.557424,50.938079,-114.022635,QUEENSLAND,Residential,1.556437,True,0.000987,queensland-community-association,Queensland Community Association,SE,
+QPK,QUEENS PARK VILLAGE,Residential,1,CENTRE,ESTABLISHED,1950s,0.618957,51.085353,-114.077575,QUEENS PARK VILLAGE,Residential,0.621439,True,-0.002482,,,,
+RAM,RAMSAY,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.98603,51.036414,-114.042547,RAMSAY,Residential,0.984255,True,0.001775,ramsay-community-association,Ramsay Community Association,SE,1914
+RAN,RANCHLANDS,Residential,1,NORTHWEST,ESTABLISHED,1960s/1970s,2.339729,51.119028,-114.183581,RANCHLANDS,Residential,2.347534,True,-0.007805,ranchlands-community-association,Ranchlands Community Association,NW,1977
+RCK,ROSSCARROCK,Residential,1,WEST,ESTABLISHED,1950s,1.067314,51.043398,-114.145516,ROSSCARROCK,Residential,1.062227,True,0.005087,rosscarrock-community-association,Rosscarrock Community Association,SW,1954
+RDL,ROSEDALE,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.661713,51.062661,-114.078238,ROSEDALE,Residential,0.666246,True,-0.004533,calgary-rosedale-community-association,Calgary Rosedale Community Association,NW,1929
+RED,RED CARPET,Residential,1,EAST,ESTABLISHED,1960s/1970s,0.562883,51.041598,-113.939726,RED CARPET,Residential,0.556461,True,0.006422,,,,
+REN,RENFREW,Residential,1,CENTRE,ESTABLISHED,INNER CITY,2.657124,51.059676,-114.039193,RENFREW,Residential,2.658624,True,-0.0015,renfrew-community-association,Renfrew Community Association,NE,1950
+RIC,RICHMOND,Residential,1,CENTRE,ESTABLISHED,1950s,1.905679,51.029791,-114.115875,RICHMOND,Residential,1.793962,True,0.111717,richmond-knob-hill-community-association,Richmond / Knob Hill Community Association,SW,1950
+RID,RIDEAU PARK,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.267073,51.024867,-114.074173,RIDEAU PARK,Residential,0.267082,True,-9e-06,rideau-roxboro-community-association,Rideau – Roxboro Community Association,SW,1911
+RIV,RIVERBEND,Residential,1,SOUTHEAST,ESTABLISHED,1980s/1990s,4.0606,50.976035,-114.018439,RIVERBEND,Residential,4.069659,True,-0.009059,riverbend-community-association,Riverbend Community Association,SE,1982
+RMT,ROSEMONT,Residential,1,CENTRE,ESTABLISHED,1950s,0.449137,51.078483,-114.090096,ROSEMONT,Residential,0.449753,True,-0.000616,rosemont-community-association,Rosemont Community Association,NW,1958
+ROC,ROCKY RIDGE,Residential,1,NORTHWEST,ESTABLISHED,2000s,2.808151,51.144076,-114.245922,ROCKY RIDGE,Residential,2.805898,True,0.002253,rocky-ridge-royal-oak-community-association,Rocky Ridge Royal Oak Community Association,NW,1997
+ROX,ROXBORO,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.271912,51.026169,-114.067652,ROXBORO,Residential,0.27181,True,0.000102,,,,
+ROY,ROYAL OAK,Residential,1,NORTHWEST,ESTABLISHED,2010s,3.562417,51.14234,-114.219945,ROYAL OAK,Residential,3.586012,True,-0.023595,rocky-ridge-royal-oak-community-association,Rocky Ridge Royal Oak Community Association,NW,1997
+RRC,RICARDO RANCH,Residential,1,SOUTHEAST,DEVELOPING,BUILDING OUT,6.00743,50.854471,-113.935926,,,,False,,,,,
+RSN,REDSTONE,Residential,1,NORTHEAST,DEVELOPING,2000s,1.952696,51.170422,-113.957533,REDSTONE,Residential,1.876767,True,0.075929,redstone-community-association,Redstone Community Association,NE,2021
+RUN,RUNDLE,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.640516,51.074894,-113.970068,RUNDLE,Residential,2.641186,True,-0.00067,rundle-community-association,Rundle Community Association,NE,1973
+RUT,RUTLAND PARK,Residential,1,WEST,ESTABLISHED,1950s,0.68115,51.019193,-114.137285,RUTLAND PARK,Residential,0.681041,True,0.000109,rutland-park-community-association,Rutland Park Community Association,SW,1952
+RVW,RANGEVIEW,Residential,1,SOUTHEAST,DEVELOPING,2000s,4.822127,50.874287,-113.919693,,,,False,,,,,
+RYV,ROYAL VISTA,Industrial,2,NORTHWEST,,,1.312991,51.149362,-114.204331,ROYAL VISTA,Industrial,1.312909,True,8.2e-05,,,,
+S23,SECTION 23,Industrial,2,SOUTHEAST,,EMPLOYMENT,3.073302,50.97088,-113.948265,SECTION 23,Industrial,3.111773,True,-0.038471,,,,
+SAD,SADDLE RIDGE,Residential,1,NORTHEAST,DEVELOPING,2000s,5.59451,51.130664,-113.945637,SADDLE RIDGE,Residential,5.525637,True,0.068873,saddle-ridge-community-association,Saddle Ridge Community Association,NE,1960
+SAN,SANDSTONE VALLEY,Residential,1,NORTH,ESTABLISHED,1980s/1990s,1.800382,51.137837,-114.094953,SANDSTONE VALLEY,Residential,1.800387,True,-5e-06,sandstone-macewan-community-association,Sandstone MacEwan Community Association,NW,1982
+SAW,SOUTH AIRWAYS,Industrial,2,NORTHEAST,,EMPLOYMENT,1.890935,51.074216,-114.005208,SOUTH AIRWAYS,Industrial,1.891791,True,-0.000856,,,,
+SCA,SCARBORO,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.455432,51.040716,-114.107164,SCARBORO,Residential,0.453685,True,0.001747,scarboro-community-association,Scarboro Community Association,SW,1910
+SCE,SCENIC ACRES,Residential,1,NORTHWEST,ESTABLISHED,1980s/1990s,4.431451,51.114672,-114.218247,SCENIC ACRES,Residential,4.344001,True,0.08745,scenic-acres-community-association,Scenic Acres Community Association,NW,1981
+SDC,SUNDANCE,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,3.979861,50.901805,-114.042138,SUNDANCE,Residential,4.020218,True,-0.040357,mid-sun-community-association,Mid-Sun Community Association,SE,1982
+SET,SETON,Residential,1,SOUTHEAST,DEVELOPING,2000s,4.559352,50.874287,-113.948046,SETON,Residential,1.675555,True,2.883797,seton-community-association,Seton Community Association,SE,
+SFH,SOUTH FOOTHILLS,Industrial,2,SOUTHEAST,,EMPLOYMENT,3.559808,50.971475,-113.973784,SOUTH FOOTHILLS,Industrial,3.63898,True,-0.079172,,,,
+SGH,SAGE HILL,Residential,1,NORTH,DEVELOPING,BUILDING OUT,3.727749,51.175563,-114.140673,SAGE HILL,Residential,3.815393,True,-0.087644,sage-hill-community-association,Sage Hill Community Association,NW,2008
+SGL,STONEGATE LANDING,Industrial,2,NORTHEAST,,EMPLOYMENT,5.435207,51.164599,-113.986646,STONEGATE LANDING,Industrial,5.435208,True,-1e-06,,,,
+SHG,SHAGANAPPI,Residential,1,CENTRE,ESTABLISHED,1950s,1.480976,51.045769,-114.123756,SHAGANAPPI,Residential,1.481742,True,-0.000766,shaganappi-community-association,Shaganappi Community Association,SW,1949
+SHI,SHEPARD INDUSTRIAL,Industrial,2,SOUTHEAST,,EMPLOYMENT,4.194689,50.962183,-113.991629,SHEPARD INDUSTRIAL,Industrial,4.219838,True,-0.025149,shepard-community-association,Shepard Community Association,SE,1884
+SHN,SHAWNESSY,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,3.647747,50.903429,-114.074134,SHAWNESSY,Residential,3.657529,True,-0.009782,shawnessy-community-association,Shawnessy Community Association,SW,1981
+SHS,SHAWNEE SLOPES,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,1.250051,50.926202,-114.085825,SHAWNEE SLOPES,Residential,1.241445,True,0.008606,shawnee-evergreen-community-association,Shawnee – Evergreen Community Association,SW,2010
+SHW,SHERWOOD,Residential,1,NORTH,ESTABLISHED,2010s,2.39849,51.160015,-114.151941,SHERWOOD,Residential,2.392985,True,0.005505,sherwood-community-association,Sherwood Community Association,NW,2002
+SIG,SIGNAL HILL,Residential,1,WEST,ESTABLISHED,1980s/1990s,5.437217,51.023818,-114.17593,SIGNAL HILL,Residential,5.556769,True,-0.119552,signal-hill-community-association,Signal Hill Community Association,SW,1986
+SIL,SILVER SPRINGS,Residential,1,NORTHWEST,ESTABLISHED,1960s/1970s,5.019391,51.104265,-114.196287,SILVER SPRINGS,Residential,4.978414,True,0.040977,silver-springs-community-association,Silver Springs Community Association,NW,1972
+SKE,SKYLINE EAST,Industrial,2,NORTHEAST,,EMPLOYMENT,0.540534,51.100212,-114.040299,SKYLINE EAST,Industrial,0.554908,True,-0.014374,,,,
+SKR,SKYVIEW RANCH,Residential,1,NORTHEAST,DEVELOPING,2000s,2.310102,51.156225,-113.958388,SKYVIEW RANCH,Residential,4.634567,True,-2.324465,skyview-ranch-community-association,Skyview Ranch Community Association,NE,2011
+SKW,SKYLINE WEST,Industrial,2,NORTH,,EMPLOYMENT,0.825943,51.103265,-114.04967,SKYLINE WEST,Industrial,0.825985,True,-4.2e-05,,,,
+SNA,SUNALTA,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.937646,51.042955,-114.101484,SUNALTA,Residential,0.940818,True,-0.003172,sunalta-community-association,Sunalta Community Association,SW,1912
+SOC,SOUTH CALGARY,Residential,1,CENTRE,ESTABLISHED,INNER CITY,0.887671,51.027219,-114.102088,SOUTH CALGARY,Residential,0.885511,True,0.00216,marda-loop-community-association,Marda Loop Community Association,SW,1945
+SOM,SOMERSET,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,2.187006,50.898903,-114.081385,SOMERSET,Residential,2.344431,True,-0.157425,somerset-bridlewood-community-association,Somerset / Bridlewood Community Association,SW,1995
+SOV,SOUTHVIEW,Residential,1,EAST,ESTABLISHED,1950s,1.592416,51.034155,-113.997351,SOUTHVIEW,Residential,1.591748,True,0.000668,southview-community-association,Southview Community Association,SE,1950
+SOW,SOUTHWOOD,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,2.664689,50.95855,-114.083205,SOUTHWOOD,Residential,2.661116,True,0.003573,southwood-community-association,Southwood Community Association,SW,1959
+SPH,SPRINGBANK HILL,Residential,1,WEST,DEVELOPING,BUILDING OUT,6.505264,51.02677,-114.209903,SPRINGBANK HILL,Residential,6.344592,True,0.160672,springbank-hill-community-association,Springbank Hill Community Association,SW,1999
+SPR,SPRUCE CLIFF,Residential,1,WEST,ESTABLISHED,1950s,1.074149,51.048204,-114.136292,SPRUCE CLIFF,Residential,1.081282,True,-0.007133,spruce-cliff-community-association,Spruce Cliff Community Association,SW,1950
+SRI,SADDLE RIDGE INDUSTRIAL,Industrial,2,NORTHEAST,,EMPLOYMENT,2.538473,51.125186,-113.975843,SADDLE RIDGE INDUSTRIAL,Industrial,2.538499,True,-2.6e-05,,,,
+SSD,SUNNYSIDE,Residential,1,CENTRE,ESTABLISHED,INNER CITY,1.022333,51.056425,-114.079046,SUNNYSIDE,Residential,1.022201,True,0.000132,hillhurst-sunnyside-community-association,Hillhurst / Sunnyside Community Association,NW,1914
+SSW,SCARBORO/SUNALTA WEST,Residential,1,CENTRE,ESTABLISHED,1950s,0.354373,51.042462,-114.114864,SCARBORO/ SUNALTA WEST,Residential,0.352695,True,0.001678,,,,
+ST1,STONEY 1,Industrial,2,NORTH,,EMPLOYMENT,6.238284,51.150898,-114.032205,STONEY 1,Industrial,6.132274,True,0.10601,,,,
+ST2,STONEY 2,Industrial,2,NORTHEAST,,EMPLOYMENT,3.95032,51.143998,-114.016879,STONEY 2,Industrial,3.95525,True,-0.00493,,,,
+ST3,STONEY 3,Industrial,2,NORTHEAST,,EMPLOYMENT,1.316594,51.150589,-113.975848,STONEY 3,Industrial,1.316595,True,-1e-06,,,,
+ST4,STONEY 4,Industrial,2,NORTHEAST,,EMPLOYMENT,4.330345,51.173108,-114.030885,STONEY 4,Industrial,5.558327,True,-1.227982,,,,
+STA,ST. ANDREWS HEIGHTS,Residential,1,CENTRE,ESTABLISHED,1950s,1.159872,51.064555,-114.128097,ST. ANDREWS HEIGHTS,Residential,1.160433,True,-0.000561,st-andrews-heights-community-association,St. Andrew’s Heights Community Association,NW,
+STD,STARFIELD,Industrial,2,EAST,,EMPLOYMENT,5.968555,51.005329,-113.940029,STARFIELD,Industrial,4.348197,True,1.620358,,,,
+STE,STARFIELD EAST,Industrial,2,EAST,,EMPLOYMENT,1.64238,51.006615,-113.916664,,,,False,,,,,
+STR,STRATHCONA PARK,Residential,1,WEST,ESTABLISHED,1980s/1990s,2.705115,51.047594,-114.177722,STRATHCONA PARK,Residential,2.709042,True,-0.003927,strathcona-christie-aspen-community-association,Strathcona Christie Aspen Community Association,SW,1980
+SUN,SUNRIDGE,Industrial,2,NORTHEAST,,EMPLOYMENT,2.263102,51.074761,-113.991711,SUNRIDGE,Industrial,2.26163,True,0.001472,,,,
+SVO,SILVERADO,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,5.970868,50.883563,-114.071486,SILVERADO,Residential,5.111701,True,0.859167,silverado-community-association,Silverado Community Association,SW,2010
+SVR,SYMONS VALLEY RANCH,Residential,1,NORTH,DEVELOPING,2000s,0.151086,51.185979,-114.139396,,,,False,,,,,
+TAR,TARADALE,Residential,1,NORTHEAST,ESTABLISHED,2000s,2.843883,51.118254,-113.934018,TARADALE,Residential,2.915196,True,-0.071313,taradale-community-association,Taradale Community Association,NE,1984
+TEM,TEMPLE,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.636686,51.088958,-113.946781,TEMPLE,Residential,2.624813,True,0.011873,temple-community-association,Temple Community Association,NE,1977
+THO,THORNCLIFFE,Residential,1,NORTH,ESTABLISHED,1950s,3.269199,51.103098,-114.068791,THORNCLIFFE,Residential,3.269188,True,1.1e-05,thorncliffe-greenview-community-association,Thorncliffe Greenview Community Association,NE,1991
+THS,TWINHILLS,Residential,1,EAST,DEVELOPING,BUILDING OUT,1.983572,51.041528,-113.877118,,,,False,,,,,
+TUS,TUSCANY,Residential,1,NORTHWEST,ESTABLISHED,2000s,6.798647,51.125076,-114.2445,TUSCANY,Residential,6.878004,True,-0.079357,tuscany-community-association,Tuscany Community Association,NW,1994
+TUX,TUXEDO PARK,Residential,1,CENTRE,ESTABLISHED,INNER CITY,1.32839,51.07399,-114.061876,TUXEDO PARK,Residential,1.322797,True,0.005593,tuxedo-park-community-association,Tuxedo Park Community Association,NE,1929
+UMR,UPPER MOUNT ROYAL,Residential,1,CENTRE,ESTABLISHED,INNER CITY,1.274589,51.029993,-114.085033,UPPER MOUNT ROYAL,Residential,1.275582,True,-0.000993,mount-royal-community-association,Mount Royal Community Association,SW,1904
+UND,UNIVERSITY DISTRICT,Residential,1,NORTHWEST,ESTABLISHED,OTHER,1.15324,51.073983,-114.146475,,,,False,,,,,
+UNI,UNIVERSITY HEIGHTS,Residential,1,NORTHWEST,ESTABLISHED,1960s/1970s,0.817107,51.07036,-114.133079,UNIVERSITY HEIGHTS,Residential,0.811617,True,0.00549,university-heights-community-association,University Heights Community Association,NW,1963
+UOC,UNIVERSITY OF CALGARY,Residential,1,NORTHWEST,ESTABLISHED,OTHER,1.500885,51.074966,-114.129928,UNIVERSITY OF CALGARY,Residential,2.659681,True,-1.158796,,,,
+VAF,VALLEYFIELD,Industrial,2,EAST,,EMPLOYMENT,1.211082,51.00914,-114.001866,VALLEYFIELD,Industrial,1.200378,True,0.010704,,,,
+VAL,VALLEY RIDGE,Residential,1,WEST,ESTABLISHED,2000s,3.289857,51.095178,-114.251336,VALLEY RIDGE,Residential,3.266611,True,0.023246,valley-ridge-community-association,Valley Ridge Community Association,NW,1992
+VAR,VARSITY,Residential,1,NORTHWEST,ESTABLISHED,1960s/1970s,6.810356,51.096057,-114.162517,VARSITY,Residential,6.848981,True,-0.038625,varsity-community-association,Varsity Community Association,NW,1963
+VIS,VISTA HEIGHTS,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,1.138306,51.071889,-114.017715,VISTA HEIGHTS,Residential,1.14001,True,-0.001704,crossroads-community-association,Crossroads Community Association,NE,1962
+WAL,WALDEN,Residential,1,SOUTH,COMPLETE,2020s,2.459852,50.873051,-114.033427,WALDEN,Residential,2.42595,True,0.033902,,,,
+WBN,WOODBINE,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,3.226841,50.939886,-114.129642,WOODBINE,Residential,3.180369,True,0.046472,woodcreek-community-association,Woodcreek Community Association,SW,1980
+WES,WESTWINDS,Industrial,2,NORTHEAST,,EMPLOYMENT,1.955599,51.103832,-113.975549,WESTWINDS,Industrial,1.950608,True,0.004991,,,,
+WGT,WESTGATE,Residential,1,WEST,ESTABLISHED,1950s,1.164032,51.045454,-114.158476,WESTGATE,Residential,1.150951,True,0.013081,calgary-westgate-community-association,Calgary Westgate Community Association,SW,1957
+WHI,WHITEHORN,Residential,1,NORTHEAST,ESTABLISHED,1960s/1970s,2.641251,51.089765,-113.970081,WHITEHORN,Residential,2.645928,True,-0.004677,whitehorn-community-association,Whitehorn Community Association,NE,1973
+WHL,WEST HILLHURST,Residential,1,CENTRE,ESTABLISHED,INNER CITY,2.358648,51.05511,-114.115173,WEST HILLHURST,Residential,2.362235,True,-0.003587,west-hillhurst-community-association,West Hillhurst Community Association,NW,1945
+WIL,WILLOW PARK,Residential,1,SOUTH,ESTABLISHED,1960s/1970s,3.399397,50.956617,-114.056208,WILLOW PARK,Residential,3.398343,True,0.001054,willow-ridge-community-association,Willow Ridge Community Association,SE,1965
+WIN,WINSTON HEIGHTS/MOUNTVIEW,Residential,1,CENTRE,ESTABLISHED,1950s,3.019139,51.075263,-114.041856,WINSTON HEIGHTS/MOUNTVIEW,Residential,3.013963,True,0.005176,winston-heights-mountview-community-association,Winston Heights-Mountview Community Association,NE,1932
+WLD,WILDWOOD,Residential,1,WEST,ESTABLISHED,1950s,2.562996,51.058956,-114.157484,WILDWOOD,Residential,2.566063,True,-0.003067,calgary-wildwood-community-association,Calgary Wildwood Community Association,SW,1956
+WND,WINDSOR PARK,Residential,1,CENTRE,ESTABLISHED,1950s,1.275661,51.005047,-114.083568,WINDSOR PARK,Residential,1.276633,True,-0.000972,windsor-park-community-association,Windsor Park Community Association,SW,1940
+WOO,WOODLANDS,Residential,1,SOUTH,ESTABLISHED,1980s/1990s,2.803961,50.941135,-114.106174,WOODLANDS,Residential,2.800205,True,0.003756,woodcreek-community-association,Woodcreek Community Association,SW,1980
+WSP,WEST SPRINGS,Residential,1,WEST,DEVELOPING,BUILDING OUT,4.175288,51.060064,-114.206691,WEST SPRINGS,Residential,4.071173,True,0.104115,west-springs-cougar-ridge-community-association,West Springs/Cougar Ridge Community Association,SW,2001
+WWO,WOLF WILLOW,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,2.854218,50.870714,-114.008642,,,,False,,,,,
+YKV,YORKVILLE,Residential,1,SOUTH,DEVELOPING,BUILDING OUT,1.991352,50.870244,-114.08234,,,,False,,,,,

@@ -1,0 +1,829 @@
+{
+  "id": "jtpc-xgsh",
+  "name": "Historical Community Populations",
+  "assetType": "dataset",
+  "attribution": "The City of Calgary",
+  "averageRating": 0,
+  "category": "Demographics",
+  "createdAt": 1516405953,
+  "description": "The population, occupied dwelling count, and person per unit calculation of Calgary communities since 1968. \r\n\r\nThese data are collected from different sources and may be based on community boundaries that do not align perfectly with current boundaries. Data from 1968-1977 and 2016-present reflect community boundaries in those years. Data from 1978-2015 are based on the community boundaries in 2016. Where community boundaries have changed substantially over time, this is captured in the \"notes\" column. Population and dwelling unit totals do not include \"Residual Sub Areas\", so they may differ slightly from the totals published in official Civic Census records.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 2480,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "licenseId": "SEE_TERMS_OF_USE",
+  "locale": "en_US",
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 42039784,
+  "provenance": "official",
+  "publicationAppendEnabled": true,
+  "publicationDate": 1774983665,
+  "publicationGroup": 14813672,
+  "publicationStage": "published",
+  "rowClass": "",
+  "rowsUpdatedAt": 1774984290,
+  "rowsUpdatedBy": "ikwz-m2v4",
+  "tableId": 20326103,
+  "totalTimesRated": 0,
+  "viewCount": 12079,
+  "viewLastModified": 1778085930,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1521067481,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 7409816,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1521067481,
+      "targetAudience": "public",
+      "workflowId": 2143,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "failureCount": 0,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "55bi-hyk4",
+        "displayName": "Calgary Open Data"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 629699129,
+      "name": "name",
+      "dataTypeName": "text",
+      "description": "Community Name",
+      "fieldName": "name",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 60146627,
+      "width": 148,
+      "cachedContents": {
+        "non_null": "10448",
+        "largest": "YORKVILLE",
+        "null": "0",
+        "top": [
+          {
+            "item": "BANFF TRAIL",
+            "count": "52"
+          },
+          {
+            "item": "CITYSCAPE",
+            "count": "52"
+          },
+          {
+            "item": "BRENTWOOD",
+            "count": "52"
+          },
+          {
+            "item": "HIGHWOOD",
+            "count": "52"
+          },
+          {
+            "item": "WEST HILLHURST",
+            "count": "52"
+          },
+          {
+            "item": "SAGE HILL",
+            "count": "52"
+          },
+          {
+            "item": "MONTEREY PARK",
+            "count": "52"
+          },
+          {
+            "item": "BRITANNIA",
+            "count": "52"
+          },
+          {
+            "item": "WESTGATE",
+            "count": "52"
+          },
+          {
+            "item": "SUNALTA",
+            "count": "52"
+          },
+          {
+            "item": "BAYVIEW",
+            "count": "52"
+          },
+          {
+            "item": "TEMPLE",
+            "count": "52"
+          },
+          {
+            "item": "MOUNT PLEASANT",
+            "count": "52"
+          },
+          {
+            "item": "ROYAL OAK",
+            "count": "52"
+          },
+          {
+            "item": "KELVIN GROVE",
+            "count": "52"
+          },
+          {
+            "item": "NEW BRIGHTON",
+            "count": "52"
+          },
+          {
+            "item": "RIDEAU PARK",
+            "count": "52"
+          },
+          {
+            "item": "RIVERBEND",
+            "count": "52"
+          },
+          {
+            "item": "HOUNSFIELD HEIGHTS/BRIAR HILL",
+            "count": "52"
+          },
+          {
+            "item": "MACEWAN GLEN",
+            "count": "52"
+          }
+        ],
+        "smallest": "ABBEYDALE",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {
+        "displayStyle": "plain",
+        "align": "left"
+      }
+    },
+    {
+      "id": 629699130,
+      "name": "comm_code",
+      "dataTypeName": "text",
+      "description": "Community Code",
+      "fieldName": "comm_code",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 60146628,
+      "width": 208,
+      "cachedContents": {
+        "non_null": "10398",
+        "largest": "YKV",
+        "null": "50",
+        "top": [
+          {
+            "item": "PKD",
+            "count": "54"
+          },
+          {
+            "item": "SIL",
+            "count": "54"
+          },
+          {
+            "item": "WBN",
+            "count": "54"
+          },
+          {
+            "item": "OGD",
+            "count": "54"
+          },
+          {
+            "item": "SGH",
+            "count": "52"
+          },
+          {
+            "item": "SAD",
+            "count": "52"
+          },
+          {
+            "item": "CHK",
+            "count": "52"
+          },
+          {
+            "item": "WAL",
+            "count": "52"
+          },
+          {
+            "item": "WGT",
+            "count": "52"
+          },
+          {
+            "item": "MAF",
+            "count": "52"
+          },
+          {
+            "item": "MOP",
+            "count": "52"
+          },
+          {
+            "item": "SPH",
+            "count": "52"
+          },
+          {
+            "item": "CAP",
+            "count": "52"
+          },
+          {
+            "item": "FAL",
+            "count": "52"
+          },
+          {
+            "item": "ROX",
+            "count": "52"
+          },
+          {
+            "item": "WSP",
+            "count": "52"
+          },
+          {
+            "item": "MAN",
+            "count": "52"
+          },
+          {
+            "item": "RIC",
+            "count": "52"
+          },
+          {
+            "item": "COV",
+            "count": "52"
+          },
+          {
+            "item": "BNF",
+            "count": "52"
+          }
+        ],
+        "smallest": "ABB",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {
+        "displayStyle": "plain",
+        "align": "left"
+      }
+    },
+    {
+      "id": 629699137,
+      "name": "census_year",
+      "dataTypeName": "number",
+      "description": "Year the census was conducted. Stored as a date representing April 1st of the census year.",
+      "fieldName": "census_year",
+      "position": 4,
+      "renderTypeName": "number",
+      "tableColumnId": 166582410,
+      "width": 148,
+      "cachedContents": {
+        "non_null": "10448",
+        "largest": "2019",
+        "null": "0",
+        "top": [
+          {
+            "item": "2019",
+            "count": "249"
+          },
+          {
+            "item": "2018",
+            "count": "249"
+          },
+          {
+            "item": "1995",
+            "count": "199"
+          },
+          {
+            "item": "2014",
+            "count": "199"
+          },
+          {
+            "item": "1992",
+            "count": "199"
+          },
+          {
+            "item": "1985",
+            "count": "199"
+          },
+          {
+            "item": "1999",
+            "count": "199"
+          },
+          {
+            "item": "2016",
+            "count": "199"
+          },
+          {
+            "item": "1979",
+            "count": "199"
+          },
+          {
+            "item": "1971",
+            "count": "199"
+          },
+          {
+            "item": "1972",
+            "count": "199"
+          },
+          {
+            "item": "2000",
+            "count": "199"
+          },
+          {
+            "item": "2012",
+            "count": "199"
+          },
+          {
+            "item": "2011",
+            "count": "199"
+          },
+          {
+            "item": "1989",
+            "count": "199"
+          },
+          {
+            "item": "1986",
+            "count": "199"
+          },
+          {
+            "item": "2003",
+            "count": "199"
+          },
+          {
+            "item": "2010",
+            "count": "199"
+          },
+          {
+            "item": "1993",
+            "count": "199"
+          },
+          {
+            "item": "2002",
+            "count": "199"
+          }
+        ],
+        "smallest": "1968",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {
+        "view": "date_y",
+        "noCommas": "true",
+        "align": "left"
+      }
+    },
+    {
+      "id": 629699133,
+      "name": "population",
+      "dataTypeName": "number",
+      "description": "Number of residents in the community",
+      "fieldName": "population",
+      "position": 5,
+      "renderTypeName": "number",
+      "tableColumnId": 60146631,
+      "width": 220,
+      "cachedContents": {
+        "non_null": "10448",
+        "largest": "25993",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "1853"
+          },
+          {
+            "item": "11",
+            "count": "27"
+          },
+          {
+            "item": "13",
+            "count": "18"
+          },
+          {
+            "item": "12",
+            "count": "16"
+          },
+          {
+            "item": "14",
+            "count": "14"
+          },
+          {
+            "item": "15",
+            "count": "13"
+          },
+          {
+            "item": "16",
+            "count": "13"
+          },
+          {
+            "item": "17",
+            "count": "13"
+          },
+          {
+            "item": "46",
+            "count": "11"
+          },
+          {
+            "item": "32",
+            "count": "9"
+          },
+          {
+            "item": "21",
+            "count": "9"
+          },
+          {
+            "item": "25",
+            "count": "9"
+          },
+          {
+            "item": "34",
+            "count": "8"
+          },
+          {
+            "item": "55",
+            "count": "8"
+          },
+          {
+            "item": "36",
+            "count": "8"
+          },
+          {
+            "item": "27",
+            "count": "7"
+          },
+          {
+            "item": "18",
+            "count": "7"
+          },
+          {
+            "item": "1651",
+            "count": "7"
+          },
+          {
+            "item": "627",
+            "count": "6"
+          },
+          {
+            "item": "33",
+            "count": "6"
+          }
+        ],
+        "smallest": "0",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "noCommas": "false",
+        "align": "right"
+      }
+    },
+    {
+      "id": 629699134,
+      "name": "occupied dwellings",
+      "dataTypeName": "number",
+      "description": "Number of occupied dwellings in the community",
+      "fieldName": "occupied_dwellings",
+      "position": 6,
+      "renderTypeName": "number",
+      "tableColumnId": 60146632,
+      "width": 316,
+      "cachedContents": {
+        "non_null": "10398",
+        "largest": "18308",
+        "null": "50",
+        "top": [
+          {
+            "item": "0",
+            "count": "1788"
+          },
+          {
+            "item": "3",
+            "count": "48"
+          },
+          {
+            "item": "4",
+            "count": "44"
+          },
+          {
+            "item": "5",
+            "count": "43"
+          },
+          {
+            "item": "6",
+            "count": "26"
+          },
+          {
+            "item": "7",
+            "count": "25"
+          },
+          {
+            "item": "9",
+            "count": "25"
+          },
+          {
+            "item": "8",
+            "count": "22"
+          },
+          {
+            "item": "15",
+            "count": "22"
+          },
+          {
+            "item": "1",
+            "count": "21"
+          },
+          {
+            "item": "14",
+            "count": "17"
+          },
+          {
+            "item": "164",
+            "count": "17"
+          },
+          {
+            "item": "167",
+            "count": "14"
+          },
+          {
+            "item": "805",
+            "count": "13"
+          },
+          {
+            "item": "162",
+            "count": "13"
+          },
+          {
+            "item": "186",
+            "count": "13"
+          },
+          {
+            "item": "1041",
+            "count": "13"
+          },
+          {
+            "item": "16",
+            "count": "13"
+          },
+          {
+            "item": "19",
+            "count": "12"
+          },
+          {
+            "item": "163",
+            "count": "12"
+          }
+        ],
+        "smallest": "0",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "noCommas": "false",
+        "align": "right"
+      }
+    },
+    {
+      "id": 629699135,
+      "name": "persons per unit",
+      "dataTypeName": "number",
+      "description": "Number of persons per dwelling. The presence of institutional populations (e.g. nursing homes, hotels, dormitories) can have a strong impact on persons per unit calculations.",
+      "fieldName": "persons_per_unit",
+      "position": 7,
+      "renderTypeName": "number",
+      "tableColumnId": 60146633,
+      "width": 292,
+      "cachedContents": {
+        "non_null": "10398",
+        "largest": "353",
+        "null": "50",
+        "top": [
+          {
+            "item": "0",
+            "count": "1825"
+          },
+          {
+            "item": "3",
+            "count": "103"
+          },
+          {
+            "item": "2",
+            "count": "80"
+          },
+          {
+            "item": "2.57",
+            "count": "77"
+          },
+          {
+            "item": "3.1",
+            "count": "68"
+          },
+          {
+            "item": "2.97",
+            "count": "62"
+          },
+          {
+            "item": "2.54",
+            "count": "62"
+          },
+          {
+            "item": "3.02",
+            "count": "61"
+          },
+          {
+            "item": "2.59",
+            "count": "61"
+          },
+          {
+            "item": "3.04",
+            "count": "61"
+          },
+          {
+            "item": "3.13",
+            "count": "60"
+          },
+          {
+            "item": "3.2",
+            "count": "59"
+          },
+          {
+            "item": "2.38",
+            "count": "59"
+          },
+          {
+            "item": "3.08",
+            "count": "59"
+          },
+          {
+            "item": "2.99",
+            "count": "58"
+          },
+          {
+            "item": "2.91",
+            "count": "57"
+          },
+          {
+            "item": "2.56",
+            "count": "56"
+          },
+          {
+            "item": "2.62",
+            "count": "55"
+          },
+          {
+            "item": "2.55",
+            "count": "55"
+          },
+          {
+            "item": "3.09",
+            "count": "55"
+          }
+        ],
+        "smallest": "0",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {
+        "precisionStyle": "standard",
+        "noCommas": "false",
+        "align": "right"
+      }
+    },
+    {
+      "id": 629699136,
+      "name": "notes",
+      "dataTypeName": "text",
+      "fieldName": "notes",
+      "position": 8,
+      "renderTypeName": "text",
+      "tableColumnId": 60146634,
+      "width": 160,
+      "cachedContents": {
+        "non_null": "110",
+        "largest": "Newly created from part of UNIVERSITY OF CALGARY (UOC)",
+        "null": "10338",
+        "top": [
+          {
+            "item": "Combined communities of CHARLESWOOD (CHW) and COLLINGWOOD (COL)",
+            "count": "40"
+          },
+          {
+            "item": "Combined communities of CONNAUGHT (CON) and VICTORIA PARK (VIC)",
+            "count": "36"
+          },
+          {
+            "item": "At this time community was referred to as CFB - LINCOLN PARK PMQ (CFL)",
+            "count": "18"
+          },
+          {
+            "item": "Data from community of Triwood",
+            "count": "10"
+          },
+          {
+            "item": "Community boundaries were changed to create UNIVERSITY DISTRICT (UND)",
+            "count": "2"
+          },
+          {
+            "item": "Community boundaries were changed to create GARRISON WOODS (GAW)",
+            "count": "2"
+          },
+          {
+            "item": "Newly created from part of ALTADORE (ALT)",
+            "count": "1"
+          },
+          {
+            "item": "Newly created from part of UNIVERSITY OF CALGARY (UOC)",
+            "count": "1"
+          }
+        ],
+        "smallest": "At this time community was referred to as CFB - LINCOLN PARK PMQ (CFL)",
+        "count": "10448",
+        "cardinality": "10448"
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "license": {
+    "name": "See Terms of Use"
+  },
+  "metadata": {
+    "rdfSubject": "0",
+    "rdfClass": "",
+    "custom_fields": {
+      "License/Attribution": {
+        "License URL": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier": {
+        "Organization": "The City of Calgary",
+        "Business Unit": "City and Regional Planning"
+      },
+      "Time/Date": {
+        "Update Frequency": "Irregular"
+      },
+      "Geospatial Information": {
+        "Dataset contains geospatial information": "No"
+      }
+    },
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "census",
+    "population",
+    "community",
+    "historical"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

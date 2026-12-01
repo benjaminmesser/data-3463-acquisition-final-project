@@ -1,0 +1,670 @@
+{
+  "id": "vsk6-ghca",
+  "name": "Civic Census by Community, Age and Gender",
+  "assetType": "dataset",
+  "attribution": "The City of Calgary",
+  "averageRating": 0,
+  "category": "Demographics",
+  "createdAt": 1563213820,
+  "description": "Community-level tabulations of annual census counts of residents categorized by age group and gender. Community boundaries can change over time. These results are based on the community boundaries at the time of data collection in each year.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 990,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "indexUpdatedAt": 1567806604,
+  "licenseId": "SEE_TERMS_OF_USE",
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 32299661,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1567721360,
+  "publicationGroup": 16363701,
+  "publicationStage": "published",
+  "rowsUpdatedAt": 1567722136,
+  "tableId": 16491363,
+  "totalTimesRated": 0,
+  "viewCount": 5561,
+  "viewLastModified": 1788886209,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1567806603,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 1155811,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1567806603,
+      "targetAudience": "public",
+      "workflowId": 2143,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1567806603,
+        "failureCount": 0,
+        "startedAt": 1567806603,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "pwgx-sm7j",
+        "displayName": "Stark, Cameron"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 427044266,
+      "name": "YEAR",
+      "dataTypeName": "number",
+      "description": "The year data was collected",
+      "fieldName": "year",
+      "position": 1,
+      "renderTypeName": "number",
+      "tableColumnId": 84247995,
+      "cachedContents": {
+        "largest": "2019",
+        "non_null": "22872",
+        "null": "0",
+        "top": [
+          {
+            "item": "2019",
+            "count": "2592"
+          },
+          {
+            "item": "2016",
+            "count": "2415"
+          },
+          {
+            "item": "2014",
+            "count": "2353"
+          },
+          {
+            "item": "2011",
+            "count": "2351"
+          },
+          {
+            "item": "2009",
+            "count": "2329"
+          },
+          {
+            "item": "2006",
+            "count": "2270"
+          },
+          {
+            "item": "2004",
+            "count": "2238"
+          },
+          {
+            "item": "2001",
+            "count": "2214"
+          },
+          {
+            "item": "1999",
+            "count": "2200"
+          },
+          {
+            "item": "1996",
+            "count": "1910"
+          }
+        ],
+        "smallest": "1996",
+        "count": "22872",
+        "cardinality": "10"
+      },
+      "format": {
+        "noCommas": "true"
+      }
+    },
+    {
+      "id": 427044267,
+      "name": "COMM_CODE",
+      "dataTypeName": "text",
+      "description": "Abbreviation used to represent communities",
+      "fieldName": "code",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 84247999,
+      "cachedContents": {
+        "largest": "YKV",
+        "non_null": "22872",
+        "null": "0",
+        "top": [
+          {
+            "item": "CLI",
+            "count": "110"
+          },
+          {
+            "item": "DNC",
+            "count": "110"
+          },
+          {
+            "item": "WIN",
+            "count": "110"
+          },
+          {
+            "item": "EAG",
+            "count": "100"
+          },
+          {
+            "item": "COV",
+            "count": "100"
+          },
+          {
+            "item": "PKH",
+            "count": "100"
+          },
+          {
+            "item": "OAK",
+            "count": "100"
+          },
+          {
+            "item": "APP",
+            "count": "100"
+          },
+          {
+            "item": "MAN",
+            "count": "100"
+          },
+          {
+            "item": "MOP",
+            "count": "100"
+          },
+          {
+            "item": "SAD",
+            "count": "100"
+          },
+          {
+            "item": "MAF",
+            "count": "100"
+          },
+          {
+            "item": "SPH",
+            "count": "100"
+          },
+          {
+            "item": "OGD",
+            "count": "100"
+          },
+          {
+            "item": "FAL",
+            "count": "100"
+          },
+          {
+            "item": "CAP",
+            "count": "100"
+          },
+          {
+            "item": "ROX",
+            "count": "100"
+          },
+          {
+            "item": "BNF",
+            "count": "100"
+          },
+          {
+            "item": "RIC",
+            "count": "100"
+          },
+          {
+            "item": "WGT",
+            "count": "100"
+          }
+        ],
+        "smallest": "ABB",
+        "count": "22872",
+        "cardinality": "285"
+      },
+      "format": {}
+    },
+    {
+      "id": 427044268,
+      "name": "AGE_RANGE",
+      "dataTypeName": "text",
+      "description": "Grouping of individual ages",
+      "fieldName": "age_range",
+      "position": 3,
+      "renderTypeName": "text",
+      "tableColumnId": 84247998,
+      "cachedContents": {
+        "largest": "75+",
+        "non_null": "22872",
+        "null": "0",
+        "top": [
+          {
+            "item": "0-4",
+            "count": "2379"
+          },
+          {
+            "item": "45-54",
+            "count": "2277"
+          },
+          {
+            "item": "25-34",
+            "count": "2277"
+          },
+          {
+            "item": "15-19",
+            "count": "2277"
+          },
+          {
+            "item": "55-64",
+            "count": "2277"
+          },
+          {
+            "item": "35-44",
+            "count": "2277"
+          },
+          {
+            "item": "20-24",
+            "count": "2277"
+          },
+          {
+            "item": "5-14",
+            "count": "2277"
+          },
+          {
+            "item": "75+",
+            "count": "2277"
+          },
+          {
+            "item": "65-74",
+            "count": "2277"
+          }
+        ],
+        "smallest": "0-4",
+        "count": "22872",
+        "cardinality": "10"
+      },
+      "format": {}
+    },
+    {
+      "id": 427044269,
+      "name": "MALES",
+      "dataTypeName": "number",
+      "description": "Count of male residents",
+      "fieldName": "males",
+      "position": 4,
+      "renderTypeName": "number",
+      "tableColumnId": 84247997,
+      "cachedContents": {
+        "largest": "5647",
+        "non_null": "22872",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "3293"
+          },
+          {
+            "item": "1",
+            "count": "354"
+          },
+          {
+            "item": "2",
+            "count": "195"
+          },
+          {
+            "item": "3",
+            "count": "137"
+          },
+          {
+            "item": "6",
+            "count": "110"
+          },
+          {
+            "item": "13",
+            "count": "108"
+          },
+          {
+            "item": "16",
+            "count": "104"
+          },
+          {
+            "item": "4",
+            "count": "103"
+          },
+          {
+            "item": "5",
+            "count": "101"
+          },
+          {
+            "item": "17",
+            "count": "100"
+          },
+          {
+            "item": "7",
+            "count": "98"
+          },
+          {
+            "item": "11",
+            "count": "95"
+          },
+          {
+            "item": "12",
+            "count": "94"
+          },
+          {
+            "item": "15",
+            "count": "92"
+          },
+          {
+            "item": "21",
+            "count": "89"
+          },
+          {
+            "item": "19",
+            "count": "88"
+          },
+          {
+            "item": "10",
+            "count": "88"
+          },
+          {
+            "item": "9",
+            "count": "87"
+          },
+          {
+            "item": "22",
+            "count": "83"
+          },
+          {
+            "item": "26",
+            "count": "81"
+          }
+        ],
+        "smallest": "0",
+        "count": "22872",
+        "cardinality": "1505"
+      },
+      "format": {}
+    },
+    {
+      "id": 427044270,
+      "name": "FEMALES",
+      "dataTypeName": "number",
+      "description": "Count of female residents",
+      "fieldName": "females",
+      "position": 5,
+      "renderTypeName": "number",
+      "tableColumnId": 84247996,
+      "cachedContents": {
+        "largest": "4409",
+        "non_null": "22872",
+        "null": "0",
+        "top": [
+          {
+            "item": "0",
+            "count": "4838"
+          },
+          {
+            "item": "1",
+            "count": "395"
+          },
+          {
+            "item": "2",
+            "count": "173"
+          },
+          {
+            "item": "3",
+            "count": "122"
+          },
+          {
+            "item": "10",
+            "count": "103"
+          },
+          {
+            "item": "5",
+            "count": "94"
+          },
+          {
+            "item": "8",
+            "count": "93"
+          },
+          {
+            "item": "22",
+            "count": "92"
+          },
+          {
+            "item": "6",
+            "count": "89"
+          },
+          {
+            "item": "11",
+            "count": "86"
+          },
+          {
+            "item": "12",
+            "count": "86"
+          },
+          {
+            "item": "7",
+            "count": "85"
+          },
+          {
+            "item": "4",
+            "count": "85"
+          },
+          {
+            "item": "21",
+            "count": "84"
+          },
+          {
+            "item": "15",
+            "count": "81"
+          },
+          {
+            "item": "18",
+            "count": "79"
+          },
+          {
+            "item": "25",
+            "count": "79"
+          },
+          {
+            "item": "9",
+            "count": "78"
+          },
+          {
+            "item": "23",
+            "count": "77"
+          },
+          {
+            "item": "16",
+            "count": "75"
+          }
+        ],
+        "smallest": "0",
+        "count": "22872",
+        "cardinality": "1356"
+      },
+      "format": {}
+    },
+    {
+      "id": 427044271,
+      "name": "OTHER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "other",
+      "position": 6,
+      "renderTypeName": "number",
+      "tableColumnId": 87049736,
+      "cachedContents": {
+        "largest": "568",
+        "non_null": "2592",
+        "null": "20280",
+        "top": [
+          {
+            "item": "0",
+            "count": "2257"
+          },
+          {
+            "item": "6",
+            "count": "52"
+          },
+          {
+            "item": "7",
+            "count": "46"
+          },
+          {
+            "item": "8",
+            "count": "26"
+          },
+          {
+            "item": "9",
+            "count": "25"
+          },
+          {
+            "item": "12",
+            "count": "16"
+          },
+          {
+            "item": "16",
+            "count": "16"
+          },
+          {
+            "item": "11",
+            "count": "15"
+          },
+          {
+            "item": "10",
+            "count": "12"
+          },
+          {
+            "item": "21",
+            "count": "11"
+          },
+          {
+            "item": "15",
+            "count": "11"
+          },
+          {
+            "item": "14",
+            "count": "10"
+          },
+          {
+            "item": "24",
+            "count": "8"
+          },
+          {
+            "item": "17",
+            "count": "8"
+          },
+          {
+            "item": "13",
+            "count": "8"
+          },
+          {
+            "item": "20",
+            "count": "7"
+          },
+          {
+            "item": "28",
+            "count": "7"
+          },
+          {
+            "item": "19",
+            "count": "6"
+          },
+          {
+            "item": "18",
+            "count": "5"
+          },
+          {
+            "item": "23",
+            "count": "5"
+          }
+        ],
+        "smallest": "0",
+        "count": "22872",
+        "cardinality": "47"
+      },
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "license": {
+    "name": "See Terms of Use"
+  },
+  "metadata": {
+    "custom_fields": {
+      "License/Attribution": {
+        "License URL": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier": {
+        "Organization": "The City of Calgary",
+        "Business Unit": "City and Regional Planning"
+      },
+      "Time/Date": {
+        "Temporal End Date": "2019",
+        "Temporal Start Date": "1996",
+        "Update Frequency": "None",
+        "Time Period Covered": "1996 - 2019"
+      },
+      "Geospatial Information": {
+        "Dataset contains geospatial information": "No"
+      }
+    },
+    "rowLabel": "Community Demographic",
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "census",
+    "population"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

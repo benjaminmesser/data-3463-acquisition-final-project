@@ -1,0 +1,96 @@
+{
+  "retrieved_at_utc": "2026-11-30T00:34:03.676561+00:00",
+  "source_portal": "https://data.calgary.ca",
+  "api_version": "Socrata Open Data API v3 (/api/v3/views/{id}/query.json)",
+  "total_datasets": 4,
+  "total_rows": 637,
+  "total_size_bytes": 6020839,
+  "datasets": [
+    {
+      "folder": "boundaries",
+      "slug": "community_boundaries_2011",
+      "view_id": "j3yz-fb4u",
+      "name": "Community Boundaries 2011",
+      "asset_type": "dataset",
+      "query_url": "https://data.calgary.ca/api/v3/views/j3yz-fb4u/query.json",
+      "csv_file": "raw_data\\boundaries\\community_boundaries_2011_j3yz-fb4u.csv",
+      "metadata_file": "raw_data\\boundaries\\metadata\\community_boundaries_2011_j3yz-fb4u_metadata.json",
+      "rows": 292,
+      "columns": [
+        "class",
+        "class_code",
+        "comm_code",
+        "name",
+        "sector",
+        "srg",
+        "comm_structure",
+        "polygon"
+      ],
+      "file_size_bytes": 2523499,
+      "elapsed_seconds": 2.15
+    },
+    {
+      "folder": "boundaries",
+      "slug": "community_boundaries_current",
+      "view_id": "surr-xmvs",
+      "name": "Community District Boundaries",
+      "asset_type": "dataset",
+      "query_url": "https://data.calgary.ca/api/v3/views/surr-xmvs/query.json",
+      "csv_file": "raw_data\\boundaries\\community_boundaries_current_surr-xmvs.csv",
+      "metadata_file": "raw_data\\boundaries\\metadata\\community_boundaries_current_surr-xmvs_metadata.json",
+      "rows": 313,
+      "columns": [
+        "class",
+        "class_code",
+        "comm_code",
+        "name",
+        "sector",
+        "srg",
+        "comm_structure",
+        "created_dt",
+        "modified_dt",
+        "multipolygon"
+      ],
+      "file_size_bytes": 2123682,
+      "elapsed_seconds": 0.84
+    },
+    {
+      "folder": "boundaries",
+      "slug": "city_boundary_current",
+      "view_id": "erra-cqp9",
+      "name": "City Boundary",
+      "asset_type": "dataset",
+      "query_url": "https://data.calgary.ca/api/v3/views/erra-cqp9/query.json",
+      "csv_file": "raw_data\\boundaries\\city_boundary_current_erra-cqp9.csv",
+      "metadata_file": "raw_data\\boundaries\\metadata\\city_boundary_current_erra-cqp9_metadata.json",
+      "rows": 1,
+      "columns": [
+        "city",
+        "multipolygon",
+        "created_dt"
+      ],
+      "file_size_bytes": 100689,
+      "elapsed_seconds": 0.47
+    },
+    {
+      "folder": "boundaries",
+      "slug": "historic_city_limits",
+      "view_id": "twfe-ukxx",
+      "name": "Historic City Limits",
+      "asset_type": "dataset",
+      "query_url": "https://data.calgary.ca/api/v3/views/twfe-ukxx/query.json",
+      "csv_file": "raw_data\\boundaries\\historic_city_limits_twfe-ukxx.csv",
+      "metadata_file": "raw_data\\boundaries\\metadata\\historic_city_limits_twfe-ukxx_metadata.json",
+      "rows": 31,
+      "columns": [
+        "end_year",
+        "start_year",
+        "the_geom",
+        "label",
+        "order"
+      ],
+      "file_size_bytes": 1272969,
+      "elapsed_seconds": 0.67
+    }
+  ]
+}

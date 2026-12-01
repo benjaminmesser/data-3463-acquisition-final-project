@@ -1,0 +1,130 @@
+year,raw_gen_surface,raw_surface_type,harmonized_surface_type,is_natural_water,polygon_count,area_m2,area_km2
+1995,Bridge,Overpass(Ped)_Plus15_Bridges,Bridges & Overpasses,False,1026,353120.03,0.35312
+1995,Buildings,Building Structures,Buildings,False,314828,53379060.54,53.379061
+1995,Pavement,Pavement,Concrete & Paved Pads,False,27573,22924135.69,22.924136
+1995,Curb_Gutter_Sidewalk,Curb_Gutter_Sidewalk,"Curbs, Gutters & Sidewalks",False,18394,9527691.44,9.527691
+1995,Gravel,Gravel Driveway,Driveways,False,5656,287958.5,0.287959
+1995,Concrete,Paved & Concrete Driveway,Driveways,False,97451,4851201.33,4.851201
+1995,Pavement,Paved & Concrete Driveway,Driveways,False,9959,573528.58,0.573529
+1995,Gravel,Ball Diamond (Shale),Gravel & Shale Areas,False,641,448036.64,0.448037
+1995,Gravel,Gravel,Gravel & Shale Areas,False,8450,14149304.99,14.149305
+1995,Pavement,Outfall_Swale,Outfalls & Swales,False,2657,260509.58,0.26051
+1995,Gravel,Gravel Parking Pad,Parking Pads & Lots,False,36680,1733325.15,1.733325
+1995,Concrete,Paved & Concrete Parking Pad,Parking Pads & Lots,False,14677,504066.08,0.504066
+1995,Pavement,Paved & Concrete Parking Pad,Parking Pads & Lots,False,2594,148633.71,0.148634
+1995,Pathways_Trails,Pathways_Trails,Pathways & Trails,False,4893,2096659.06,2.096659
+1995,Roads,Roads,Roads,False,2953,46740857.27,46.740857
+1995,Water,Swimming Pool,Swimming Pools,False,734,47151.45,0.047151
+2010,Bridge,Overpass(Ped)_Plus15_Bridges,Bridges & Overpasses,False,1289,580214.83,0.580215
+2010,Buildings,Building Structures,Buildings,False,416412,77307422.49,77.307422
+2010,Pavement,Pavement,Concrete & Paved Pads,False,55006,39146680.04,39.14668
+2010,Curb_Gutter_Sidewalk,Curb_Gutter_Sidewalk,"Curbs, Gutters & Sidewalks",False,22900,12639243.3,12.639243
+2010,Gravel,Gravel Driveway,Driveways,False,5771,327241.59,0.327242
+2010,Concrete,Paved & Concrete Driveway,Driveways,False,164044,7896612.55,7.896613
+2010,Pavement,Paved & Concrete Driveway,Driveways,False,10227,595563.42,0.595563
+2010,Gravel,Ball Diamond (Shale),Gravel & Shale Areas,False,1529,1513580.09,1.51358
+2010,Gravel,Gravel,Gravel & Shale Areas,False,10131,19927819.69,19.92782
+2010,Pavement,Outfall_Swale,Outfalls & Swales,False,5956,538469.91,0.53847
+2010,Gravel,Gravel Parking Pad,Parking Pads & Lots,False,46639,2329052.74,2.329053
+2010,Concrete,Paved & Concrete Parking Pad,Parking Pads & Lots,False,16272,576434.63,0.576435
+2010,Pavement,Paved & Concrete Parking Pad,Parking Pads & Lots,False,2653,165782.22,0.165782
+2010,Pathways_Trails,Pathways_Trails,Pathways & Trails,False,7578,3751577.99,3.751578
+2010,Roads,Roads,Roads,False,4589,63753906.72,63.753907
+2010,Water,Swimming Pool,Swimming Pools,False,670,46948.85,0.046949
+2014,Bridge,Overpass(Ped)_Plus15_Bridges,Bridges & Overpasses,False,1076,680251.22,0.680251
+2014,Buildings,Building Structures,Buildings,False,438131,82978754.43,82.978754
+2014,Pavement,Pavement,Concrete & Paved Pads,False,76450,41884883.53,41.884884
+2014,Curb_Gutter_Sidewalk,Curb_Gutter_Sidewalk,"Curbs, Gutters & Sidewalks",False,20288,13457697.54,13.457698
+2014,Gravel,Gravel Driveway,Driveways,False,6361,799492.63,0.799493
+2014,Concrete,Paved & Concrete Driveway,Driveways,False,176766,8566830.28,8.56683
+2014,Pavement,Paved & Concrete Driveway,Driveways,False,11256,923865.51,0.923866
+2014,Gravel,Ball Diamond (Shale),Gravel & Shale Areas,False,685,595140.38,0.59514
+2014,Gravel,Gravel,Gravel & Shale Areas,False,9172,23167282.81,23.167283
+2014,Water,Hydrography,Natural & Stormwater Hydrology,True,536,17135011.33,17.135011
+2014,Pavement,Outfall_Swale,Outfalls & Swales,False,5883,565662.39,0.565662
+2014,Gravel,Gravel Parking Pad,Parking Pads & Lots,False,46868,2544370.38,2.54437
+2014,Concrete,Paved & Concrete Parking Pad,Parking Pads & Lots,False,16795,616347.63,0.616348
+2014,Pavement,Paved & Concrete Parking Pad,Parking Pads & Lots,False,2682,190251.38,0.190251
+2014,Pathways_Trails,Pathways_Trails,Pathways & Trails,False,7160,4141039.72,4.14104
+2014,Roads,Roads,Roads,False,3844,52475595.48,52.475595
+2014,Water,Swimming Pool,Swimming Pools,False,613,43027.15,0.043027
+2016,Bridge,Overpass(Ped)_Plus15_Bridges,Bridges & Overpasses,False,1648,724291.4,0.724291
+2016,Buildings,Building Structures,Buildings,False,448628,86260756.77,86.260757
+2016,Pavement,Pavement,Concrete & Paved Pads,False,89294,44508182.37,44.508182
+2016,Curb_Gutter_Sidewalk,Curb_Gutter_Sidewalk,"Curbs, Gutters & Sidewalks",False,20440,13773248.67,13.773249
+2016,Gravel,Gravel Driveway,Driveways,False,10482,894373.92,0.894374
+2016,Concrete,Paved & Concrete Driveway,Driveways,False,184694,9076285.64,9.076286
+2016,Pavement,Paved & Concrete Driveway,Driveways,False,10874,890986.37,0.890986
+2016,Gravel,Ball Diamond (Shale),Gravel & Shale Areas,False,619,595859.24,0.595859
+2016,Gravel,Gravel,Gravel & Shale Areas,False,9537,27604026.77,27.604027
+2016,Water,Hydrography,Natural & Stormwater Hydrology,True,735,20755204.69,20.755205
+2016,Pavement,Outfall_Swale,Outfalls & Swales,False,6151,578177.62,0.578178
+2016,Gravel,Gravel Parking Pad,Parking Pads & Lots,False,46070,2299964.07,2.299964
+2016,Concrete,Paved & Concrete Parking Pad,Parking Pads & Lots,False,17238,649105.81,0.649106
+2016,Pavement,Paved & Concrete Parking Pad,Parking Pads & Lots,False,2581,176015.1,0.176015
+2016,Pathways_Trails,Pathways_Trails,Pathways & Trails,False,7317,4431790.21,4.43179
+2016,Roads,Roads,Roads,False,4126,71793270.76,71.793271
+2016,Water,Swimming Pool,Swimming Pools,False,652,46140.67,0.046141
+2018,Bridge,Overpasses_Bridges,Bridges & Overpasses,False,1351,768572.67,0.768573
+2018,Buildings,Buildings_Structures,Buildings,False,459993,88229615.44,88.229615
+2018,Concrete,Concrete Pad,Concrete & Paved Pads,False,87309,6139759.65,6.13976
+2018,Pavement,Pavement,Concrete & Paved Pads,False,9,53.87,5.4e-05
+2018,Curb_Gutter_Sidewalk (Concrete),Curb_Gutter_Sidewalk,"Curbs, Gutters & Sidewalks",False,24911,14213695.28,14.213695
+2018,Gravel,Driveway,Driveways,False,10681,1437482.89,1.437483
+2018,Concrete,Driveway,Driveways,False,191986,9927216.59,9.927217
+2018,Pavement,Driveway,Driveways,False,11658,1252677.16,1.252677
+2018,Gravel,Ball Diamond (Shale),Gravel & Shale Areas,False,626,596645.48,0.596645
+2018,Gravel,Park Playground,Gravel & Shale Areas,False,2281,598247.99,0.598248
+2018,Water,Hydrology,Natural & Stormwater Hydrology,True,4162,42977846.63,42.977847
+2018,Concrete,Outfall_Swale,Outfalls & Swales,False,7239,610830.86,0.610831
+2018,Gravel,Parking Pad,Parking Pads & Lots,False,49141,2422151.27,2.422151
+2018,Concrete,Parking Pad,Parking Pads & Lots,False,18121,670597.44,0.670597
+2018,Pavement,Parking Pad,Parking Pads & Lots,False,2524,164265.49,0.164265
+2018,Pavement,Paved Areas or Paved Parking Lots,Parking Pads & Lots,False,13670,41145370.21,41.14537
+2018,Pathways_Trails (mixed),Pathways_Trails,Pathways & Trails,False,8983,4910123.77,4.910124
+2018,Gravel,Roads_Gravel or Gravel Areas,Roads,False,11391,31276655.22,31.276655
+2018,Roads (Pavement),Roads_Paved,Roads,False,6574,76334677.13,76.334677
+2018,Water,Swimming Pool,Swimming Pools,False,699,46200.39,0.0462
+2021,Mixed,Bridges,Bridges & Overpasses,False,1438,960277.62,0.960278
+2021,Mixed,Buildings,Buildings,False,482501,94158159.28,94.158159
+2021,Concrete,Concrete Pad,Concrete & Paved Pads,False,102465,6565471.8,6.565472
+2021,Concrete,Curb Gutter Sidewalk,"Curbs, Gutters & Sidewalks",False,27015,14730065.17,14.730065
+2021,Concrete,Driveway,Driveways,False,198983,10247714.14,10.247714
+2021,Gravel,Driveway,Driveways,False,10600,1463231.4,1.463231
+2021,Pavement,Driveway,Driveways,False,11207,1212270.54,1.212271
+2021,Gravel,Ball Diamond,Gravel & Shale Areas,False,849,768167.29,0.768167
+2021,Gravel,Park Playground,Gravel & Shale Areas,False,2300,593248.67,0.593249
+2021,Water,Hydrology,Natural & Stormwater Hydrology,True,4450,39330288.71,39.330289
+2021,Concrete,Outfall Swale,Outfalls & Swales,False,7015,648678.94,0.648679
+2021,Concrete,Parking Pad,Parking Pads & Lots,False,16791,630091.52,0.630092
+2021,Gravel,Parking Pad,Parking Pads & Lots,False,48870,2273933.49,2.273933
+2021,Pavement,Parking Pad,Parking Pads & Lots,False,3911,191436.19,0.191436
+2021,Pavement,Paved Areas Or Paved Parking Lots,Parking Pads & Lots,False,13808,42903614.72,42.903615
+2021,Gravel,Pathways,Pathways & Trails,False,1078,460892.62,0.460893
+2021,Pavement,Pathways,Pathways & Trails,False,9236,4966201.56,4.966202
+2021,Pavement,Bus Trap,Roads,False,11,70.97,7.1e-05
+2021,Gravel,Roads Gravel Or Gravel Areas,Roads,False,11488,33119961.38,33.119961
+2021,Pavement,Roads Paved,Roads,False,6996,80268554.91,80.268555
+2021,Water,Swimming Pool,Swimming Pools,False,725,46550.7,0.046551
+2023,Mixed,Bridges,Bridges & Overpasses,False,1499,1013433.81,1.013434
+2023,Mixed,Buildings,Buildings,False,498068,98161416.05,98.161416
+2023,Concrete,Concrete Pad,Concrete & Paved Pads,False,116338,7332701.39,7.332701
+2023,Concrete,Curb Gutter Sidewalk,"Curbs, Gutters & Sidewalks",False,27062,14965678.99,14.965679
+2023,Concrete,Driveway,Driveways,False,206251,10611007.39,10.611007
+2023,Gravel,Driveway,Driveways,False,10732,1328322.29,1.328322
+2023,Pavement,Driveway,Driveways,False,11321,1198093.82,1.198094
+2023,Gravel,Ball Diamond,Gravel & Shale Areas,False,762,790065.69,0.790066
+2023,Gravel,Gravel Areas,Gravel & Shale Areas,False,3539,20995253.36,20.995253
+2023,Gravel,Park Playground,Gravel & Shale Areas,False,2413,632306.8,0.632307
+2023,Water,Hydrology,Natural & Stormwater Hydrology,True,4338,34225845.89,34.225846
+2023,Concrete,Outfall Swale,Outfalls & Swales,False,7298,675877.41,0.675877
+2023,Concrete,Parking Pad,Parking Pads & Lots,False,18042,724764.08,0.724764
+2023,Gravel,Parking Pad,Parking Pads & Lots,False,48087,2218527.79,2.218528
+2023,Pavement,Parking Pad,Parking Pads & Lots,False,3911,188370.16,0.18837
+2023,Pavement,Paved Areas or Paved Parking Lots,Parking Pads & Lots,False,12993,41837036.78,41.837037
+2023,Mixed,Pathway Steps,Pathways & Trails,False,528,25202.06,0.025202
+2023,Gravel,Pathways,Pathways & Trails,False,1010,418737.21,0.418737
+2023,Pavement,Pathways,Pathways & Trails,False,9520,5287120.49,5.28712
+2023,Gravel,Roads Gravel,Roads,False,7915,12093273.1,12.093273
+2023,Pavement,Roads Paved,Roads,False,7846,85640059.93,85.64006
+2023,Water,Swimming Pool,Swimming Pools,False,778,46537.79,0.046538

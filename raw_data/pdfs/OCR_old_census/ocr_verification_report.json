@@ -1,0 +1,74 @@
+{
+  "consolidated_rows": 339,
+  "consolidated_columns": 75,
+  "years_covered": [
+    1941,
+    1951,
+    1956,
+    1961,
+    1966,
+    1971,
+    1991,
+    1996
+  ],
+  "verification_status_counts": {
+    "VERIFIED_EXACT": 187,
+    "VERIFIED_RANDOM_ROUNDING_5": 152
+  },
+  "bulletin_sum_checks": [
+    {
+      "bulletin": "1951 (CS98-1951M-5-10.pdf)",
+      "city_pop": 129060,
+      "sum_city_tracts_pop": 129060,
+      "city_dwellings": 37711,
+      "sum_city_tracts_dwellings": 37711,
+      "city_families": 34053,
+      "sum_city_tracts_families": 34053
+    },
+    {
+      "bulletin": "1956 (CS95-513-1956.pdf)",
+      "city_pop": 181780,
+      "sum_city_tracts_pop": 181780,
+      "city_dwellings": 52785,
+      "sum_city_tracts_dwellings": 52785,
+      "city_families": 46176,
+      "sum_city_tracts_families": 46176
+    },
+    {
+      "bulletin": "1966 (CS95-625-1966.pdf)",
+      "city_pop": 330575,
+      "sum_city_tracts_pop": 330575,
+      "city_dwellings": 94941,
+      "sum_city_tracts_dwellings": 94941,
+      "city_families": 77715,
+      "sum_city_tracts_families": 77715
+    },
+    {
+      "bulletin": "1971 (CS95-726-1971.pdf, random rounding to 5)",
+      "city_pop": 403320,
+      "sum_city_tracts_pop": 403320,
+      "city_pop_1966_unrounded": 330575,
+      "sum_city_tracts_pop_1966": 330575,
+      "city_dwellings": 121160,
+      "sum_city_tracts_dwellings": 121150,
+      "city_families": 97240,
+      "sum_city_tracts_families": 97230
+    },
+    {
+      "bulletin": "1996 (CS95-209-1999.pdf, 100% exact pop + random-rounded 5 details)",
+      "cma_pop_1996": 821628,
+      "sum_153_tracts_pop_1996": 821628,
+      "cma_pop_1991": 754033,
+      "sum_153_tracts_pop_1991": 754033,
+      "calgary_city_proper_145_tracts_pop_1996": 768082,
+      "cma_occupied_dwellings": 305305,
+      "sum_153_tracts_occupied_dwellings": 305230,
+      "cma_owner_dwellings": 199965,
+      "sum_153_tracts_owner_dwellings": 199935,
+      "cma_single_detached": 180865,
+      "sum_153_tracts_single_detached": 180765,
+      "cma_families": 219085,
+      "sum_153_tracts_families": 219030
+    }
+  ]
+}

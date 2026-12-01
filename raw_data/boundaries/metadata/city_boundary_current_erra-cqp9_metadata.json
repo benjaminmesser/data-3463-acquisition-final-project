@@ -1,0 +1,199 @@
+{
+  "id": "erra-cqp9",
+  "name": "City Boundary",
+  "assetType": "dataset",
+  "attribution": "The City of Calgary",
+  "averageRating": 0,
+  "category": "Base Maps",
+  "createdAt": 1471441631,
+  "description": "The City Limits or boundaries are the jurisdictional extents of the city of Calgary. They are governed by provincial board orders, provincial reports prepared following the hearing and approval of a petition for annexation. The city limits are only changed as a result of a board order of the Municipal Government Board.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 3068,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "licenseId": "SEE_TERMS_OF_USE",
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 37482883,
+  "provenance": "official",
+  "publicationAppendEnabled": true,
+  "publicationDate": 1627335814,
+  "publicationGroup": 12575375,
+  "publicationStage": "published",
+  "rowsUpdatedAt": 1793513408,
+  "rowsUpdatedBy": "rb3e-c97r",
+  "tableId": 18395443,
+  "totalTimesRated": 0,
+  "viewCount": 10123,
+  "viewLastModified": 1793513408,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1479951562,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 3861195,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1479951562,
+      "targetAudience": "public",
+      "workflowId": 2143,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "failureCount": 0,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "55bi-hyk4",
+        "displayName": "Calgary Open Data"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 545535704,
+      "name": "CITY",
+      "dataTypeName": "text",
+      "fieldName": "city",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 37907130,
+      "cachedContents": {
+        "non_null": "1",
+        "largest": "CALGARY",
+        "null": "0",
+        "top": [
+          {
+            "item": "CALGARY",
+            "count": "1"
+          }
+        ],
+        "smallest": "CALGARY",
+        "count": "1",
+        "cardinality": "1"
+      },
+      "format": {}
+    },
+    {
+      "id": 545535707,
+      "name": "MULTIPOLYGON",
+      "dataTypeName": "multipolygon",
+      "description": "",
+      "fieldName": "multipolygon",
+      "position": 2,
+      "renderTypeName": "multipolygon",
+      "tableColumnId": 138889747,
+      "format": {}
+    },
+    {
+      "id": 545535706,
+      "name": "CREATED_DT",
+      "dataTypeName": "date",
+      "description": "",
+      "fieldName": "created_dt",
+      "position": 3,
+      "renderTypeName": "date",
+      "tableColumnId": 138889746,
+      "cachedContents": {
+        "non_null": "1",
+        "largest": "2023-10-02T16:28:04.000Z",
+        "null": "0",
+        "top": [
+          {
+            "item": "2023-10-02T16:28:04.000Z",
+            "count": "1"
+          }
+        ],
+        "smallest": "2023-10-02T16:28:04.000Z",
+        "count": "1",
+        "cardinality": "1"
+      },
+      "format": {
+        "view": "date_ymd"
+      }
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "license": {
+    "name": "See Terms of Use"
+  },
+  "metadata": {
+    "custom_fields": {
+      "License/Attribution": {
+        "License URL": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier": {
+        "Organization": "The City of Calgary",
+        "Business Unit": "City and Regional Planning"
+      },
+      "Time/Date": {
+        "Update Frequency": "Irregular"
+      },
+      "Geospatial Information": {
+        "Map Projection": "EPSG:4326 WGS84",
+        "Dataset contains geospatial information": "Yes"
+      }
+    },
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "city",
+    "calgary"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}

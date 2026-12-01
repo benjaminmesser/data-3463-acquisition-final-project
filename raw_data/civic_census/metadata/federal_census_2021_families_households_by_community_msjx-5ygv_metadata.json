@@ -1,0 +1,5407 @@
+{
+  "id": "msjx-5ygv",
+  "name": "2021 Federal Census Families and Households by Community",
+  "assetType": "dataset",
+  "attribution": "The City of Calgary",
+  "averageRating": 0,
+  "category": "Demographics",
+  "createdAt": 1727280301,
+  "description": "The Families and Households data from the 2021 Federal Census covers household, household size, census family, and marital status. For questions, please contact socialresearch@calgary.ca. Please visit <a href=\"https://www.calgary.ca/research/population-profile.html\">Data about Calgary's population</a> for more information.\n\nHousehold refers to a person or group of persons who occupy the same dwelling and do not have a usual place of residence elsewhere in Canada or abroad. The dwelling may be either a collective dwelling or a private dwelling. The household may consist of a family group such as a census family, of two or more families sharing a dwelling, of a group of unrelated persons or of a person living alone. Household members who are temporarily absent on reference day are considered part of their usual household.\n\nHousehold size refers to the number of persons in a private household.\n\nCensus family refers to a married couple and the children, if any, of either and/or both spouses; a couple living common law and the children, if any, of either and/or both partners; or a parent of any marital status in a one\u2011parent family with at least one child living in the same dwelling and that child or those children. All members of a particular census family live in the same dwelling.\n\nChildren may be biological or adopted children regardless of their age or marital status as long as they live in the dwelling and do not have their own married spouse, common\u2011law partner or child living in the dwelling. Grandchildren living with their grandparent(s) but with no parents present also constitute a census family.\n\nOne-parent refers to mothers or fathers, with no married spouse or common-law partner present, living in a dwelling with one or more children.\n\nMarital status refers to whether or not a person is living in a common\u2011law union as well as the legal marital status of those who are not living in a common\u2011law union. All persons aged less than 15 are considered as never married and not living common law. Possible marital statuses are: Common-law, Divorced, Married, Separated, Single, and Widowed.\n\nThis is a one-time load of Statistics Canada federal census data from 2021 applied to the Communities, Wards, and City geographical boundaries current as of 2022 (so they will likely not match the current year's boundaries). Update frequency is every 5 years. Data Steward: Business Unit Community Strategies (Demographics and Evaluation). This dataset is for general public and internal City business groups.",
+  "diciBackend": false,
+  "displayType": "table",
+  "downloadCount": 329,
+  "hideFromCatalog": false,
+  "hideFromDataJson": false,
+  "licenseId": "SEE_TERMS_OF_USE",
+  "locked": false,
+  "newBackend": true,
+  "numberOfComments": 0,
+  "oid": 40879802,
+  "provenance": "official",
+  "publicationAppendEnabled": false,
+  "publicationDate": 1727362056,
+  "publicationGroup": 19655612,
+  "publicationStage": "published",
+  "rowIdentifierColumnId": 599723278,
+  "rowsUpdatedAt": 1727362051,
+  "tableId": 19657197,
+  "totalTimesRated": 0,
+  "viewCount": 2581,
+  "viewLastModified": 1728672127,
+  "viewType": "tabular",
+  "approvals": [
+    {
+      "reviewedAt": 1728668657,
+      "reviewedAutomatically": true,
+      "state": "approved",
+      "submissionId": 6579978,
+      "submissionObject": "public_audience_request",
+      "submissionOutcome": "change_audience",
+      "submittedAt": 1728668657,
+      "targetAudience": "public",
+      "workflowId": 2143,
+      "submissionDetails": {
+        "permissionType": "READ"
+      },
+      "submissionOutcomeApplication": {
+        "endedAt": 1728668657,
+        "failureCount": 0,
+        "startedAt": 1728668657,
+        "status": "success"
+      },
+      "submitter": {
+        "id": "dwry-3bzv",
+        "displayName": "Lalji, Fareez"
+      }
+    }
+  ],
+  "clientContext": {
+    "clientContextVariables": [],
+    "inheritedVariables": {}
+  },
+  "columns": [
+    {
+      "id": 599723223,
+      "name": "COMMUNITY_CODE",
+      "dataTypeName": "text",
+      "description": "",
+      "fieldName": "community_code",
+      "position": 1,
+      "renderTypeName": "text",
+      "tableColumnId": 154935038,
+      "cachedContents": {
+        "non_null": "313",
+        "largest": "YKV",
+        "null": "0",
+        "top": [
+          {
+            "item": "SAD",
+            "count": "1"
+          },
+          {
+            "item": "WGT",
+            "count": "1"
+          },
+          {
+            "item": "EFV",
+            "count": "1"
+          },
+          {
+            "item": "WAL",
+            "count": "1"
+          },
+          {
+            "item": "MOP",
+            "count": "1"
+          },
+          {
+            "item": "OGD",
+            "count": "1"
+          },
+          {
+            "item": "CAP",
+            "count": "1"
+          },
+          {
+            "item": "12A",
+            "count": "1"
+          },
+          {
+            "item": "BNF",
+            "count": "1"
+          },
+          {
+            "item": "MAN",
+            "count": "1"
+          },
+          {
+            "item": "S23",
+            "count": "1"
+          },
+          {
+            "item": "MAF",
+            "count": "1"
+          },
+          {
+            "item": "SGH",
+            "count": "1"
+          },
+          {
+            "item": "SPH",
+            "count": "1"
+          },
+          {
+            "item": "AYB",
+            "count": "1"
+          },
+          {
+            "item": "WSP",
+            "count": "1"
+          },
+          {
+            "item": "FAL",
+            "count": "1"
+          },
+          {
+            "item": "ROX",
+            "count": "1"
+          },
+          {
+            "item": "SFH",
+            "count": "1"
+          },
+          {
+            "item": "OAK",
+            "count": "1"
+          }
+        ],
+        "smallest": "01B",
+        "count": "313",
+        "cardinality": "313"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723224,
+      "name": "COMMUNITY_NAME",
+      "dataTypeName": "text",
+      "description": "",
+      "fieldName": "community_name",
+      "position": 2,
+      "renderTypeName": "text",
+      "tableColumnId": 154935047,
+      "cachedContents": {
+        "non_null": "313",
+        "largest": "YORKVILLE",
+        "null": "0",
+        "top": [
+          {
+            "item": "BANFF TRAIL",
+            "count": "1"
+          },
+          {
+            "item": "HIGHWOOD",
+            "count": "1"
+          },
+          {
+            "item": "ROYAL OAK",
+            "count": "1"
+          },
+          {
+            "item": "BRENTWOOD",
+            "count": "1"
+          },
+          {
+            "item": "SUNALTA",
+            "count": "1"
+          },
+          {
+            "item": "WEST HILLHURST",
+            "count": "1"
+          },
+          {
+            "item": "MONTEREY PARK",
+            "count": "1"
+          },
+          {
+            "item": "MOUNT PLEASANT",
+            "count": "1"
+          },
+          {
+            "item": "AURORA BUSINESS PARK",
+            "count": "1"
+          },
+          {
+            "item": "12A",
+            "count": "1"
+          },
+          {
+            "item": "GLENDEER BUSINESS PARK",
+            "count": "1"
+          },
+          {
+            "item": "BRITANNIA",
+            "count": "1"
+          },
+          {
+            "item": "AMBLERIDGE",
+            "count": "1"
+          },
+          {
+            "item": "WESTGATE",
+            "count": "1"
+          },
+          {
+            "item": "RICARDO RANCH",
+            "count": "1"
+          },
+          {
+            "item": "BAYVIEW",
+            "count": "1"
+          },
+          {
+            "item": "STONEGATE LANDING",
+            "count": "1"
+          },
+          {
+            "item": "12J",
+            "count": "1"
+          },
+          {
+            "item": "TEMPLE",
+            "count": "1"
+          },
+          {
+            "item": "NOSE HILL PARK",
+            "count": "1"
+          }
+        ],
+        "smallest": "01B",
+        "count": "313",
+        "cardinality": "313"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723225,
+      "name": "TOTAL_PRIVATE_HOUSEHOLDS",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "total_private_households",
+      "position": 3,
+      "renderTypeName": "number",
+      "tableColumnId": 154935033,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "16985.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "145.0",
+            "count": "3"
+          },
+          {
+            "item": "1445.0",
+            "count": "2"
+          },
+          {
+            "item": "600.0",
+            "count": "2"
+          },
+          {
+            "item": "585.0",
+            "count": "2"
+          },
+          {
+            "item": "995.0",
+            "count": "2"
+          },
+          {
+            "item": "2285.0",
+            "count": "2"
+          },
+          {
+            "item": "3465.0",
+            "count": "2"
+          },
+          {
+            "item": "3090.0",
+            "count": "2"
+          },
+          {
+            "item": "795.0",
+            "count": "2"
+          },
+          {
+            "item": "1650.0",
+            "count": "2"
+          },
+          {
+            "item": "3440.0",
+            "count": "2"
+          },
+          {
+            "item": "760.0",
+            "count": "2"
+          },
+          {
+            "item": "265.0",
+            "count": "2"
+          },
+          {
+            "item": "2550.0",
+            "count": "2"
+          },
+          {
+            "item": "2345.0",
+            "count": "2"
+          },
+          {
+            "item": "350.0",
+            "count": "2"
+          },
+          {
+            "item": "2535.0",
+            "count": "2"
+          },
+          {
+            "item": "260.0",
+            "count": "2"
+          },
+          {
+            "item": "1315.0",
+            "count": "2"
+          },
+          {
+            "item": "3120.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "85.0",
+        "count": "313",
+        "cardinality": "185"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723226,
+      "name": "HOUSE_SIZE_1_PERSON",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_1_person",
+      "position": 4,
+      "renderTypeName": "number",
+      "tableColumnId": 154935056,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "10110.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "555.0",
+            "count": "4"
+          },
+          {
+            "item": "455.0",
+            "count": "4"
+          },
+          {
+            "item": "35.0",
+            "count": "4"
+          },
+          {
+            "item": "490.0",
+            "count": "4"
+          },
+          {
+            "item": "40.0",
+            "count": "4"
+          },
+          {
+            "item": "675.0",
+            "count": "3"
+          },
+          {
+            "item": "70.0",
+            "count": "3"
+          },
+          {
+            "item": "230.0",
+            "count": "3"
+          },
+          {
+            "item": "235.0",
+            "count": "3"
+          },
+          {
+            "item": "610.0",
+            "count": "3"
+          },
+          {
+            "item": "745.0",
+            "count": "3"
+          },
+          {
+            "item": "1765.0",
+            "count": "2"
+          },
+          {
+            "item": "550.0",
+            "count": "2"
+          },
+          {
+            "item": "760.0",
+            "count": "2"
+          },
+          {
+            "item": "670.0",
+            "count": "2"
+          },
+          {
+            "item": "1185.0",
+            "count": "2"
+          },
+          {
+            "item": "290.0",
+            "count": "2"
+          },
+          {
+            "item": "285.0",
+            "count": "2"
+          },
+          {
+            "item": "560.0",
+            "count": "2"
+          },
+          {
+            "item": "325.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "10.0",
+        "count": "313",
+        "cardinality": "138"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723227,
+      "name": "HOUSE_SIZE_2_PERSONS",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_2_persons",
+      "position": 5,
+      "renderTypeName": "number",
+      "tableColumnId": 154935074,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "5485.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "245.0",
+            "count": "4"
+          },
+          {
+            "item": "890.0",
+            "count": "4"
+          },
+          {
+            "item": "390.0",
+            "count": "4"
+          },
+          {
+            "item": "65.0",
+            "count": "3"
+          },
+          {
+            "item": "845.0",
+            "count": "3"
+          },
+          {
+            "item": "590.0",
+            "count": "3"
+          },
+          {
+            "item": "915.0",
+            "count": "3"
+          },
+          {
+            "item": "290.0",
+            "count": "3"
+          },
+          {
+            "item": "420.0",
+            "count": "2"
+          },
+          {
+            "item": "860.0",
+            "count": "2"
+          },
+          {
+            "item": "505.0",
+            "count": "2"
+          },
+          {
+            "item": "465.0",
+            "count": "2"
+          },
+          {
+            "item": "1205.0",
+            "count": "2"
+          },
+          {
+            "item": "1175.0",
+            "count": "2"
+          },
+          {
+            "item": "925.0",
+            "count": "2"
+          },
+          {
+            "item": "1245.0",
+            "count": "2"
+          },
+          {
+            "item": "370.0",
+            "count": "2"
+          },
+          {
+            "item": "355.0",
+            "count": "2"
+          },
+          {
+            "item": "910.0",
+            "count": "2"
+          },
+          {
+            "item": "535.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "25.0",
+        "count": "313",
+        "cardinality": "155"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723228,
+      "name": "HOUSE_SIZE_3_PERSONS",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_3_persons",
+      "position": 6,
+      "renderTypeName": "number",
+      "tableColumnId": 154935041,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "1525.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "310.0",
+            "count": "5"
+          },
+          {
+            "item": "120.0",
+            "count": "5"
+          },
+          {
+            "item": "260.0",
+            "count": "4"
+          },
+          {
+            "item": "485.0",
+            "count": "4"
+          },
+          {
+            "item": "60.0",
+            "count": "4"
+          },
+          {
+            "item": "85.0",
+            "count": "4"
+          },
+          {
+            "item": "10.0",
+            "count": "4"
+          },
+          {
+            "item": "125.0",
+            "count": "4"
+          },
+          {
+            "item": "585.0",
+            "count": "3"
+          },
+          {
+            "item": "95.0",
+            "count": "3"
+          },
+          {
+            "item": "430.0",
+            "count": "3"
+          },
+          {
+            "item": "15.0",
+            "count": "3"
+          },
+          {
+            "item": "190.0",
+            "count": "3"
+          },
+          {
+            "item": "380.0",
+            "count": "3"
+          },
+          {
+            "item": "400.0",
+            "count": "3"
+          },
+          {
+            "item": "695.0",
+            "count": "3"
+          },
+          {
+            "item": "445.0",
+            "count": "3"
+          },
+          {
+            "item": "555.0",
+            "count": "3"
+          },
+          {
+            "item": "345.0",
+            "count": "3"
+          },
+          {
+            "item": "320.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "10.0",
+        "count": "313",
+        "cardinality": "118"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723229,
+      "name": "HOUSE_SIZE_4_PERSONS",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_4_persons",
+      "position": 7,
+      "renderTypeName": "number",
+      "tableColumnId": 154935053,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "1965.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "25.0",
+            "count": "6"
+          },
+          {
+            "item": "100.0",
+            "count": "6"
+          },
+          {
+            "item": "150.0",
+            "count": "4"
+          },
+          {
+            "item": "10.0",
+            "count": "4"
+          },
+          {
+            "item": "240.0",
+            "count": "4"
+          },
+          {
+            "item": "75.0",
+            "count": "4"
+          },
+          {
+            "item": "45.0",
+            "count": "4"
+          },
+          {
+            "item": "290.0",
+            "count": "3"
+          },
+          {
+            "item": "210.0",
+            "count": "3"
+          },
+          {
+            "item": "455.0",
+            "count": "3"
+          },
+          {
+            "item": "30.0",
+            "count": "3"
+          },
+          {
+            "item": "310.0",
+            "count": "3"
+          },
+          {
+            "item": "40.0",
+            "count": "3"
+          },
+          {
+            "item": "435.0",
+            "count": "3"
+          },
+          {
+            "item": "250.0",
+            "count": "3"
+          },
+          {
+            "item": "570.0",
+            "count": "3"
+          },
+          {
+            "item": "175.0",
+            "count": "3"
+          },
+          {
+            "item": "285.0",
+            "count": "3"
+          },
+          {
+            "item": "450.0",
+            "count": "3"
+          },
+          {
+            "item": "50.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "10.0",
+        "count": "313",
+        "cardinality": "119"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723230,
+      "name": "HOUSE_SIZE_5_PLUS_PERSONS",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_5_plus_persons",
+      "position": 8,
+      "renderTypeName": "number",
+      "tableColumnId": 154935032,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "2155.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "20.0",
+            "count": "9"
+          },
+          {
+            "item": "15.0",
+            "count": "9"
+          },
+          {
+            "item": "45.0",
+            "count": "8"
+          },
+          {
+            "item": "10.0",
+            "count": "7"
+          },
+          {
+            "item": "0.0",
+            "count": "7"
+          },
+          {
+            "item": "105.0",
+            "count": "5"
+          },
+          {
+            "item": "80.0",
+            "count": "5"
+          },
+          {
+            "item": "35.0",
+            "count": "5"
+          },
+          {
+            "item": "155.0",
+            "count": "5"
+          },
+          {
+            "item": "90.0",
+            "count": "4"
+          },
+          {
+            "item": "95.0",
+            "count": "4"
+          },
+          {
+            "item": "100.0",
+            "count": "4"
+          },
+          {
+            "item": "110.0",
+            "count": "4"
+          },
+          {
+            "item": "70.0",
+            "count": "4"
+          },
+          {
+            "item": "60.0",
+            "count": "4"
+          },
+          {
+            "item": "75.0",
+            "count": "4"
+          },
+          {
+            "item": "30.0",
+            "count": "3"
+          },
+          {
+            "item": "285.0",
+            "count": "3"
+          },
+          {
+            "item": "40.0",
+            "count": "3"
+          },
+          {
+            "item": "345.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "97"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723231,
+      "name": "AVG_HOUSEHOLD_SIZE",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "avg_household_size",
+      "position": 9,
+      "renderTypeName": "number",
+      "tableColumnId": 154935030,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "4.1",
+        "null": "107",
+        "top": [
+          {
+            "item": "2.4",
+            "count": "22"
+          },
+          {
+            "item": "2.5",
+            "count": "21"
+          },
+          {
+            "item": "2.9",
+            "count": "16"
+          },
+          {
+            "item": "2.3000000000000003",
+            "count": "15"
+          },
+          {
+            "item": "2.7",
+            "count": "15"
+          },
+          {
+            "item": "2.6",
+            "count": "13"
+          },
+          {
+            "item": "2.2",
+            "count": "12"
+          },
+          {
+            "item": "3.0",
+            "count": "12"
+          },
+          {
+            "item": "2.1",
+            "count": "9"
+          },
+          {
+            "item": "2.8000000000000003",
+            "count": "9"
+          },
+          {
+            "item": "2.0",
+            "count": "8"
+          },
+          {
+            "item": "3.1",
+            "count": "8"
+          },
+          {
+            "item": "3.2",
+            "count": "7"
+          },
+          {
+            "item": "1.9000000000000001",
+            "count": "7"
+          },
+          {
+            "item": "1.7",
+            "count": "7"
+          },
+          {
+            "item": "1.8",
+            "count": "6"
+          },
+          {
+            "item": "1.6",
+            "count": "4"
+          },
+          {
+            "item": "1.5",
+            "count": "4"
+          },
+          {
+            "item": "3.3000000000000003",
+            "count": "3"
+          },
+          {
+            "item": "3.4",
+            "count": "2"
+          }
+        ],
+        "smallest": "1.4000000000000001",
+        "count": "313",
+        "cardinality": "24"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723232,
+      "name": "HOUSE_SIZE_1_PERCENT",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_1_percent",
+      "position": 10,
+      "renderTypeName": "number",
+      "tableColumnId": 154935069,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "65.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "16.0",
+            "count": "12"
+          },
+          {
+            "item": "14.0",
+            "count": "10"
+          },
+          {
+            "item": "23.0",
+            "count": "10"
+          },
+          {
+            "item": "15.0",
+            "count": "10"
+          },
+          {
+            "item": "24.0",
+            "count": "9"
+          },
+          {
+            "item": "21.0",
+            "count": "8"
+          },
+          {
+            "item": "13.0",
+            "count": "7"
+          },
+          {
+            "item": "32.0",
+            "count": "7"
+          },
+          {
+            "item": "20.0",
+            "count": "6"
+          },
+          {
+            "item": "27.0",
+            "count": "6"
+          },
+          {
+            "item": "10.0",
+            "count": "6"
+          },
+          {
+            "item": "22.0",
+            "count": "6"
+          },
+          {
+            "item": "17.0",
+            "count": "6"
+          },
+          {
+            "item": "19.0",
+            "count": "6"
+          },
+          {
+            "item": "28.0",
+            "count": "5"
+          },
+          {
+            "item": "12.0",
+            "count": "5"
+          },
+          {
+            "item": "42.0",
+            "count": "5"
+          },
+          {
+            "item": "30.0",
+            "count": "5"
+          },
+          {
+            "item": "38.0",
+            "count": "5"
+          },
+          {
+            "item": "29.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "6.0",
+        "count": "313",
+        "cardinality": "54"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723233,
+      "name": "HOUSE_SIZE_2_PERCENT",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_2_percent",
+      "position": 11,
+      "renderTypeName": "number",
+      "tableColumnId": 154935064,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "65.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "37.0",
+            "count": "17"
+          },
+          {
+            "item": "32.0",
+            "count": "17"
+          },
+          {
+            "item": "35.0",
+            "count": "17"
+          },
+          {
+            "item": "36.0",
+            "count": "14"
+          },
+          {
+            "item": "28.0",
+            "count": "12"
+          },
+          {
+            "item": "31.0",
+            "count": "12"
+          },
+          {
+            "item": "34.0",
+            "count": "12"
+          },
+          {
+            "item": "38.0",
+            "count": "11"
+          },
+          {
+            "item": "30.0",
+            "count": "10"
+          },
+          {
+            "item": "33.0",
+            "count": "8"
+          },
+          {
+            "item": "29.0",
+            "count": "7"
+          },
+          {
+            "item": "40.0",
+            "count": "7"
+          },
+          {
+            "item": "25.0",
+            "count": "6"
+          },
+          {
+            "item": "26.0",
+            "count": "6"
+          },
+          {
+            "item": "41.0",
+            "count": "5"
+          },
+          {
+            "item": "27.0",
+            "count": "5"
+          },
+          {
+            "item": "39.0",
+            "count": "5"
+          },
+          {
+            "item": "43.0",
+            "count": "4"
+          },
+          {
+            "item": "44.0",
+            "count": "3"
+          },
+          {
+            "item": "46.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "15.0",
+        "count": "313",
+        "cardinality": "36"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723234,
+      "name": "HOUSE_SIZE_3_PERCENT",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_3_percent",
+      "position": 12,
+      "renderTypeName": "number",
+      "tableColumnId": 154935018,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "34.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "19.0",
+            "count": "28"
+          },
+          {
+            "item": "17.0",
+            "count": "19"
+          },
+          {
+            "item": "18.0",
+            "count": "18"
+          },
+          {
+            "item": "16.0",
+            "count": "18"
+          },
+          {
+            "item": "15.0",
+            "count": "17"
+          },
+          {
+            "item": "14.0",
+            "count": "16"
+          },
+          {
+            "item": "10.0",
+            "count": "13"
+          },
+          {
+            "item": "13.0",
+            "count": "13"
+          },
+          {
+            "item": "20.0",
+            "count": "12"
+          },
+          {
+            "item": "21.0",
+            "count": "8"
+          },
+          {
+            "item": "12.0",
+            "count": "8"
+          },
+          {
+            "item": "9.0",
+            "count": "5"
+          },
+          {
+            "item": "6.0",
+            "count": "4"
+          },
+          {
+            "item": "8.0",
+            "count": "4"
+          },
+          {
+            "item": "7.0",
+            "count": "4"
+          },
+          {
+            "item": "11.0",
+            "count": "4"
+          },
+          {
+            "item": "5.0",
+            "count": "3"
+          },
+          {
+            "item": "25.0",
+            "count": "3"
+          },
+          {
+            "item": "3.0",
+            "count": "2"
+          },
+          {
+            "item": "22.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "3.0",
+        "count": "313",
+        "cardinality": "24"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723235,
+      "name": "HOUSE_SIZE_4_PERCENT",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_4_percent",
+      "position": 13,
+      "renderTypeName": "number",
+      "tableColumnId": 154935054,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "30.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "18.0",
+            "count": "16"
+          },
+          {
+            "item": "15.0",
+            "count": "15"
+          },
+          {
+            "item": "14.0",
+            "count": "15"
+          },
+          {
+            "item": "17.0",
+            "count": "14"
+          },
+          {
+            "item": "10.0",
+            "count": "13"
+          },
+          {
+            "item": "13.0",
+            "count": "13"
+          },
+          {
+            "item": "16.0",
+            "count": "11"
+          },
+          {
+            "item": "24.0",
+            "count": "10"
+          },
+          {
+            "item": "7.0",
+            "count": "9"
+          },
+          {
+            "item": "22.0",
+            "count": "9"
+          },
+          {
+            "item": "4.0",
+            "count": "9"
+          },
+          {
+            "item": "12.0",
+            "count": "7"
+          },
+          {
+            "item": "9.0",
+            "count": "7"
+          },
+          {
+            "item": "11.0",
+            "count": "7"
+          },
+          {
+            "item": "23.0",
+            "count": "6"
+          },
+          {
+            "item": "20.0",
+            "count": "5"
+          },
+          {
+            "item": "3.0",
+            "count": "5"
+          },
+          {
+            "item": "2.0",
+            "count": "5"
+          },
+          {
+            "item": "29.0",
+            "count": "4"
+          },
+          {
+            "item": "27.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "2.0",
+        "count": "313",
+        "cardinality": "29"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723236,
+      "name": "HOUSE_SIZE_5_PLUS_PERCENT",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "house_size_5_plus_percent",
+      "position": 14,
+      "renderTypeName": "number",
+      "tableColumnId": 154935040,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "36.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "6.0",
+            "count": "19"
+          },
+          {
+            "item": "8.0",
+            "count": "18"
+          },
+          {
+            "item": "4.0",
+            "count": "17"
+          },
+          {
+            "item": "7.0",
+            "count": "16"
+          },
+          {
+            "item": "10.0",
+            "count": "15"
+          },
+          {
+            "item": "12.0",
+            "count": "15"
+          },
+          {
+            "item": "9.0",
+            "count": "12"
+          },
+          {
+            "item": "5.0",
+            "count": "11"
+          },
+          {
+            "item": "1.0",
+            "count": "10"
+          },
+          {
+            "item": "3.0",
+            "count": "10"
+          },
+          {
+            "item": "2.0",
+            "count": "8"
+          },
+          {
+            "item": "0.0",
+            "count": "7"
+          },
+          {
+            "item": "14.0",
+            "count": "7"
+          },
+          {
+            "item": "13.0",
+            "count": "5"
+          },
+          {
+            "item": "11.0",
+            "count": "5"
+          },
+          {
+            "item": "17.0",
+            "count": "5"
+          },
+          {
+            "item": "16.0",
+            "count": "4"
+          },
+          {
+            "item": "15.0",
+            "count": "4"
+          },
+          {
+            "item": "21.0",
+            "count": "3"
+          },
+          {
+            "item": "29.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "29"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723237,
+      "name": "TOTAL_CENSUS_FAMILIES",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "total_census_families",
+      "position": 15,
+      "renderTypeName": "number",
+      "tableColumnId": 154935025,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "7020.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "575.0",
+            "count": "3"
+          },
+          {
+            "item": "1700.0",
+            "count": "3"
+          },
+          {
+            "item": "480.0",
+            "count": "3"
+          },
+          {
+            "item": "1775.0",
+            "count": "3"
+          },
+          {
+            "item": "380.0",
+            "count": "3"
+          },
+          {
+            "item": "1070.0",
+            "count": "2"
+          },
+          {
+            "item": "2350.0",
+            "count": "2"
+          },
+          {
+            "item": "2215.0",
+            "count": "2"
+          },
+          {
+            "item": "205.0",
+            "count": "2"
+          },
+          {
+            "item": "675.0",
+            "count": "2"
+          },
+          {
+            "item": "650.0",
+            "count": "2"
+          },
+          {
+            "item": "1015.0",
+            "count": "2"
+          },
+          {
+            "item": "940.0",
+            "count": "2"
+          },
+          {
+            "item": "195.0",
+            "count": "2"
+          },
+          {
+            "item": "785.0",
+            "count": "2"
+          },
+          {
+            "item": "335.0",
+            "count": "2"
+          },
+          {
+            "item": "135.0",
+            "count": "2"
+          },
+          {
+            "item": "1780.0",
+            "count": "2"
+          },
+          {
+            "item": "715.0",
+            "count": "2"
+          },
+          {
+            "item": "545.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "55.0",
+        "count": "313",
+        "cardinality": "178"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723238,
+      "name": "COUPLES",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "couples",
+      "position": 16,
+      "renderTypeName": "number",
+      "tableColumnId": 154935072,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "6145.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "510.0",
+            "count": "3"
+          },
+          {
+            "item": "395.0",
+            "count": "3"
+          },
+          {
+            "item": "1510.0",
+            "count": "3"
+          },
+          {
+            "item": "850.0",
+            "count": "3"
+          },
+          {
+            "item": "225.0",
+            "count": "2"
+          },
+          {
+            "item": "1540.0",
+            "count": "2"
+          },
+          {
+            "item": "195.0",
+            "count": "2"
+          },
+          {
+            "item": "725.0",
+            "count": "2"
+          },
+          {
+            "item": "895.0",
+            "count": "2"
+          },
+          {
+            "item": "1250.0",
+            "count": "2"
+          },
+          {
+            "item": "670.0",
+            "count": "2"
+          },
+          {
+            "item": "1375.0",
+            "count": "2"
+          },
+          {
+            "item": "1315.0",
+            "count": "2"
+          },
+          {
+            "item": "490.0",
+            "count": "2"
+          },
+          {
+            "item": "120.0",
+            "count": "2"
+          },
+          {
+            "item": "210.0",
+            "count": "2"
+          },
+          {
+            "item": "2870.0",
+            "count": "2"
+          },
+          {
+            "item": "665.0",
+            "count": "2"
+          },
+          {
+            "item": "190.0",
+            "count": "2"
+          },
+          {
+            "item": "1355.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "30.0",
+        "count": "313",
+        "cardinality": "182"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723239,
+      "name": "MARRIED_COUPLES",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "married_couples",
+      "position": 17,
+      "renderTypeName": "number",
+      "tableColumnId": 154935057,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "5575.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "1535.0",
+            "count": "3"
+          },
+          {
+            "item": "330.0",
+            "count": "3"
+          },
+          {
+            "item": "585.0",
+            "count": "3"
+          },
+          {
+            "item": "160.0",
+            "count": "3"
+          },
+          {
+            "item": "670.0",
+            "count": "3"
+          },
+          {
+            "item": "885.0",
+            "count": "2"
+          },
+          {
+            "item": "655.0",
+            "count": "2"
+          },
+          {
+            "item": "80.0",
+            "count": "2"
+          },
+          {
+            "item": "1645.0",
+            "count": "2"
+          },
+          {
+            "item": "650.0",
+            "count": "2"
+          },
+          {
+            "item": "2120.0",
+            "count": "2"
+          },
+          {
+            "item": "1150.0",
+            "count": "2"
+          },
+          {
+            "item": "630.0",
+            "count": "2"
+          },
+          {
+            "item": "920.0",
+            "count": "2"
+          },
+          {
+            "item": "320.0",
+            "count": "2"
+          },
+          {
+            "item": "2635.0",
+            "count": "2"
+          },
+          {
+            "item": "590.0",
+            "count": "2"
+          },
+          {
+            "item": "525.0",
+            "count": "2"
+          },
+          {
+            "item": "195.0",
+            "count": "2"
+          },
+          {
+            "item": "465.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "10.0",
+        "count": "313",
+        "cardinality": "169"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723240,
+      "name": "MARRIED_WITH_CHILDREN",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "married_with_children",
+      "position": 18,
+      "renderTypeName": "number",
+      "tableColumnId": 154935048,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "4045.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "80.0",
+            "count": "5"
+          },
+          {
+            "item": "185.0",
+            "count": "3"
+          },
+          {
+            "item": "70.0",
+            "count": "3"
+          },
+          {
+            "item": "60.0",
+            "count": "3"
+          },
+          {
+            "item": "395.0",
+            "count": "3"
+          },
+          {
+            "item": "100.0",
+            "count": "3"
+          },
+          {
+            "item": "1075.0",
+            "count": "2"
+          },
+          {
+            "item": "655.0",
+            "count": "2"
+          },
+          {
+            "item": "165.0",
+            "count": "2"
+          },
+          {
+            "item": "300.0",
+            "count": "2"
+          },
+          {
+            "item": "455.0",
+            "count": "2"
+          },
+          {
+            "item": "985.0",
+            "count": "2"
+          },
+          {
+            "item": "140.0",
+            "count": "2"
+          },
+          {
+            "item": "55.0",
+            "count": "2"
+          },
+          {
+            "item": "350.0",
+            "count": "2"
+          },
+          {
+            "item": "160.0",
+            "count": "2"
+          },
+          {
+            "item": "495.0",
+            "count": "2"
+          },
+          {
+            "item": "440.0",
+            "count": "2"
+          },
+          {
+            "item": "425.0",
+            "count": "2"
+          },
+          {
+            "item": "220.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "161"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723241,
+      "name": "MARRIED_WOUT_CHILDREN",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "married_wout_children",
+      "position": 19,
+      "renderTypeName": "number",
+      "tableColumnId": 154935020,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "1720.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "70.0",
+            "count": "4"
+          },
+          {
+            "item": "405.0",
+            "count": "4"
+          },
+          {
+            "item": "115.0",
+            "count": "4"
+          },
+          {
+            "item": "865.0",
+            "count": "4"
+          },
+          {
+            "item": "370.0",
+            "count": "3"
+          },
+          {
+            "item": "240.0",
+            "count": "3"
+          },
+          {
+            "item": "665.0",
+            "count": "3"
+          },
+          {
+            "item": "170.0",
+            "count": "3"
+          },
+          {
+            "item": "710.0",
+            "count": "3"
+          },
+          {
+            "item": "470.0",
+            "count": "3"
+          },
+          {
+            "item": "55.0",
+            "count": "3"
+          },
+          {
+            "item": "330.0",
+            "count": "3"
+          },
+          {
+            "item": "95.0",
+            "count": "3"
+          },
+          {
+            "item": "155.0",
+            "count": "3"
+          },
+          {
+            "item": "1030.0",
+            "count": "3"
+          },
+          {
+            "item": "290.0",
+            "count": "3"
+          },
+          {
+            "item": "500.0",
+            "count": "3"
+          },
+          {
+            "item": "730.0",
+            "count": "3"
+          },
+          {
+            "item": "75.0",
+            "count": "2"
+          },
+          {
+            "item": "85.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "134"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723242,
+      "name": "COMMONLAW",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "commonlaw",
+      "position": 20,
+      "renderTypeName": "number",
+      "tableColumnId": 154935051,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "2180.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "110.0",
+            "count": "6"
+          },
+          {
+            "item": "370.0",
+            "count": "6"
+          },
+          {
+            "item": "285.0",
+            "count": "5"
+          },
+          {
+            "item": "80.0",
+            "count": "5"
+          },
+          {
+            "item": "10.0",
+            "count": "5"
+          },
+          {
+            "item": "70.0",
+            "count": "5"
+          },
+          {
+            "item": "265.0",
+            "count": "5"
+          },
+          {
+            "item": "165.0",
+            "count": "5"
+          },
+          {
+            "item": "235.0",
+            "count": "4"
+          },
+          {
+            "item": "120.0",
+            "count": "4"
+          },
+          {
+            "item": "290.0",
+            "count": "4"
+          },
+          {
+            "item": "185.0",
+            "count": "4"
+          },
+          {
+            "item": "45.0",
+            "count": "4"
+          },
+          {
+            "item": "15.0",
+            "count": "4"
+          },
+          {
+            "item": "25.0",
+            "count": "4"
+          },
+          {
+            "item": "225.0",
+            "count": "3"
+          },
+          {
+            "item": "135.0",
+            "count": "3"
+          },
+          {
+            "item": "150.0",
+            "count": "3"
+          },
+          {
+            "item": "270.0",
+            "count": "3"
+          },
+          {
+            "item": "170.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "98"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723243,
+      "name": "COMMONLAW_WITH_CHILDREN",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "commonlaw_with_children",
+      "position": 21,
+      "renderTypeName": "number",
+      "tableColumnId": 154935028,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "315.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "18"
+          },
+          {
+            "item": "40.0",
+            "count": "13"
+          },
+          {
+            "item": "70.0",
+            "count": "13"
+          },
+          {
+            "item": "10.0",
+            "count": "12"
+          },
+          {
+            "item": "20.0",
+            "count": "11"
+          },
+          {
+            "item": "15.0",
+            "count": "11"
+          },
+          {
+            "item": "85.0",
+            "count": "10"
+          },
+          {
+            "item": "45.0",
+            "count": "9"
+          },
+          {
+            "item": "35.0",
+            "count": "9"
+          },
+          {
+            "item": "25.0",
+            "count": "8"
+          },
+          {
+            "item": "95.0",
+            "count": "6"
+          },
+          {
+            "item": "80.0",
+            "count": "6"
+          },
+          {
+            "item": "50.0",
+            "count": "5"
+          },
+          {
+            "item": "120.0",
+            "count": "5"
+          },
+          {
+            "item": "110.0",
+            "count": "5"
+          },
+          {
+            "item": "130.0",
+            "count": "5"
+          },
+          {
+            "item": "55.0",
+            "count": "5"
+          },
+          {
+            "item": "90.0",
+            "count": "4"
+          },
+          {
+            "item": "65.0",
+            "count": "4"
+          },
+          {
+            "item": "100.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "48"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723244,
+      "name": "COMMONLAW_WOUT_CHILDREN",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "commonlaw_wout_children",
+      "position": 22,
+      "renderTypeName": "number",
+      "tableColumnId": 154935039,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "2065.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "155.0",
+            "count": "9"
+          },
+          {
+            "item": "15.0",
+            "count": "8"
+          },
+          {
+            "item": "90.0",
+            "count": "8"
+          },
+          {
+            "item": "115.0",
+            "count": "7"
+          },
+          {
+            "item": "100.0",
+            "count": "7"
+          },
+          {
+            "item": "130.0",
+            "count": "6"
+          },
+          {
+            "item": "35.0",
+            "count": "6"
+          },
+          {
+            "item": "50.0",
+            "count": "5"
+          },
+          {
+            "item": "80.0",
+            "count": "5"
+          },
+          {
+            "item": "340.0",
+            "count": "5"
+          },
+          {
+            "item": "215.0",
+            "count": "5"
+          },
+          {
+            "item": "70.0",
+            "count": "5"
+          },
+          {
+            "item": "25.0",
+            "count": "5"
+          },
+          {
+            "item": "125.0",
+            "count": "5"
+          },
+          {
+            "item": "0.0",
+            "count": "5"
+          },
+          {
+            "item": "65.0",
+            "count": "4"
+          },
+          {
+            "item": "95.0",
+            "count": "4"
+          },
+          {
+            "item": "105.0",
+            "count": "4"
+          },
+          {
+            "item": "160.0",
+            "count": "4"
+          },
+          {
+            "item": "40.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "72"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723245,
+      "name": "COUPLES_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "couples_per",
+      "position": 23,
+      "renderTypeName": "number",
+      "tableColumnId": 154935068,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "100.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "87.0",
+            "count": "21"
+          },
+          {
+            "item": "88.0",
+            "count": "18"
+          },
+          {
+            "item": "89.0",
+            "count": "18"
+          },
+          {
+            "item": "90.0",
+            "count": "17"
+          },
+          {
+            "item": "85.0",
+            "count": "17"
+          },
+          {
+            "item": "86.0",
+            "count": "11"
+          },
+          {
+            "item": "84.0",
+            "count": "11"
+          },
+          {
+            "item": "92.0",
+            "count": "10"
+          },
+          {
+            "item": "83.0",
+            "count": "10"
+          },
+          {
+            "item": "93.0",
+            "count": "7"
+          },
+          {
+            "item": "79.0",
+            "count": "7"
+          },
+          {
+            "item": "77.0",
+            "count": "5"
+          },
+          {
+            "item": "78.0",
+            "count": "5"
+          },
+          {
+            "item": "91.0",
+            "count": "4"
+          },
+          {
+            "item": "82.0",
+            "count": "4"
+          },
+          {
+            "item": "80.0",
+            "count": "4"
+          },
+          {
+            "item": "81.0",
+            "count": "4"
+          },
+          {
+            "item": "75.0",
+            "count": "4"
+          },
+          {
+            "item": "76.0",
+            "count": "4"
+          },
+          {
+            "item": "95.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "43.0",
+        "count": "313",
+        "cardinality": "31"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723274,
+      "name": "MARRIED_COUPLES_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "married_couples_per",
+      "position": 24,
+      "renderTypeName": "number",
+      "tableColumnId": 154935061,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "93.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "81.0",
+            "count": "11"
+          },
+          {
+            "item": "76.0",
+            "count": "10"
+          },
+          {
+            "item": "73.0",
+            "count": "10"
+          },
+          {
+            "item": "56.0",
+            "count": "9"
+          },
+          {
+            "item": "71.0",
+            "count": "8"
+          },
+          {
+            "item": "80.0",
+            "count": "8"
+          },
+          {
+            "item": "79.0",
+            "count": "7"
+          },
+          {
+            "item": "53.0",
+            "count": "7"
+          },
+          {
+            "item": "83.0",
+            "count": "6"
+          },
+          {
+            "item": "78.0",
+            "count": "6"
+          },
+          {
+            "item": "84.0",
+            "count": "6"
+          },
+          {
+            "item": "70.0",
+            "count": "6"
+          },
+          {
+            "item": "60.0",
+            "count": "6"
+          },
+          {
+            "item": "74.0",
+            "count": "6"
+          },
+          {
+            "item": "72.0",
+            "count": "6"
+          },
+          {
+            "item": "66.0",
+            "count": "6"
+          },
+          {
+            "item": "62.0",
+            "count": "5"
+          },
+          {
+            "item": "68.0",
+            "count": "5"
+          },
+          {
+            "item": "59.0",
+            "count": "5"
+          },
+          {
+            "item": "69.0",
+            "count": "5"
+          }
+        ],
+        "smallest": "18.0",
+        "count": "313",
+        "cardinality": "49"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723246,
+      "name": "MARRIED_WITH_CHILDREN_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "married_with_children_per",
+      "position": 25,
+      "renderTypeName": "number",
+      "tableColumnId": 154935062,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "65.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "29.0",
+            "count": "10"
+          },
+          {
+            "item": "39.0",
+            "count": "9"
+          },
+          {
+            "item": "34.0",
+            "count": "8"
+          },
+          {
+            "item": "44.0",
+            "count": "7"
+          },
+          {
+            "item": "38.0",
+            "count": "7"
+          },
+          {
+            "item": "52.0",
+            "count": "7"
+          },
+          {
+            "item": "43.0",
+            "count": "7"
+          },
+          {
+            "item": "40.0",
+            "count": "7"
+          },
+          {
+            "item": "32.0",
+            "count": "7"
+          },
+          {
+            "item": "46.0",
+            "count": "7"
+          },
+          {
+            "item": "37.0",
+            "count": "6"
+          },
+          {
+            "item": "35.0",
+            "count": "6"
+          },
+          {
+            "item": "31.0",
+            "count": "6"
+          },
+          {
+            "item": "33.0",
+            "count": "6"
+          },
+          {
+            "item": "41.0",
+            "count": "5"
+          },
+          {
+            "item": "45.0",
+            "count": "5"
+          },
+          {
+            "item": "21.0",
+            "count": "5"
+          },
+          {
+            "item": "47.0",
+            "count": "5"
+          },
+          {
+            "item": "51.0",
+            "count": "5"
+          },
+          {
+            "item": "36.0",
+            "count": "5"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "54"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723247,
+      "name": "MARRIED_WOUT_CHILDREN_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "married_wout_children_per",
+      "position": 26,
+      "renderTypeName": "number",
+      "tableColumnId": 154935045,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "78.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "27.0",
+            "count": "18"
+          },
+          {
+            "item": "22.0",
+            "count": "15"
+          },
+          {
+            "item": "25.0",
+            "count": "12"
+          },
+          {
+            "item": "26.0",
+            "count": "11"
+          },
+          {
+            "item": "34.0",
+            "count": "9"
+          },
+          {
+            "item": "38.0",
+            "count": "9"
+          },
+          {
+            "item": "30.0",
+            "count": "9"
+          },
+          {
+            "item": "29.0",
+            "count": "8"
+          },
+          {
+            "item": "37.0",
+            "count": "8"
+          },
+          {
+            "item": "31.0",
+            "count": "8"
+          },
+          {
+            "item": "23.0",
+            "count": "8"
+          },
+          {
+            "item": "24.0",
+            "count": "8"
+          },
+          {
+            "item": "32.0",
+            "count": "8"
+          },
+          {
+            "item": "28.0",
+            "count": "7"
+          },
+          {
+            "item": "41.0",
+            "count": "7"
+          },
+          {
+            "item": "36.0",
+            "count": "6"
+          },
+          {
+            "item": "33.0",
+            "count": "6"
+          },
+          {
+            "item": "21.0",
+            "count": "5"
+          },
+          {
+            "item": "20.0",
+            "count": "5"
+          },
+          {
+            "item": "19.0",
+            "count": "5"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "38"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723248,
+      "name": "COMMONLAW_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "commonlaw_per",
+      "position": 27,
+      "renderTypeName": "number",
+      "tableColumnId": 154935022,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "41.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "8.0",
+            "count": "20"
+          },
+          {
+            "item": "13.0",
+            "count": "15"
+          },
+          {
+            "item": "10.0",
+            "count": "13"
+          },
+          {
+            "item": "12.0",
+            "count": "12"
+          },
+          {
+            "item": "7.0",
+            "count": "12"
+          },
+          {
+            "item": "15.0",
+            "count": "12"
+          },
+          {
+            "item": "11.0",
+            "count": "10"
+          },
+          {
+            "item": "19.0",
+            "count": "10"
+          },
+          {
+            "item": "14.0",
+            "count": "10"
+          },
+          {
+            "item": "16.0",
+            "count": "10"
+          },
+          {
+            "item": "25.0",
+            "count": "9"
+          },
+          {
+            "item": "9.0",
+            "count": "8"
+          },
+          {
+            "item": "24.0",
+            "count": "6"
+          },
+          {
+            "item": "6.0",
+            "count": "5"
+          },
+          {
+            "item": "17.0",
+            "count": "5"
+          },
+          {
+            "item": "18.0",
+            "count": "5"
+          },
+          {
+            "item": "22.0",
+            "count": "4"
+          },
+          {
+            "item": "23.0",
+            "count": "4"
+          },
+          {
+            "item": "21.0",
+            "count": "4"
+          },
+          {
+            "item": "39.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "37"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723249,
+      "name": "COMMONLAW_WITH_CHILDREN_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "commonlaw_with_children_per",
+      "position": 28,
+      "renderTypeName": "number",
+      "tableColumnId": 154935050,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "15.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "4.0",
+            "count": "38"
+          },
+          {
+            "item": "3.0",
+            "count": "36"
+          },
+          {
+            "item": "5.0",
+            "count": "36"
+          },
+          {
+            "item": "2.0",
+            "count": "24"
+          },
+          {
+            "item": "6.0",
+            "count": "24"
+          },
+          {
+            "item": "0.0",
+            "count": "18"
+          },
+          {
+            "item": "7.0",
+            "count": "12"
+          },
+          {
+            "item": "8.0",
+            "count": "7"
+          },
+          {
+            "item": "1.0",
+            "count": "4"
+          },
+          {
+            "item": "9.0",
+            "count": "3"
+          },
+          {
+            "item": "11.0",
+            "count": "1"
+          },
+          {
+            "item": "15.0",
+            "count": "1"
+          },
+          {
+            "item": "12.0",
+            "count": "1"
+          },
+          {
+            "item": "10.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "14"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723250,
+      "name": "COMMONLAW_WOUT_CHILDREN_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "commonlaw_wout_children_per",
+      "position": 29,
+      "renderTypeName": "number",
+      "tableColumnId": 154935043,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "39.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "5.0",
+            "count": "19"
+          },
+          {
+            "item": "8.0",
+            "count": "18"
+          },
+          {
+            "item": "10.0",
+            "count": "17"
+          },
+          {
+            "item": "6.0",
+            "count": "17"
+          },
+          {
+            "item": "7.0",
+            "count": "14"
+          },
+          {
+            "item": "4.0",
+            "count": "13"
+          },
+          {
+            "item": "11.0",
+            "count": "11"
+          },
+          {
+            "item": "9.0",
+            "count": "11"
+          },
+          {
+            "item": "13.0",
+            "count": "8"
+          },
+          {
+            "item": "3.0",
+            "count": "7"
+          },
+          {
+            "item": "17.0",
+            "count": "7"
+          },
+          {
+            "item": "23.0",
+            "count": "6"
+          },
+          {
+            "item": "15.0",
+            "count": "5"
+          },
+          {
+            "item": "22.0",
+            "count": "5"
+          },
+          {
+            "item": "14.0",
+            "count": "5"
+          },
+          {
+            "item": "0.0",
+            "count": "5"
+          },
+          {
+            "item": "12.0",
+            "count": "5"
+          },
+          {
+            "item": "36.0",
+            "count": "5"
+          },
+          {
+            "item": "21.0",
+            "count": "4"
+          },
+          {
+            "item": "18.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "31"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723251,
+      "name": "ONE_PARENT_FAMILIES",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "one_parent_families",
+      "position": 30,
+      "renderTypeName": "number",
+      "tableColumnId": 154935042,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "950.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "85.0",
+            "count": "6"
+          },
+          {
+            "item": "55.0",
+            "count": "6"
+          },
+          {
+            "item": "0.0",
+            "count": "6"
+          },
+          {
+            "item": "65.0",
+            "count": "5"
+          },
+          {
+            "item": "70.0",
+            "count": "5"
+          },
+          {
+            "item": "165.0",
+            "count": "5"
+          },
+          {
+            "item": "285.0",
+            "count": "4"
+          },
+          {
+            "item": "260.0",
+            "count": "4"
+          },
+          {
+            "item": "155.0",
+            "count": "4"
+          },
+          {
+            "item": "10.0",
+            "count": "4"
+          },
+          {
+            "item": "30.0",
+            "count": "4"
+          },
+          {
+            "item": "170.0",
+            "count": "4"
+          },
+          {
+            "item": "20.0",
+            "count": "4"
+          },
+          {
+            "item": "235.0",
+            "count": "3"
+          },
+          {
+            "item": "15.0",
+            "count": "3"
+          },
+          {
+            "item": "560.0",
+            "count": "3"
+          },
+          {
+            "item": "40.0",
+            "count": "3"
+          },
+          {
+            "item": "310.0",
+            "count": "3"
+          },
+          {
+            "item": "45.0",
+            "count": "3"
+          },
+          {
+            "item": "345.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "99"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723252,
+      "name": "ONE_PARENT_WOMEN",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "one_parent_women",
+      "position": 31,
+      "renderTypeName": "number",
+      "tableColumnId": 154935066,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "760.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "9"
+          },
+          {
+            "item": "55.0",
+            "count": "7"
+          },
+          {
+            "item": "120.0",
+            "count": "7"
+          },
+          {
+            "item": "35.0",
+            "count": "6"
+          },
+          {
+            "item": "10.0",
+            "count": "6"
+          },
+          {
+            "item": "290.0",
+            "count": "5"
+          },
+          {
+            "item": "20.0",
+            "count": "5"
+          },
+          {
+            "item": "65.0",
+            "count": "5"
+          },
+          {
+            "item": "40.0",
+            "count": "5"
+          },
+          {
+            "item": "160.0",
+            "count": "4"
+          },
+          {
+            "item": "185.0",
+            "count": "4"
+          },
+          {
+            "item": "30.0",
+            "count": "4"
+          },
+          {
+            "item": "130.0",
+            "count": "4"
+          },
+          {
+            "item": "265.0",
+            "count": "4"
+          },
+          {
+            "item": "90.0",
+            "count": "4"
+          },
+          {
+            "item": "45.0",
+            "count": "4"
+          },
+          {
+            "item": "75.0",
+            "count": "3"
+          },
+          {
+            "item": "190.0",
+            "count": "3"
+          },
+          {
+            "item": "230.0",
+            "count": "3"
+          },
+          {
+            "item": "460.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "88"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723253,
+      "name": "ONE_PARENT_MEN",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "one_parent_men",
+      "position": 32,
+      "renderTypeName": "number",
+      "tableColumnId": 154935046,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "220.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "21"
+          },
+          {
+            "item": "10.0",
+            "count": "18"
+          },
+          {
+            "item": "45.0",
+            "count": "13"
+          },
+          {
+            "item": "50.0",
+            "count": "13"
+          },
+          {
+            "item": "15.0",
+            "count": "12"
+          },
+          {
+            "item": "25.0",
+            "count": "12"
+          },
+          {
+            "item": "20.0",
+            "count": "11"
+          },
+          {
+            "item": "30.0",
+            "count": "11"
+          },
+          {
+            "item": "35.0",
+            "count": "9"
+          },
+          {
+            "item": "80.0",
+            "count": "8"
+          },
+          {
+            "item": "40.0",
+            "count": "7"
+          },
+          {
+            "item": "60.0",
+            "count": "7"
+          },
+          {
+            "item": "55.0",
+            "count": "6"
+          },
+          {
+            "item": "115.0",
+            "count": "6"
+          },
+          {
+            "item": "65.0",
+            "count": "6"
+          },
+          {
+            "item": "130.0",
+            "count": "5"
+          },
+          {
+            "item": "125.0",
+            "count": "5"
+          },
+          {
+            "item": "105.0",
+            "count": "5"
+          },
+          {
+            "item": "95.0",
+            "count": "4"
+          },
+          {
+            "item": "135.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "34"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723254,
+      "name": "ONE_PARENT_FAMILIES_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "one_parent_families_per",
+      "position": 33,
+      "renderTypeName": "number",
+      "tableColumnId": 154935052,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "57.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "13.0",
+            "count": "21"
+          },
+          {
+            "item": "15.0",
+            "count": "19"
+          },
+          {
+            "item": "11.0",
+            "count": "17"
+          },
+          {
+            "item": "10.0",
+            "count": "16"
+          },
+          {
+            "item": "12.0",
+            "count": "15"
+          },
+          {
+            "item": "16.0",
+            "count": "12"
+          },
+          {
+            "item": "14.0",
+            "count": "11"
+          },
+          {
+            "item": "8.0",
+            "count": "8"
+          },
+          {
+            "item": "9.0",
+            "count": "8"
+          },
+          {
+            "item": "17.0",
+            "count": "8"
+          },
+          {
+            "item": "21.0",
+            "count": "7"
+          },
+          {
+            "item": "7.0",
+            "count": "6"
+          },
+          {
+            "item": "22.0",
+            "count": "6"
+          },
+          {
+            "item": "0.0",
+            "count": "6"
+          },
+          {
+            "item": "18.0",
+            "count": "6"
+          },
+          {
+            "item": "23.0",
+            "count": "5"
+          },
+          {
+            "item": "5.0",
+            "count": "5"
+          },
+          {
+            "item": "29.0",
+            "count": "4"
+          },
+          {
+            "item": "25.0",
+            "count": "4"
+          },
+          {
+            "item": "20.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "30"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723255,
+      "name": "ONE_PARENT_WOMEN_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "one_parent_women_per",
+      "position": 34,
+      "renderTypeName": "number",
+      "tableColumnId": 154935031,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "100.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "79.0",
+            "count": "19"
+          },
+          {
+            "item": "80.0",
+            "count": "15"
+          },
+          {
+            "item": "77.0",
+            "count": "15"
+          },
+          {
+            "item": "84.0",
+            "count": "12"
+          },
+          {
+            "item": "75.0",
+            "count": "11"
+          },
+          {
+            "item": "71.0",
+            "count": "9"
+          },
+          {
+            "item": "100.0",
+            "count": "9"
+          },
+          {
+            "item": "0.0",
+            "count": "9"
+          },
+          {
+            "item": "86.0",
+            "count": "8"
+          },
+          {
+            "item": "82.0",
+            "count": "8"
+          },
+          {
+            "item": "83.0",
+            "count": "8"
+          },
+          {
+            "item": "67.0",
+            "count": "7"
+          },
+          {
+            "item": "85.0",
+            "count": "7"
+          },
+          {
+            "item": "73.0",
+            "count": "7"
+          },
+          {
+            "item": "81.0",
+            "count": "6"
+          },
+          {
+            "item": "70.0",
+            "count": "6"
+          },
+          {
+            "item": "87.0",
+            "count": "5"
+          },
+          {
+            "item": "72.0",
+            "count": "5"
+          },
+          {
+            "item": "69.0",
+            "count": "5"
+          },
+          {
+            "item": "78.0",
+            "count": "5"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "35"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723256,
+      "name": "ONE_PARENT_MEN_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "one_parent_men_per",
+      "position": 35,
+      "renderTypeName": "number",
+      "tableColumnId": 154935035,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "75.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "21"
+          },
+          {
+            "item": "21.0",
+            "count": "20"
+          },
+          {
+            "item": "23.0",
+            "count": "14"
+          },
+          {
+            "item": "22.0",
+            "count": "12"
+          },
+          {
+            "item": "20.0",
+            "count": "11"
+          },
+          {
+            "item": "29.0",
+            "count": "11"
+          },
+          {
+            "item": "16.0",
+            "count": "10"
+          },
+          {
+            "item": "17.0",
+            "count": "10"
+          },
+          {
+            "item": "18.0",
+            "count": "9"
+          },
+          {
+            "item": "15.0",
+            "count": "8"
+          },
+          {
+            "item": "25.0",
+            "count": "8"
+          },
+          {
+            "item": "30.0",
+            "count": "7"
+          },
+          {
+            "item": "14.0",
+            "count": "6"
+          },
+          {
+            "item": "27.0",
+            "count": "6"
+          },
+          {
+            "item": "31.0",
+            "count": "5"
+          },
+          {
+            "item": "19.0",
+            "count": "5"
+          },
+          {
+            "item": "13.0",
+            "count": "5"
+          },
+          {
+            "item": "38.0",
+            "count": "4"
+          },
+          {
+            "item": "28.0",
+            "count": "4"
+          },
+          {
+            "item": "33.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "36"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723258,
+      "name": "MSTATUS_TOTAL_OVER_15",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_total_over_15",
+      "position": 37,
+      "renderTypeName": "number",
+      "tableColumnId": 154935063,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "24445.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "1790.0",
+            "count": "3"
+          },
+          {
+            "item": "13475.0",
+            "count": "2"
+          },
+          {
+            "item": "8385.0",
+            "count": "2"
+          },
+          {
+            "item": "3005.0",
+            "count": "2"
+          },
+          {
+            "item": "2565.0",
+            "count": "2"
+          },
+          {
+            "item": "2975.0",
+            "count": "2"
+          },
+          {
+            "item": "1500.0",
+            "count": "2"
+          },
+          {
+            "item": "7235.0",
+            "count": "2"
+          },
+          {
+            "item": "7710.0",
+            "count": "1"
+          },
+          {
+            "item": "3920.0",
+            "count": "1"
+          },
+          {
+            "item": "6775.0",
+            "count": "1"
+          },
+          {
+            "item": "670.0",
+            "count": "1"
+          },
+          {
+            "item": "1150.0",
+            "count": "1"
+          },
+          {
+            "item": "7990.0",
+            "count": "1"
+          },
+          {
+            "item": "3610.0",
+            "count": "1"
+          },
+          {
+            "item": "5620.0",
+            "count": "1"
+          },
+          {
+            "item": "1145.0",
+            "count": "1"
+          },
+          {
+            "item": "635.0",
+            "count": "1"
+          },
+          {
+            "item": "5150.0",
+            "count": "1"
+          },
+          {
+            "item": "5810.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "205.0",
+        "count": "313",
+        "cardinality": "197"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723259,
+      "name": "MSTATUS_MARRIED_COMMONLAW",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_married_commonlaw_1",
+      "position": 38,
+      "renderTypeName": "number",
+      "tableColumnId": 154935060,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "12605.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "1455.0",
+            "count": "3"
+          },
+          {
+            "item": "1600.0",
+            "count": "2"
+          },
+          {
+            "item": "3215.0",
+            "count": "2"
+          },
+          {
+            "item": "800.0",
+            "count": "2"
+          },
+          {
+            "item": "2280.0",
+            "count": "2"
+          },
+          {
+            "item": "4010.0",
+            "count": "2"
+          },
+          {
+            "item": "4605.0",
+            "count": "2"
+          },
+          {
+            "item": "860.0",
+            "count": "2"
+          },
+          {
+            "item": "395.0",
+            "count": "2"
+          },
+          {
+            "item": "3345.0",
+            "count": "2"
+          },
+          {
+            "item": "1345.0",
+            "count": "2"
+          },
+          {
+            "item": "385.0",
+            "count": "2"
+          },
+          {
+            "item": "1895.0",
+            "count": "2"
+          },
+          {
+            "item": "1775.0",
+            "count": "2"
+          },
+          {
+            "item": "1020.0",
+            "count": "2"
+          },
+          {
+            "item": "900.0",
+            "count": "1"
+          },
+          {
+            "item": "1190.0",
+            "count": "1"
+          },
+          {
+            "item": "5040.0",
+            "count": "1"
+          },
+          {
+            "item": "4305.0",
+            "count": "1"
+          },
+          {
+            "item": "2510.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "70.0",
+        "count": "313",
+        "cardinality": "190"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723260,
+      "name": "MSTATUS_MARRIED",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_married",
+      "position": 39,
+      "renderTypeName": "number",
+      "tableColumnId": 154935027,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "11690.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "785.0",
+            "count": "3"
+          },
+          {
+            "item": "330.0",
+            "count": "3"
+          },
+          {
+            "item": "165.0",
+            "count": "2"
+          },
+          {
+            "item": "1680.0",
+            "count": "2"
+          },
+          {
+            "item": "655.0",
+            "count": "2"
+          },
+          {
+            "item": "1185.0",
+            "count": "2"
+          },
+          {
+            "item": "1855.0",
+            "count": "2"
+          },
+          {
+            "item": "1845.0",
+            "count": "2"
+          },
+          {
+            "item": "1300.0",
+            "count": "2"
+          },
+          {
+            "item": "620.0",
+            "count": "2"
+          },
+          {
+            "item": "1385.0",
+            "count": "2"
+          },
+          {
+            "item": "3340.0",
+            "count": "2"
+          },
+          {
+            "item": "1350.0",
+            "count": "2"
+          },
+          {
+            "item": "850.0",
+            "count": "2"
+          },
+          {
+            "item": "2855.0",
+            "count": "2"
+          },
+          {
+            "item": "475.0",
+            "count": "1"
+          },
+          {
+            "item": "1380.0",
+            "count": "1"
+          },
+          {
+            "item": "965.0",
+            "count": "1"
+          },
+          {
+            "item": "430.0",
+            "count": "1"
+          },
+          {
+            "item": "3635.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "35.0",
+        "count": "313",
+        "cardinality": "189"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723261,
+      "name": "MSTATUS_COMMONLAW",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_commonlaw",
+      "position": 40,
+      "renderTypeName": "number",
+      "tableColumnId": 154935044,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "4360.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "580.0",
+            "count": "4"
+          },
+          {
+            "item": "285.0",
+            "count": "4"
+          },
+          {
+            "item": "330.0",
+            "count": "4"
+          },
+          {
+            "item": "735.0",
+            "count": "3"
+          },
+          {
+            "item": "370.0",
+            "count": "3"
+          },
+          {
+            "item": "220.0",
+            "count": "3"
+          },
+          {
+            "item": "740.0",
+            "count": "3"
+          },
+          {
+            "item": "470.0",
+            "count": "3"
+          },
+          {
+            "item": "40.0",
+            "count": "3"
+          },
+          {
+            "item": "530.0",
+            "count": "3"
+          },
+          {
+            "item": "20.0",
+            "count": "3"
+          },
+          {
+            "item": "380.0",
+            "count": "3"
+          },
+          {
+            "item": "100.0",
+            "count": "3"
+          },
+          {
+            "item": "400.0",
+            "count": "3"
+          },
+          {
+            "item": "225.0",
+            "count": "3"
+          },
+          {
+            "item": "235.0",
+            "count": "3"
+          },
+          {
+            "item": "1150.0",
+            "count": "2"
+          },
+          {
+            "item": "360.0",
+            "count": "2"
+          },
+          {
+            "item": "160.0",
+            "count": "2"
+          },
+          {
+            "item": "655.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "134"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723262,
+      "name": "MSTATUS_NOT_LIVING_WITH",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_not_living_with",
+      "position": 41,
+      "renderTypeName": "number",
+      "tableColumnId": 154935019,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "14570.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "2605.0",
+            "count": "3"
+          },
+          {
+            "item": "2010.0",
+            "count": "3"
+          },
+          {
+            "item": "175.0",
+            "count": "3"
+          },
+          {
+            "item": "3620.0",
+            "count": "2"
+          },
+          {
+            "item": "2680.0",
+            "count": "2"
+          },
+          {
+            "item": "80.0",
+            "count": "2"
+          },
+          {
+            "item": "170.0",
+            "count": "2"
+          },
+          {
+            "item": "1175.0",
+            "count": "2"
+          },
+          {
+            "item": "425.0",
+            "count": "2"
+          },
+          {
+            "item": "1775.0",
+            "count": "2"
+          },
+          {
+            "item": "2170.0",
+            "count": "2"
+          },
+          {
+            "item": "2165.0",
+            "count": "2"
+          },
+          {
+            "item": "1945.0",
+            "count": "2"
+          },
+          {
+            "item": "2230.0",
+            "count": "2"
+          },
+          {
+            "item": "1915.0",
+            "count": "2"
+          },
+          {
+            "item": "820.0",
+            "count": "2"
+          },
+          {
+            "item": "2715.0",
+            "count": "2"
+          },
+          {
+            "item": "475.0",
+            "count": "1"
+          },
+          {
+            "item": "915.0",
+            "count": "1"
+          },
+          {
+            "item": "3200.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "65.0",
+        "count": "313",
+        "cardinality": "186"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723275,
+      "name": "MSTATUS_NEVER_MARRIED",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_never_married",
+      "position": 42,
+      "renderTypeName": "number",
+      "tableColumnId": 154935026,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "11850.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "485.0",
+            "count": "4"
+          },
+          {
+            "item": "155.0",
+            "count": "3"
+          },
+          {
+            "item": "2445.0",
+            "count": "3"
+          },
+          {
+            "item": "580.0",
+            "count": "3"
+          },
+          {
+            "item": "1535.0",
+            "count": "3"
+          },
+          {
+            "item": "675.0",
+            "count": "3"
+          },
+          {
+            "item": "110.0",
+            "count": "2"
+          },
+          {
+            "item": "2605.0",
+            "count": "2"
+          },
+          {
+            "item": "60.0",
+            "count": "2"
+          },
+          {
+            "item": "1805.0",
+            "count": "2"
+          },
+          {
+            "item": "1570.0",
+            "count": "2"
+          },
+          {
+            "item": "590.0",
+            "count": "2"
+          },
+          {
+            "item": "1635.0",
+            "count": "2"
+          },
+          {
+            "item": "460.0",
+            "count": "2"
+          },
+          {
+            "item": "385.0",
+            "count": "2"
+          },
+          {
+            "item": "900.0",
+            "count": "2"
+          },
+          {
+            "item": "1015.0",
+            "count": "2"
+          },
+          {
+            "item": "100.0",
+            "count": "2"
+          },
+          {
+            "item": "1960.0",
+            "count": "2"
+          },
+          {
+            "item": "280.0",
+            "count": "2"
+          }
+        ],
+        "smallest": "50.0",
+        "count": "313",
+        "cardinality": "172"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723264,
+      "name": "MSTATUS_SEPARATED",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_separated",
+      "position": 43,
+      "renderTypeName": "number",
+      "tableColumnId": 154935055,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "625.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "0.0",
+            "count": "10"
+          },
+          {
+            "item": "85.0",
+            "count": "9"
+          },
+          {
+            "item": "105.0",
+            "count": "8"
+          },
+          {
+            "item": "35.0",
+            "count": "8"
+          },
+          {
+            "item": "40.0",
+            "count": "8"
+          },
+          {
+            "item": "15.0",
+            "count": "7"
+          },
+          {
+            "item": "55.0",
+            "count": "7"
+          },
+          {
+            "item": "50.0",
+            "count": "7"
+          },
+          {
+            "item": "125.0",
+            "count": "7"
+          },
+          {
+            "item": "140.0",
+            "count": "6"
+          },
+          {
+            "item": "130.0",
+            "count": "6"
+          },
+          {
+            "item": "20.0",
+            "count": "6"
+          },
+          {
+            "item": "25.0",
+            "count": "5"
+          },
+          {
+            "item": "10.0",
+            "count": "5"
+          },
+          {
+            "item": "60.0",
+            "count": "5"
+          },
+          {
+            "item": "90.0",
+            "count": "5"
+          },
+          {
+            "item": "30.0",
+            "count": "4"
+          },
+          {
+            "item": "160.0",
+            "count": "4"
+          },
+          {
+            "item": "155.0",
+            "count": "4"
+          },
+          {
+            "item": "145.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "61"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723277,
+      "name": "MSTATUS_DIVORCED",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_divorced",
+      "position": 44,
+      "renderTypeName": "number",
+      "tableColumnId": 154935021,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "1640.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "130.0",
+            "count": "6"
+          },
+          {
+            "item": "205.0",
+            "count": "5"
+          },
+          {
+            "item": "35.0",
+            "count": "5"
+          },
+          {
+            "item": "265.0",
+            "count": "5"
+          },
+          {
+            "item": "225.0",
+            "count": "5"
+          },
+          {
+            "item": "360.0",
+            "count": "4"
+          },
+          {
+            "item": "470.0",
+            "count": "4"
+          },
+          {
+            "item": "300.0",
+            "count": "4"
+          },
+          {
+            "item": "170.0",
+            "count": "4"
+          },
+          {
+            "item": "415.0",
+            "count": "4"
+          },
+          {
+            "item": "410.0",
+            "count": "4"
+          },
+          {
+            "item": "525.0",
+            "count": "3"
+          },
+          {
+            "item": "95.0",
+            "count": "3"
+          },
+          {
+            "item": "120.0",
+            "count": "3"
+          },
+          {
+            "item": "30.0",
+            "count": "3"
+          },
+          {
+            "item": "530.0",
+            "count": "3"
+          },
+          {
+            "item": "435.0",
+            "count": "3"
+          },
+          {
+            "item": "45.0",
+            "count": "3"
+          },
+          {
+            "item": "0.0",
+            "count": "3"
+          },
+          {
+            "item": "325.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "110"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723276,
+      "name": "MSTATUS_WIDOWED",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_widowed",
+      "position": 45,
+      "renderTypeName": "number",
+      "tableColumnId": 154935037,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "625.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "135.0",
+            "count": "7"
+          },
+          {
+            "item": "230.0",
+            "count": "7"
+          },
+          {
+            "item": "10.0",
+            "count": "7"
+          },
+          {
+            "item": "85.0",
+            "count": "7"
+          },
+          {
+            "item": "130.0",
+            "count": "6"
+          },
+          {
+            "item": "120.0",
+            "count": "6"
+          },
+          {
+            "item": "240.0",
+            "count": "6"
+          },
+          {
+            "item": "25.0",
+            "count": "6"
+          },
+          {
+            "item": "100.0",
+            "count": "6"
+          },
+          {
+            "item": "105.0",
+            "count": "5"
+          },
+          {
+            "item": "35.0",
+            "count": "5"
+          },
+          {
+            "item": "20.0",
+            "count": "5"
+          },
+          {
+            "item": "115.0",
+            "count": "5"
+          },
+          {
+            "item": "40.0",
+            "count": "5"
+          },
+          {
+            "item": "15.0",
+            "count": "4"
+          },
+          {
+            "item": "190.0",
+            "count": "4"
+          },
+          {
+            "item": "110.0",
+            "count": "4"
+          },
+          {
+            "item": "260.0",
+            "count": "4"
+          },
+          {
+            "item": "75.0",
+            "count": "4"
+          },
+          {
+            "item": "155.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "76"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723265,
+      "name": "MSTATUS_MARRIED_COMMONLAW_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_married_commonlaw",
+      "position": 46,
+      "renderTypeName": "number",
+      "tableColumnId": 154935034,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "77.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "61.0",
+            "count": "14"
+          },
+          {
+            "item": "67.0",
+            "count": "13"
+          },
+          {
+            "item": "55.0",
+            "count": "11"
+          },
+          {
+            "item": "64.0",
+            "count": "10"
+          },
+          {
+            "item": "59.0",
+            "count": "10"
+          },
+          {
+            "item": "65.0",
+            "count": "9"
+          },
+          {
+            "item": "62.0",
+            "count": "9"
+          },
+          {
+            "item": "63.0",
+            "count": "9"
+          },
+          {
+            "item": "66.0",
+            "count": "8"
+          },
+          {
+            "item": "53.0",
+            "count": "8"
+          },
+          {
+            "item": "57.0",
+            "count": "8"
+          },
+          {
+            "item": "54.0",
+            "count": "8"
+          },
+          {
+            "item": "69.0",
+            "count": "7"
+          },
+          {
+            "item": "50.0",
+            "count": "6"
+          },
+          {
+            "item": "60.0",
+            "count": "6"
+          },
+          {
+            "item": "68.0",
+            "count": "6"
+          },
+          {
+            "item": "51.0",
+            "count": "4"
+          },
+          {
+            "item": "49.0",
+            "count": "4"
+          },
+          {
+            "item": "52.0",
+            "count": "4"
+          },
+          {
+            "item": "43.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "27.0",
+        "count": "313",
+        "cardinality": "43"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723273,
+      "name": "MSTATUS_MARRIED_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_married_per",
+      "position": 47,
+      "renderTypeName": "number",
+      "tableColumnId": 154935058,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "72.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "49.0",
+            "count": "13"
+          },
+          {
+            "item": "45.0",
+            "count": "10"
+          },
+          {
+            "item": "55.0",
+            "count": "10"
+          },
+          {
+            "item": "56.0",
+            "count": "9"
+          },
+          {
+            "item": "44.0",
+            "count": "8"
+          },
+          {
+            "item": "62.0",
+            "count": "8"
+          },
+          {
+            "item": "59.0",
+            "count": "8"
+          },
+          {
+            "item": "46.0",
+            "count": "8"
+          },
+          {
+            "item": "61.0",
+            "count": "7"
+          },
+          {
+            "item": "57.0",
+            "count": "7"
+          },
+          {
+            "item": "38.0",
+            "count": "6"
+          },
+          {
+            "item": "33.0",
+            "count": "6"
+          },
+          {
+            "item": "39.0",
+            "count": "5"
+          },
+          {
+            "item": "52.0",
+            "count": "5"
+          },
+          {
+            "item": "63.0",
+            "count": "5"
+          },
+          {
+            "item": "40.0",
+            "count": "5"
+          },
+          {
+            "item": "53.0",
+            "count": "5"
+          },
+          {
+            "item": "64.0",
+            "count": "5"
+          },
+          {
+            "item": "50.0",
+            "count": "5"
+          },
+          {
+            "item": "32.0",
+            "count": "5"
+          }
+        ],
+        "smallest": "14.0",
+        "count": "313",
+        "cardinality": "50"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723272,
+      "name": "MSTATUS_COMMONLAW_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_commonlaw_per",
+      "position": 48,
+      "renderTypeName": "number",
+      "tableColumnId": 154935070,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "26.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "6.0",
+            "count": "23"
+          },
+          {
+            "item": "11.0",
+            "count": "23"
+          },
+          {
+            "item": "8.0",
+            "count": "18"
+          },
+          {
+            "item": "10.0",
+            "count": "18"
+          },
+          {
+            "item": "5.0",
+            "count": "17"
+          },
+          {
+            "item": "9.0",
+            "count": "17"
+          },
+          {
+            "item": "7.0",
+            "count": "15"
+          },
+          {
+            "item": "14.0",
+            "count": "13"
+          },
+          {
+            "item": "13.0",
+            "count": "11"
+          },
+          {
+            "item": "12.0",
+            "count": "10"
+          },
+          {
+            "item": "17.0",
+            "count": "7"
+          },
+          {
+            "item": "4.0",
+            "count": "6"
+          },
+          {
+            "item": "16.0",
+            "count": "5"
+          },
+          {
+            "item": "15.0",
+            "count": "4"
+          },
+          {
+            "item": "20.0",
+            "count": "4"
+          },
+          {
+            "item": "3.0",
+            "count": "4"
+          },
+          {
+            "item": "2.0",
+            "count": "3"
+          },
+          {
+            "item": "18.0",
+            "count": "2"
+          },
+          {
+            "item": "19.0",
+            "count": "2"
+          },
+          {
+            "item": "22.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "23"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723267,
+      "name": "MSTATUS_NOT_LIVING_WITH_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_not_living_with_per",
+      "position": 49,
+      "renderTypeName": "number",
+      "tableColumnId": 154935024,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "73.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "39.0",
+            "count": "14"
+          },
+          {
+            "item": "33.0",
+            "count": "12"
+          },
+          {
+            "item": "45.0",
+            "count": "11"
+          },
+          {
+            "item": "34.0",
+            "count": "10"
+          },
+          {
+            "item": "47.0",
+            "count": "10"
+          },
+          {
+            "item": "37.0",
+            "count": "10"
+          },
+          {
+            "item": "35.0",
+            "count": "9"
+          },
+          {
+            "item": "41.0",
+            "count": "9"
+          },
+          {
+            "item": "38.0",
+            "count": "8"
+          },
+          {
+            "item": "40.0",
+            "count": "8"
+          },
+          {
+            "item": "32.0",
+            "count": "8"
+          },
+          {
+            "item": "36.0",
+            "count": "8"
+          },
+          {
+            "item": "50.0",
+            "count": "7"
+          },
+          {
+            "item": "46.0",
+            "count": "6"
+          },
+          {
+            "item": "44.0",
+            "count": "6"
+          },
+          {
+            "item": "42.0",
+            "count": "6"
+          },
+          {
+            "item": "31.0",
+            "count": "5"
+          },
+          {
+            "item": "60.0",
+            "count": "5"
+          },
+          {
+            "item": "57.0",
+            "count": "4"
+          },
+          {
+            "item": "48.0",
+            "count": "4"
+          }
+        ],
+        "smallest": "23.0",
+        "count": "313",
+        "cardinality": "42"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723269,
+      "name": "MSTATUS_NEVER_MARRIED_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_never_married_per",
+      "position": 50,
+      "renderTypeName": "number",
+      "tableColumnId": 154935023,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "52.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "25.0",
+            "count": "20"
+          },
+          {
+            "item": "26.0",
+            "count": "19"
+          },
+          {
+            "item": "24.0",
+            "count": "16"
+          },
+          {
+            "item": "28.0",
+            "count": "15"
+          },
+          {
+            "item": "30.0",
+            "count": "14"
+          },
+          {
+            "item": "27.0",
+            "count": "12"
+          },
+          {
+            "item": "33.0",
+            "count": "10"
+          },
+          {
+            "item": "32.0",
+            "count": "10"
+          },
+          {
+            "item": "31.0",
+            "count": "9"
+          },
+          {
+            "item": "29.0",
+            "count": "8"
+          },
+          {
+            "item": "23.0",
+            "count": "8"
+          },
+          {
+            "item": "22.0",
+            "count": "8"
+          },
+          {
+            "item": "34.0",
+            "count": "8"
+          },
+          {
+            "item": "20.0",
+            "count": "7"
+          },
+          {
+            "item": "35.0",
+            "count": "6"
+          },
+          {
+            "item": "49.0",
+            "count": "3"
+          },
+          {
+            "item": "17.0",
+            "count": "3"
+          },
+          {
+            "item": "18.0",
+            "count": "3"
+          },
+          {
+            "item": "40.0",
+            "count": "3"
+          },
+          {
+            "item": "37.0",
+            "count": "3"
+          }
+        ],
+        "smallest": "12.0",
+        "count": "313",
+        "cardinality": "36"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723271,
+      "name": "MSTATUS_SEPARATED_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_separated_per",
+      "position": 51,
+      "renderTypeName": "number",
+      "tableColumnId": 154935067,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "8.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "2.0",
+            "count": "101"
+          },
+          {
+            "item": "3.0",
+            "count": "51"
+          },
+          {
+            "item": "1.0",
+            "count": "25"
+          },
+          {
+            "item": "4.0",
+            "count": "13"
+          },
+          {
+            "item": "0.0",
+            "count": "10"
+          },
+          {
+            "item": "5.0",
+            "count": "3"
+          },
+          {
+            "item": "6.0",
+            "count": "2"
+          },
+          {
+            "item": "8.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "8"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723266,
+      "name": "MSTATUS_DIVORCED_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_divorced_per",
+      "position": 52,
+      "renderTypeName": "number",
+      "tableColumnId": 154935065,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "18.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "6.0",
+            "count": "31"
+          },
+          {
+            "item": "7.0",
+            "count": "29"
+          },
+          {
+            "item": "8.0",
+            "count": "27"
+          },
+          {
+            "item": "5.0",
+            "count": "26"
+          },
+          {
+            "item": "4.0",
+            "count": "23"
+          },
+          {
+            "item": "9.0",
+            "count": "23"
+          },
+          {
+            "item": "10.0",
+            "count": "14"
+          },
+          {
+            "item": "3.0",
+            "count": "14"
+          },
+          {
+            "item": "11.0",
+            "count": "7"
+          },
+          {
+            "item": "0.0",
+            "count": "3"
+          },
+          {
+            "item": "14.0",
+            "count": "2"
+          },
+          {
+            "item": "2.0",
+            "count": "2"
+          },
+          {
+            "item": "1.0",
+            "count": "1"
+          },
+          {
+            "item": "15.0",
+            "count": "1"
+          },
+          {
+            "item": "12.0",
+            "count": "1"
+          },
+          {
+            "item": "16.0",
+            "count": "1"
+          },
+          {
+            "item": "18.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "17"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723263,
+      "name": "MSTATUS_WIDOWED_PER",
+      "dataTypeName": "number",
+      "description": "",
+      "fieldName": "mstatus_widowed_per",
+      "position": 53,
+      "renderTypeName": "number",
+      "tableColumnId": 154935049,
+      "cachedContents": {
+        "non_null": "206",
+        "largest": "20.0",
+        "null": "107",
+        "top": [
+          {
+            "item": "3.0",
+            "count": "48"
+          },
+          {
+            "item": "2.0",
+            "count": "44"
+          },
+          {
+            "item": "4.0",
+            "count": "42"
+          },
+          {
+            "item": "5.0",
+            "count": "30"
+          },
+          {
+            "item": "6.0",
+            "count": "14"
+          },
+          {
+            "item": "1.0",
+            "count": "11"
+          },
+          {
+            "item": "7.0",
+            "count": "5"
+          },
+          {
+            "item": "8.0",
+            "count": "5"
+          },
+          {
+            "item": "0.0",
+            "count": "2"
+          },
+          {
+            "item": "9.0",
+            "count": "2"
+          },
+          {
+            "item": "12.0",
+            "count": "1"
+          },
+          {
+            "item": "20.0",
+            "count": "1"
+          },
+          {
+            "item": "10.0",
+            "count": "1"
+          }
+        ],
+        "smallest": "0.0",
+        "count": "313",
+        "cardinality": "13"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723278,
+      "name": "GLOBALID",
+      "dataTypeName": "text",
+      "description": "",
+      "fieldName": "globalid",
+      "position": 56,
+      "renderTypeName": "text",
+      "tableColumnId": 154935029,
+      "cachedContents": {
+        "non_null": "313",
+        "largest": "ff3634ed-376a-498c-ae16-f2e089d0d483",
+        "null": "0",
+        "top": [
+          {
+            "item": "5db52cfa-31f3-435d-a45e-0d5cc2fecc79",
+            "count": "1"
+          },
+          {
+            "item": "416cd81c-090f-42f8-afc2-1763de16f54d",
+            "count": "1"
+          },
+          {
+            "item": "2aa2f6e1-55a7-41a9-936a-b5d96d56c7f4",
+            "count": "1"
+          },
+          {
+            "item": "f4577f5e-f6ad-4e52-aae7-1a1d63feb114",
+            "count": "1"
+          },
+          {
+            "item": "b03b551a-0335-4f92-bb94-ec83e6ece1fc",
+            "count": "1"
+          },
+          {
+            "item": "fa029bfa-2e87-4295-87a9-27d6fd79827b",
+            "count": "1"
+          },
+          {
+            "item": "36b14598-67e9-418f-a601-35344174be1f",
+            "count": "1"
+          },
+          {
+            "item": "7e202014-204c-47b4-bc8e-209ad9eef2d1",
+            "count": "1"
+          },
+          {
+            "item": "67af1169-a3f8-4b88-b25f-50162141a8f9",
+            "count": "1"
+          },
+          {
+            "item": "6b44161f-a131-4877-8cac-4ea208f84255",
+            "count": "1"
+          },
+          {
+            "item": "088f9cba-5213-45d6-85a0-d50788ff1b1c",
+            "count": "1"
+          },
+          {
+            "item": "549d48cf-faef-47e6-a294-44a08ae8ad6f",
+            "count": "1"
+          },
+          {
+            "item": "5587f00a-48dc-4184-83e6-834f92f0e2d3",
+            "count": "1"
+          },
+          {
+            "item": "8a8d81f6-6f42-4ca9-be3c-ab3c9d62a3b5",
+            "count": "1"
+          },
+          {
+            "item": "3c21bf22-94ab-4a80-90da-07d2e1ccae12",
+            "count": "1"
+          },
+          {
+            "item": "5375663b-9321-4583-9b47-18034581d003",
+            "count": "1"
+          },
+          {
+            "item": "5b16fb75-dfbf-4856-b0a0-8764563f08ba",
+            "count": "1"
+          },
+          {
+            "item": "e75401db-ed76-4e03-8a07-6a33723f497c",
+            "count": "1"
+          },
+          {
+            "item": "8819fdb6-2371-44e7-88fa-db1b0b58c6b4",
+            "count": "1"
+          },
+          {
+            "item": "a844cd12-be74-4046-9571-cc2fefcedf72",
+            "count": "1"
+          }
+        ],
+        "smallest": "011dc668-c3c1-4253-bf75-9f25aba4b519",
+        "count": "313",
+        "cardinality": "313"
+      },
+      "format": {}
+    },
+    {
+      "id": 599723279,
+      "name": "the_geom",
+      "dataTypeName": "multipolygon",
+      "description": "",
+      "fieldName": "the_geom",
+      "position": 57,
+      "renderTypeName": "multipolygon",
+      "tableColumnId": 154935071,
+      "format": {}
+    }
+  ],
+  "grants": [
+    {
+      "inherited": false,
+      "type": "viewer",
+      "flags": [
+        "public"
+      ]
+    }
+  ],
+  "license": {
+    "name": "See Terms of Use"
+  },
+  "metadata": {
+    "attachments": [
+      {
+        "filename": "2021 Federal Census Families and Households_Community.zip",
+        "assetId": "a3ddcd15-e6a5-421a-9e38-ca75cbed235e",
+        "name": "2021 Federal Census Families and Households_Community.zip"
+      }
+    ],
+    "custom_fields": {
+      "License/Attribution": {
+        "License URL": "https://data.calgary.ca/d/Open-Data-Terms/u45n-7awa"
+      },
+      "Data Supplier": {
+        "Organization": "The City of Calgary",
+        "Business Unit": "Community Strategies"
+      },
+      "Time/Date": {
+        "How Data is Collected": "Federal census",
+        "Update Frequency": "None"
+      },
+      "Geospatial Information": {
+        "Map Projection": "WGS84/Web Mercator",
+        "Dataset contains geospatial information": "Yes"
+      }
+    },
+    "rowIdentifier": 599723278,
+    "availableDisplayTypes": [
+      "table",
+      "fatrow",
+      "page"
+    ]
+  },
+  "owner": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "query": {},
+  "rights": [
+    "read"
+  ],
+  "tableAuthor": {
+    "id": "55bi-hyk4",
+    "displayName": "Calgary Open Data",
+    "profileImageUrlLarge": "/api/users/55bi-hyk4/profile_images/LARGE",
+    "profileImageUrlMedium": "/api/users/55bi-hyk4/profile_images/THUMB",
+    "profileImageUrlSmall": "/api/users/55bi-hyk4/profile_images/TINY",
+    "screenName": "Calgary Open Data",
+    "type": "interactive",
+    "flags": [
+      "acceptedEula",
+      "mayBeStoriesCoOwner"
+    ]
+  },
+  "tags": [
+    "family",
+    "household",
+    "married",
+    "single parent",
+    "common-law",
+    "community",
+    "census",
+    "federal",
+    "2021 federal"
+  ],
+  "flags": [
+    "default",
+    "ownerMayBeContacted",
+    "restorable",
+    "restorePossibleForType"
+  ]
+}
