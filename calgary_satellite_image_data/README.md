@@ -20,8 +20,7 @@ City of Calgary's public imagery tile services (the same services behind
   | 2005 | City of Calgary |
   | 2025 | City of Calgary |
 - Included for **academic, non-commercial use** as part of a DATA 3463 course project.
-- See the City of Calgary [terms of use](https://www.calgary.ca/general/terms-of-use.html). For any other use,
-  contact the City's Geospatial Business Solutions team (GBS@Calgary.ca).
+
 
 ## Contents
 
@@ -43,14 +42,3 @@ calgary_satellite_image_data/
 - `blank` column in the GeoPackage: `1` for solid white/black filler tiles outside the photographed area.
 - `path` column in the GeoPackage is relative to this folder (e.g. `1953/z16_x12001_y21925.jpg`).
 
-## Quick start
-
-```python
-from pathlib import Path
-import geopandas as gpd
-
-folder = Path("calgary_satellite_image_data")
-gdf = gpd.read_file(folder / "calgary_tiles.gpkg")
-gdf = gdf[gdf.blank == 0]                       # drop filler tiles
-gdf["full_path"] = [folder / p for p in gdf.path]
-```
