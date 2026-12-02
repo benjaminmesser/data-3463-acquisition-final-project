@@ -4,7 +4,7 @@ Aerial imagery of Calgary for five years — **1924–26, 1953, 1984, 2005, 2025
 City of Calgary's public imagery tile services (the same services behind
 [Calgary Imagery](https://maps.calgary.ca/calgaryimagery/)).
 
-## Copyright and licence
+## Copyright
 
 **The imagery in this folder is not covered by this repository's Apache 2.0 licence.**
 
@@ -36,9 +36,4 @@ calgary_satellite_image_data/
     └── z16_x<col>_y<row>.prj  coordinate system (Web Mercator, EPSG:3857)
 ```
 
-- Zoom level 16: each pixel ≈ 1.5 m and each tile ≈ 384 m × 384 m on the ground.
-- Tile `x`/`y` numbers form one grid shared by every year, so the same filename in two
-  year folders shows the same patch of ground.
-- `blank` column in the GeoPackage: `1` for solid white/black filler tiles outside the photographed area.
-- `path` column in the GeoPackage is relative to this folder (e.g. `1953/z16_x12001_y21925.jpg`).
 
